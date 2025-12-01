@@ -1,0 +1,71 @@
+{
+  "chunk_id": "5e36baa2962e348e53d36f1ba3a3f1f4",
+  "content": "action (0,1,2, 3 or 4 see below)intadd target ID Create a new group and add it to the tree of nodes. There are four ways to add the group to the tree as determined by the add action argument which is defined as follows (the same as for /s_new): add actions: 0add the new group to the head of the group specified by the add target ID.1add the new group to the tail of the group specified by the add target ID.2add the new group just before the node specified by the add target ID.3add the new group just after the node specified by the add target ID.4the new node replaces the node specified by the add target ID. The target node is freed. Multiple groups may be created in one command by adding arguments./p_new Create a new parallel group. N * intnew group IDintadd action (0,1,2, 3 or 4 see below)intadd target ID Create a new parallel group and add it to the tree of nodes. Parallel groups are relaxed groups, their child nodes are evaluated in unspecified order.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "action",
+      "type": "method",
+      "signature": "action (0,1,2, 3 or 4 see below)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "follows",
+      "type": "method",
+      "signature": "follows (the same as for /s_new)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 19,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.514333"
+}

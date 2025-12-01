@@ -1,0 +1,78 @@
+{
+  "chunk_id": "9dbfac75040ff783cff07453964623c4",
+  "content": "miniscent of some weird mixture of filter, ring-modulator and pitch-shifter, depending on the input. The algorithm works by cutting the signal into fragments (delimited by upwards-going zero-crossings) and squeezing those fragments in the time domain (i.e. simply playing them back faster than they came in), leaving silences inbetween. All the parameters apart from memlen can be modulated.squiz: squiz amountPhasing​Shaping​Tremolo​Leslie​Spectral​Bits​Bin shifting​Made by Mads Kjeldgaard. Shift and scale the position of the bins. Can be used as a very crude frequency shifter/scaler:binshift: stretching and shifting of binsBin scrambling​Made by Mads Kjeldgaard. Accepts floats to control the width and placement of the scrambling in the spectrum:scram: ???Crush​A classic bitcrushing effect:crush: 1 for a drastic reduction in bit-depth, 16 for barely no reductionCoarse​Fake audio resampling:coarse: 1 for original, 2 for half, 3 for a third and so onWaveloss​Made by Calum Gunn.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 248,
+        "end": 307,
+        "content": "in (i.e. simply playing them back faster than they came in)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mix",
+      "type": "classe",
+      "signature": "mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fragments",
+      "type": "method",
+      "signature": "fragments (delimited by upwards-going zero-crossings)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "domain",
+      "type": "method",
+      "signature": "domain (i.e. simply playing them back faster than they came in)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:49.570124"
+}

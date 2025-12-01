@@ -1,0 +1,57 @@
+{
+  "chunk_id": "688d2ae8e9dfd01d5c54e5a18c3eb86e",
+  "content": "next steps # For more information and instructions, see: quick start, a list of hydra functions, the learning area, the community database of projects and tutorials, a gallery of user-created sketches, and the source code on github. Hydra was created by olivia jack and is supported by a community of contributors. If you enjoy using Hydra, please consider donating to support continued development. Extra special thanks the Clinic for Open Source Arts for generously supporting the creation of this documentation website! We recognize all types of contributions. This project follows the all-contributors specification. Instructions to add yourself or add contribution emojis to your name are here. Olivia Jack💻 📝 🐛 🎨 📖 📋 💡 💵 🔍 🤔 🚇 🔌 💬 👀 📢 ⚠️ 🔧 🌍 ✅ 📹 Jamie Fenton💻 🤔 📹 Naoto Hieda📖 📋 💡 🤔 ✅ flordefuego📖 📋 💡 🤔 ✅ 📹 Zach Krall📖 💻 ✅ 💡 GEIKHA🐛 💻 📋 💡 🤔 🔌 🌍 Bruce LANE💻 💡 🤔 fangtasi🌍 Haram Choi🌍 papaz0rgl🌍 Artur Cabral 🌍 Rangga Purnama Aji🌍 Jack Armitage💻 Guy John💻 Christopher Beacham💻 Sam Thursfield💻",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/main_1762214828.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 3097,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "dmitriy",
+    "this",
+    "olivia",
+    "tone",
+    "labarta",
+    "iksanov",
+    "iteration",
+    "silvani",
+    "add",
+    "hydra",
+    "aguirre",
+    "artur",
+    "francisco",
+    "morrow",
+    "john",
+    "jack",
+    "webgl",
+    "lane",
+    "hieda",
+    "thursfield"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 4,
+  "processing_timestamp": "2025-11-09T17:54:48.689034"
+}

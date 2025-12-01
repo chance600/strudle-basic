@@ -1,0 +1,120 @@
+{
+  "chunk_id": "dad624ef8014362e293fdd0e1f213384",
+  "content": "t the head of that group. If it is a Server, add it at the head of the Default Group of that server. If it is nil, add it at the head of the default_group of the default server. If it is an integer, it is created relative to a group with that id.Synth.tail(aGroup, defName, args) Create and return a Synth. If aGroup is a Group add it at the tail of that group. If it is a Server, add it at the tail of the Default Group of that server. If it is nil, add it at the tail of the default_group of the default server. If it is an integer, it is created relative to a group with that id.Synth.replace(nodeToReplace, defName, args, sameID: false) Create and return a Synth and use it to replace nodeToReplace, taking its place in its server's node order.Creation without Instantiation on the Server For use in message bundles it is also possible to create a Synth object in the client app without immediately creating a synth node on the server.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tail",
+      "type": "method",
+      "signature": ".tail(aGroup, defName, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "replace",
+      "type": "method",
+      "signature": ".replace(nodeToReplace, defName, args, sameID: false)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.435321"
+}

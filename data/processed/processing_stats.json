@@ -1,0 +1,12 @@
+{
+  "files_processed": 469,
+  "chunks_created": 1488,
+  "functions_extracted": 2847,
+  "errors": 0,
+  "by_source_type": {
+    "youtube": 1,
+    "hydra": 38,
+    "supercollider": 42,
+    "strudel": 388
+  }
+}

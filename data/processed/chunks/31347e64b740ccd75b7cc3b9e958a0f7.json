@@ -1,0 +1,73 @@
+{
+  "chunk_id": "31347e64b740ccd75b7cc3b9e958a0f7",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 99 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 › // made by using the patterns from https://github.com/lvm/tidal-drum-patterns // (licensed under GPL-3.0 license) // using the R script from this repository: https://github.com/urswilke/read_beats stack ( \"[bd ~ ~ ~] [~ ~ ~ ~] [bd ~ ~ ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [sd ~ ~ ~] [~ ~ ~ ~] [sd ~ ~ ~] \" , \"[~ mt ~ ~] [~ ~ mt ~] [~ ~ mt ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [~ ~ ~ ~] [~ ~ ~ ~] [ht ht ~ ~] \" , \"[~ ~ ~ rim] [rim ~ ~ ~] [rim ~ ~ rim] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [cp ~ ~ ~] [~ ~ ~ ~] [cp ~ ~ ~] \" , \"[cb ~ ~ cb] [~ ~ cb ~] [cb ~ cb ~] [cb cb ~ ~] \" , \"[cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] \" , \"[hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] \" , \"[oh oh oh oh] [oh oh oh oh] [oh oh oh oh] [oh oh oh oh] \" , ) . s ( ) .",
+  "content_type": "code",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_82.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1608,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 301,
+        "end": 814,
+        "content": "stack ( \"[bd ~ ~ ~] [~ ~ ~ ~] [bd ~ ~ ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [sd ~ ~ ~] [~ ~ ~ ~] [sd ~ ~ ~] \" , \"[~ mt ~ ~] [~ ~ mt ~] [~ ~ mt ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [~ ~ ~ ~] [~ ~ ~ ~] [ht ht ~ ~] \" , \"[~ ~ ~ rim] [rim ~ ~ ~] [rim ~ ~ rim] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [cp ~ ~ ~] [~ ~ ~ ~] [cp ~ ~ ~] \" , \"[cb ~ ~ cb] [~ ~ cb ~] [cb ~ cb ~] [cb cb ~ ~] \" , \"[cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] \" , \"[hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] \" , \"[oh oh oh oh] [oh oh oh oh] [oh oh oh oh] [oh oh oh oh] \" , )"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "stack",
+      "signature": "stack ( \"[bd ~ ~ ~] [~ ~ ~ ~] [bd ~ ~ ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [sd ~ ~ ~] [~ ~ ~ ~] [sd ~ ~ ~] \" , \"[~ mt ~ ~] [~ ~ mt ~] [~ ~ mt ~] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [~ ~ ~ ~] [~ ~ ~ ~] [ht ht ~ ~] \" , \"[~ ~ ~ rim] [rim ~ ~ ~] [rim ~ ~ rim] [~ ~ ~ ~] \" , \"[~ ~ ~ ~] [cp ~ ~ ~] [~ ~ ~ ~] [cp ~ ~ ~] \" , \"[cb ~ ~ cb] [~ ~ cb ~] [cb ~ cb ~] [cb cb ~ ~] \" , \"[cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] [cy ~ ~ ~] \" , \"[hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] \" , \"[oh oh oh oh] [oh oh oh oh] [oh oh oh oh] [oh oh oh oh] \" , )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_82.txt",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s ( )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_82.txt",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow ( 2 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_82.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "stack",
+    "javascript",
+    "sample",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle",
+    "pattern"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:37.143721"
+}

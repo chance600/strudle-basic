@@ -1,0 +1,162 @@
+{
+  "chunk_id": "1475d09fb4d1aee8e1a63da1ec250112",
+  "content": "gate, 0]; n.sendMsg(*~msg); ⧉✔ .sendBundle(time ... args) send a bundle with timestamp to the addr..sendRaw(rawArray) send a raw message without timestamp to the addr..connect(disconnectHandler) open TCP connection.Arguments: disconnectHandler called when the connection is closed (either by the client or by the server)..disconnect close TCP connection..ip returns the ip number (as a String).n = NetAddr(\"localhost\", 57110); n.ip; ⧉✔ .isLocal Test if this NetAddr ip number matches that of one of this hosts NICs, or the loopback address.Returns: A Boolean.Inherited instance methods Undocumented instance methods ==(that) .addr .hasBundle .hash .hostname .hostname = inHostname .isConnected .makeSyncResponder(condition) .matches(that) .port .port = value .sendClumpedBundles(time ... args) .sendStatusMsg .socket .sync(condition, bundles, latency) .tryConnectTCP(onComplete, onFailure, maxAttempts: 10) .tryDisconnectTCP(onComplete, onFailure) Examples n = NetAddr(\"127.0.0.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_NetAddr_1762228652_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 5126,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(*~msg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendBundle",
+      "type": "method",
+      "signature": ".sendBundle(time ... args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendRaw",
+      "type": "method",
+      "signature": ".sendRaw(rawArray)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "connect",
+      "type": "method",
+      "signature": ".connect(disconnectHandler)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeSyncResponder",
+      "type": "method",
+      "signature": ".makeSyncResponder(condition)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "matches",
+      "type": "method",
+      "signature": ".matches(that)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendClumpedBundles",
+      "type": "method",
+      "signature": ".sendClumpedBundles(time ... args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sync",
+      "type": "method",
+      "signature": ".sync(condition, bundles, latency)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tryConnectTCP",
+      "type": "method",
+      "signature": ".tryConnectTCP(onComplete, onFailure, maxAttempts: 10)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tryDisconnectTCP",
+      "type": "method",
+      "signature": ".tryDisconnectTCP(onComplete, onFailure)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "closed",
+      "type": "method",
+      "signature": "closed (either by the client or by the server)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "number",
+      "type": "method",
+      "signature": "number (as a String)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "NetAddr",
+      "type": "method",
+      "signature": "NetAddr(\"localhost\", 57110)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "arguments",
+    "note",
+    "classes",
+    "typically",
+    "methods",
+    "group",
+    "array",
+    "boolean",
+    "example",
+    "this",
+    "source",
+    "class",
+    "supercollider",
+    "examples",
+    "symbol",
+    "bundlenetaddr",
+    "identitydictionary",
+    "instance",
+    "string",
+    "test"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.352043"
+}

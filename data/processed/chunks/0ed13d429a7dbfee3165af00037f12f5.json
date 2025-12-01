@@ -1,0 +1,186 @@
+{
+  "chunk_id": "0ed13d429a7dbfee3165af00037f12f5",
+  "content": "); }, [0, 0, 4] // lag the freq by 4 seconds (the second arg), but not t_trig (won't work anyway) ).add; ) y = Synth(\\trigTest1); y.set(\\t_trig, 1); // you can do this multiple times y.set(\\t_trig, 1, \\freq, 220); // hear how the freq lags y.free; // Pbind with the default \\note event type, and Pmono, use an automatically-generated // function to look up argument values. This function translates \\trig in the // event to \\t_trig in the synth. ( Pmono(\\trigTest1, *[ trig: Prand([0, 1], inf), // for random trigger, use trig, not t_trig freq: Pwhite(lo: 220, hi: 440, length: 10), dur: 1 ]).play; ) // Note that With event type \\set, there is no automatic translation so you // should use t_trig in that case. y = Synth(\\trigTest1); ( Pbind(*[ type: \\set, id: y.nodeID, args: #[\\t_trig], t_trig: Prand([0, 1], 8) ]).play; ) y.free; // This second version makes trig a \\tr arg by specifying it in the rates array. ( SynthDef(\\trigTest2, { |out, trig = 0, freq = 440| Out.ar(out, SinOsc.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 111,
+        "end": 128,
+        "content": "Synth(\\trigTest1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 716,
+        "end": 733,
+        "content": "Synth(\\trigTest1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 737,
+        "end": 814,
+        "content": "Pbind(*[ type: \\set, id: y.nodeID, args: #[\\t_trig], t_trig: Prand([0, 1], 8)"
+      },
+      {
+        "language": "supercollider",
+        "start": 132,
+        "end": 147,
+        "content": "set(\\t_trig, 1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 185,
+        "end": 212,
+        "content": "set(\\t_trig, 1, \\freq, 220)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pbind",
+      "type": "classe",
+      "signature": "Pbind",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Prand",
+      "type": "classe",
+      "signature": "Prand",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\t_trig, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "seconds",
+      "type": "method",
+      "signature": "seconds (the second arg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "t_trig",
+      "type": "method",
+      "signature": "t_trig (won't work anyway)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\trigTest1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pmono",
+      "type": "method",
+      "signature": "Pmono(\\trigTest1, *[ trig: Prand([0, 1], inf)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pwhite",
+      "type": "method",
+      "signature": "Pwhite(lo: 220, hi: 440, length: 10)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pbind",
+      "type": "method",
+      "signature": "Pbind(*[ type: \\set, id: y.nodeID, args: #[\\t_trig], t_trig: Prand([0, 1], 8)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 21,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.116534"
+}

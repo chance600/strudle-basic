@@ -1,0 +1,16 @@
+{
+  "plan": "/Users/alec/VS/music-projects/strudle-basic/docs/compositions/plan_user_d_minor.json",
+  "domain": "strudel",
+  "output": "/Users/alec/VS/music-projects/strudle-basic/docs/compositions/strudel_orchestrated_user_d_minor.md",
+  "cheatsheet": "/Users/alec/VS/music-projects/strudle-basic/docs/cheatsheets/strudel.md",
+  "validation": {
+    "referenced_ops_count": 13,
+    "unknown_ops_count": 0,
+    "unknown_ops": [],
+    "allowed_ops_count": 79,
+    "valid": true
+  },
+  "supplemental_ops_count": 0,
+  "start_ts": "2025-11-10T04:24:55.305060",
+  "end_ts": "2025-11-10T04:24:55.309451"
+}

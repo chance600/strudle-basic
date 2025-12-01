@@ -1,0 +1,85 @@
+{
+  "chunk_id": "bf8c11dcc48b263eeaa5fa3b60ed0b2e",
+  "content": "name of a sound file.stringheader format.stringsample format.intnumber of frames to write (optional. default = -1, see below)intstarting frame in buffer (optional. default = 0)intleave file open (optional. default = 0)bytesan OSC message to execute upon completion. (optional) Write a buffer as a sound file. Header format is one of:\"aiff\", \"next\", \"wav\", \"ircam\"\", \"raw\"Sample format is one of:\"int8\", \"int16\", \"int24\", \"int32\", \"float\", \"double\", \"mulaw\", \"alaw\" Not all combinations of header format and sample format are possible. If number of frames is less than zero, all samples from the starting frame to the end of the buffer are written. If opening a file to be used by DiskOut ugen then you will want to set \"leave file open\" to one, otherwise set it to zero. If \"leave file open\" is set to one then the file is created, but no frames are written until the DiskOut ugen does so. Asynchronous.Replies to sender with /done /b_write bufNum when complete. /b_free Free buffer data.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "write",
+      "type": "method",
+      "signature": "write (optional. default = -1, see below)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "method",
+      "signature": "buffer (optional. default = 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "open",
+      "type": "method",
+      "signature": "open (optional. default = 0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 27,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.708214"
+}

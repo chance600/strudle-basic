@@ -1,0 +1,99 @@
+{
+  "chunk_id": "f1a65cc0fcaccffdf85e568d288967c0",
+  "content": "an optional instance of Condition used for evaluating this.... args one or more valid OSC messages..sync(condition, bundles, latency) Send a /sync message to the server, which will reply with the message /synced when all pending asynchronous commands have been completed.Arguments: condition an optional instance of Condition used for evaluating this.bundles one or more OSC messages which will be bundled before the sync message (thus ensuring that they will arrive before the /sync message).latency allows for the message to be evaluated at a specific point in the future.Discussion: This may be slightly less safe than sendMsgSync under UDP on a wide area network, as packets may arrive out of order, but on a local network should be okay. Under TCP this should always be safe.( Routine.run { var c; // create a condition variable to control execution of the Routine c = Condition.new; s.bootSync(c); \\BOOTED.postln; s.sendMsgSync(c, \"/b_alloc\", 0, 44100, 2); s.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "run",
+      "type": "function",
+      "signature": "run { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sync",
+      "type": "method",
+      "signature": ".sync(condition, bundles, latency)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bootSync",
+      "type": "method",
+      "signature": ".bootSync(c)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsgSync",
+      "type": "method",
+      "signature": ".sendMsgSync(c, \"/b_alloc\", 0, 44100, 2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "message",
+      "type": "method",
+      "signature": "message (thus ensuring that they will arrive before the /sync message)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 44,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.371801"
+}

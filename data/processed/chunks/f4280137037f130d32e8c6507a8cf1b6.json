@@ -1,0 +1,181 @@
+{
+  "chunk_id": "f4280137037f130d32e8c6507a8cf1b6",
+  "content": "0.1, 1, 1, 2) * amp; sines = SinOsc.ar(freqs +.t [0, 0.5]).cubed.sum; // A mix of 4 oscillators Out.ar(out, sines * env); }, [0, 0.1, 0]).add; ) x = Synth(\\arrayarg); x.setn(\\freqs, [440, 441, 442, 443]); // Values outside of the array bounds are ignored -- // 0 is dropped x.setn(\\freqs, [300, 400, 500, 600, 0]); x.release; // Mr. McCartney's more complex example ( fork { z = Synth(\\arrayarg); 2.wait; 10.do { z.setn(\\freqs, { exprand(200, 800.0) } ! 4); (2 ** (0..3).choose * 0.2).wait; }; z.set(\\amp, -40.dbamp); 10.do { z.setn(\\freqs, { exprand(200, 800.0) } ! 4); (2 ** (0..3).choose * 0.2).wait; }; 2.wait; z.release; }; ) ⧉✔ Wrapping Example: 'factory' production of effects defs // The makeEffect function below wraps a simpler function within itself and provides // a crossfade into the effect (so you can add it without clicks), control over wet // and dry mix, etc. // Such functionality is useful for a variety of effects, and SynthDef-wrap // lets you reuse the common code.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 149,
+        "end": 165,
+        "content": "Synth(\\arrayarg)"
+      },
+      {
+        "language": "supercollider",
+        "start": 379,
+        "end": 395,
+        "content": "Synth(\\arrayarg)"
+      },
+      {
+        "language": "supercollider",
+        "start": 496,
+        "end": 516,
+        "content": "set(\\amp, -40.dbamp)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "fork",
+      "type": "function",
+      "signature": "fork { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prand",
+      "type": "classe",
+      "signature": "prand",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mix",
+      "type": "classe",
+      "signature": "mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(freqs +.t [0, 0.5])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setn",
+      "type": "method",
+      "signature": ".setn(\\freqs, [440, 441, 442, 443])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\amp, -40.dbamp)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\arrayarg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "example",
+      "type": "method",
+      "signature": "example ( fork { z = Synth(\\arrayarg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "effect",
+      "type": "method",
+      "signature": "effect (so you can add it without clicks)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 24,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.250039"
+}

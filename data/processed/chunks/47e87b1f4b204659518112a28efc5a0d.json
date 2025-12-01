@@ -1,0 +1,92 @@
+{
+  "chunk_id": "47e87b1f4b204659518112a28efc5a0d",
+  "content": "ents. The default action prints a message..peakCPU .avgCPU Get peak and average CPU usage..latency .latency = value The current latency of the server. See Scheduling and Server timing for details..sampleRate An integer representing the nominal sample rate of the server; in other words, the sample rate that was requested of the server when it was booted..actualSampleRate A floating-point number representing the current hardware sample rate, which may drift..numSynths Get number of running Synths..numGroups Get the number of Groups..numUGens Get the number of running UGens..numSynthDefs Get number of loaded SynthDefinitions..pid Get process ID of the running server (if not internal)..addr .addr = netAddr The network address of the server as a NetAddr..maxNumClients If known, the maximum number of clients allowed on the server. Otherwise, the value of ServerOptions: -maxLogins, which is what will be requested after the server boots.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "method",
+      "signature": "server (if not internal)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 22,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.530306"
+}

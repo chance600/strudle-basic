@@ -1,0 +1,162 @@
+{
+  "chunk_id": "4bda2a179b634c35699625f55af2591d",
+  "content": "eight : 512 , mode : 'P2D' }) ``` ```strudel p1 . hide () // p1.show() to revert ``` ```strudel p1 . hide () // p1.show() to revert ``` ```strudel s0 . init ({ src : p1 . canvas }) ``` ```strudel s0 . init ({ src : p1 . canvas }) ``` ```strudel p1 . noStroke () p1 . fill ( 255 , 0 , 100 ) ``` ```strudel p1 . noStroke () p1 . fill ( 255 , 0 , 100 ) ``` ```strudel p1 . draw = () => { p1 . fill ( p1 . mouseX / 5 , p1 . mouseY / 5 , 255 , 100 ) p1 . rect ( p1 . mouseX , p1 . mouseY , 30 , 30 ) } ``` ```strudel p1 . draw = () => { p1 . fill ( p1 . mouseX / 5 , p1 . mouseY / 5 , 255 , 100 ) p1 . rect ( p1 . mouseX , p1 . mouseY , 30 , 30 ) } ``` ```strudel p1 . clear () for ( let i = 0 ; i < 50 ; i ++ ) p1 . rect ( 20 , 20 , p1 . width / 50 * i , p1 . height / 50 * i ) ``` ```strudel p1 . clear () for ( let i = 0 ; i < 50 ; i ++ ) p1 . rect ( 20 , 20 , p1 . width / 50 * i , p1 . height / 50 * i ) ``` ```strudel p1 . noLoop (); p1 . clear () p1 . colorMode ( p1 . HSB ) p1 . stroke ( 0 ) p1 .",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "draw",
+      "type": "function",
+      "signature": "draw = () =>",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "hide",
+      "type": "function",
+      "signature": "hide ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "show",
+      "type": "function",
+      "signature": "show()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "init",
+      "type": "function",
+      "signature": "init ({ src : p1 . canvas })",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noStroke",
+      "type": "function",
+      "signature": "noStroke ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "function",
+      "signature": "fill ( 255 , 0 , 100 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "function",
+      "signature": "rect ( p1 . mouseX , p1 . mouseY , 30 , 30 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "clear",
+      "type": "function",
+      "signature": "clear ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "for",
+      "type": "function",
+      "signature": "for ( let i = 0 ; i < 50 ; i ++ )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noLoop",
+      "type": "function",
+      "signature": "noLoop ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "colorMode",
+      "type": "function",
+      "signature": "colorMode ( p1 . HSB )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "stroke",
+      "type": "function",
+      "signature": "stroke ( 0 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "operator",
+      "signature": "src",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mouse",
+      "type": "operator",
+      "signature": "mouse",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "show",
+      "type": "method",
+      "signature": ".show()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mod",
+      "type": "shader",
+      "signature": "Mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 11,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.090800"
+}

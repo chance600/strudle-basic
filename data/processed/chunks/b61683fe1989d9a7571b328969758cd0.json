@@ -1,0 +1,78 @@
+{
+  "chunk_id": "b61683fe1989d9a7571b328969758cd0",
+  "content": "e1 intflags, see aboveN * floatpartial amplitude Fills a buffer with a series of sine wave partials. The first float value specifies the amplitude of the first partial, the second float value specifies the amplitude of the second partial, and so on.sine2 intflags, see aboveN * floatpartial frequency (in cycles per buffer)floatpartial amplitude Similar to sine1 except that each partial frequency is specified explicitly instead of being an integer series of partials. Non-integer partial frequencies are possible.sine3 intflags, see aboveN * floatpartial frequency (in cycles per buffer)floatpartial amplitudefloatpartial phase Similar to sine2 except that each partial may have a nonzero starting phase.cheby intflags, see aboveN * floatamplitude Fills a buffer with a series of chebyshev polynomials, which can be defined as:cheby(n) = amplitude * cos(n * acos(x)) â§â The first float value specifies the amplitude for n = 1, the second float value specifies the amplitude for n = 2, and so",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequency",
+      "type": "method",
+      "signature": "frequency (in cycles per buffer)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "cheby",
+      "type": "method",
+      "signature": "cheby(n)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "cos",
+      "type": "method",
+      "signature": "cos(n * acos(x)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 37,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.266265"
+}

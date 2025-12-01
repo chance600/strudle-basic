@@ -1,0 +1,71 @@
+{
+  "chunk_id": "c4c4cff78db8e114fdc105cef299f958",
+  "content": "o resampling:coarse: 1 for original, 2 for half, 3 for a third and so onWaveloss​Made by Calum Gunn. Divides an audio stream into tiny segments, using the signal's zero-crossings as segment boundaries, and discards a fraction of them. Takes a number between 1 and 100, denoted the percentage of segments to drop. The SuperCollider manual describes the Waveloss effect this way:Divide an audio stream into tiny segments, using the signal's zero-crossings as segment boundaries, and discard a fraction of them (i.e. replace them with silence of the same length). The technique was described by Trevor Wishart in a lecture. Parameters: the filter drops drop out of out of chunks. mode can be 1 to drop chunks in a simple deterministic fashion (e.g. always dropping the first 30 out of a set of 40 segments), or 2 to drop chunks randomly but in an appropriate proportion.)mode: ???waveloss: ???Krush​Made by Ben Gold from Sonic Pi's krush.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "them",
+      "type": "method",
+      "signature": "them (i.e. replace them with silence of the same length)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fashion",
+      "type": "method",
+      "signature": "fashion (e.g. always dropping the first 30 out of a set of 40 segments)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:49.076166"
+}

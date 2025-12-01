@@ -1,0 +1,1306 @@
+{
+  "summary": {
+    "num_queries": 16,
+    "latency_ms": {
+      "mean": 15.79994524945505,
+      "median": 8.188416482880712,
+      "p95": 24.225917004514486
+    },
+    "precision_by_domain": {
+      "supercollider": 1.0,
+      "hydra": 1.0
+    },
+    "keyword_hit_rate_by_domain": {
+      "supercollider": 0.3875,
+      "hydra": 0.0125
+    },
+    "catalog_hit_rate_by_domain": {
+      "supercollider": 0.1625,
+      "hydra": 0.0
+    },
+    "top_k": 10,
+    "model": "BAAI/bge-small-en"
+  },
+  "queries": [
+    {
+      "query": "supercollider in",
+      "expected_domain": "supercollider",
+      "latency_ms": 77.62795797316357,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.6,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 355,
+          "score": 0.8727552890777588,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 643,
+          "score": 0.8583613038063049,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 398,
+          "score": 0.8580132722854614,
+          "source_type": "supercollider",
+          "chunk_id": "d61e99d044e97b8953886e3512251445",
+          "chunk_path": "data/processed/chunks/d61e99d044e97b8953886e3512251445.json"
+        },
+        {
+          "faiss_id": 192,
+          "score": 0.8580132722854614,
+          "source_type": "supercollider",
+          "chunk_id": "9d9e4557d00f479439fedee85e26733c",
+          "chunk_path": "data/processed/chunks/9d9e4557d00f479439fedee85e26733c.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.854344367980957,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.8541235327720642,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 515,
+          "score": 0.853013277053833,
+          "source_type": "supercollider",
+          "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+          "chunk_path": "data/processed/chunks/a39147d7e0d1a5b31cc165e95ecfa831.json"
+        },
+        {
+          "faiss_id": 324,
+          "score": 0.8525269031524658,
+          "source_type": "supercollider",
+          "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+          "chunk_path": "data/processed/chunks/9ebbf50a388512ec568387ad46f5e641.json"
+        },
+        {
+          "faiss_id": 671,
+          "score": 0.8506061434745789,
+          "source_type": "supercollider",
+          "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+          "chunk_path": "data/processed/chunks/2fe2f99fa7986bd994a206253105db94.json"
+        },
+        {
+          "faiss_id": 152,
+          "score": 0.8501650094985962,
+          "source_type": "supercollider",
+          "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+          "chunk_path": "data/processed/chunks/c5f921347e7824ebb44e71762ae57a24.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider server",
+      "expected_domain": "supercollider",
+      "latency_ms": 8.48112505627796,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.4,
+      "catalog_hit_rate@10": 0.2,
+      "results": [
+        {
+          "faiss_id": 643,
+          "score": 0.9055252075195312,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 398,
+          "score": 0.9009965658187866,
+          "source_type": "supercollider",
+          "chunk_id": "d61e99d044e97b8953886e3512251445",
+          "chunk_path": "data/processed/chunks/d61e99d044e97b8953886e3512251445.json"
+        },
+        {
+          "faiss_id": 192,
+          "score": 0.9009965658187866,
+          "source_type": "supercollider",
+          "chunk_id": "9d9e4557d00f479439fedee85e26733c",
+          "chunk_path": "data/processed/chunks/9d9e4557d00f479439fedee85e26733c.json"
+        },
+        {
+          "faiss_id": 515,
+          "score": 0.8964442014694214,
+          "source_type": "supercollider",
+          "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+          "chunk_path": "data/processed/chunks/a39147d7e0d1a5b31cc165e95ecfa831.json"
+        },
+        {
+          "faiss_id": 355,
+          "score": 0.8871997594833374,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 666,
+          "score": 0.8808863162994385,
+          "source_type": "supercollider",
+          "chunk_id": "2e6e78de618f32f7618acb06596303fa",
+          "chunk_path": "data/processed/chunks/2e6e78de618f32f7618acb06596303fa.json"
+        },
+        {
+          "faiss_id": 671,
+          "score": 0.8765026330947876,
+          "source_type": "supercollider",
+          "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+          "chunk_path": "data/processed/chunks/2fe2f99fa7986bd994a206253105db94.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.8756760358810425,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.8752692937850952,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 324,
+          "score": 0.87245774269104,
+          "source_type": "supercollider",
+          "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+          "chunk_path": "data/processed/chunks/9ebbf50a388512ec568387ad46f5e641.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider waitForBoot",
+      "expected_domain": "supercollider",
+      "latency_ms": 24.225917004514486,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.2,
+      "catalog_hit_rate@10": 0.2,
+      "results": [
+        {
+          "faiss_id": 515,
+          "score": 0.8486977219581604,
+          "source_type": "supercollider",
+          "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+          "chunk_path": "data/processed/chunks/a39147d7e0d1a5b31cc165e95ecfa831.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.847200870513916,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 355,
+          "score": 0.8469738960266113,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.8459789752960205,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 550,
+          "score": 0.8454506993293762,
+          "source_type": "supercollider",
+          "chunk_id": "773fc6cfa91bf749fb754b2f45b6fc7d",
+          "chunk_path": "data/processed/chunks/773fc6cfa91bf749fb754b2f45b6fc7d.json"
+        },
+        {
+          "faiss_id": 214,
+          "score": 0.8454506993293762,
+          "source_type": "supercollider",
+          "chunk_id": "c8bad293dac638dfed094cd81f1af67a",
+          "chunk_path": "data/processed/chunks/c8bad293dac638dfed094cd81f1af67a.json"
+        },
+        {
+          "faiss_id": 643,
+          "score": 0.8448545932769775,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 398,
+          "score": 0.8441147804260254,
+          "source_type": "supercollider",
+          "chunk_id": "d61e99d044e97b8953886e3512251445",
+          "chunk_path": "data/processed/chunks/d61e99d044e97b8953886e3512251445.json"
+        },
+        {
+          "faiss_id": 192,
+          "score": 0.8441147804260254,
+          "source_type": "supercollider",
+          "chunk_id": "9d9e4557d00f479439fedee85e26733c",
+          "chunk_path": "data/processed/chunks/9d9e4557d00f479439fedee85e26733c.json"
+        },
+        {
+          "faiss_id": 74,
+          "score": 0.842191755771637,
+          "source_type": "supercollider",
+          "chunk_id": "3fbf4f2cc98d926752c8e3c286fa0246",
+          "chunk_path": "data/processed/chunks/3fbf4f2cc98d926752c8e3c286fa0246.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider doWhenBooted",
+      "expected_domain": "supercollider",
+      "latency_ms": 22.827333013992757,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 321,
+          "score": 0.8703206181526184,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 355,
+          "score": 0.8673743009567261,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 324,
+          "score": 0.8649240136146545,
+          "source_type": "supercollider",
+          "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+          "chunk_path": "data/processed/chunks/9ebbf50a388512ec568387ad46f5e641.json"
+        },
+        {
+          "faiss_id": 695,
+          "score": 0.8628840446472168,
+          "source_type": "supercollider",
+          "chunk_id": "105dac0b5848a525a55faf592bf00b33",
+          "chunk_path": "data/processed/chunks/105dac0b5848a525a55faf592bf00b33.json"
+        },
+        {
+          "faiss_id": 318,
+          "score": 0.8626729249954224,
+          "source_type": "supercollider",
+          "chunk_id": "04bdcc2b7b60295c116e6012b8d5bb98",
+          "chunk_path": "data/processed/chunks/04bdcc2b7b60295c116e6012b8d5bb98.json"
+        },
+        {
+          "faiss_id": 152,
+          "score": 0.8624510169029236,
+          "source_type": "supercollider",
+          "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+          "chunk_path": "data/processed/chunks/c5f921347e7824ebb44e71762ae57a24.json"
+        },
+        {
+          "faiss_id": 643,
+          "score": 0.8624255657196045,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 515,
+          "score": 0.8623443841934204,
+          "source_type": "supercollider",
+          "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+          "chunk_path": "data/processed/chunks/a39147d7e0d1a5b31cc165e95ecfa831.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.861372709274292,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 671,
+          "score": 0.8584752082824707,
+          "source_type": "supercollider",
+          "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+          "chunk_path": "data/processed/chunks/2fe2f99fa7986bd994a206253105db94.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider SynthDef",
+      "expected_domain": "supercollider",
+      "latency_ms": 7.288582972250879,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.5,
+      "catalog_hit_rate@10": 0.4,
+      "results": [
+        {
+          "faiss_id": 152,
+          "score": 0.9232030510902405,
+          "source_type": "supercollider",
+          "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+          "chunk_path": "data/processed/chunks/c5f921347e7824ebb44e71762ae57a24.json"
+        },
+        {
+          "faiss_id": 695,
+          "score": 0.9152147769927979,
+          "source_type": "supercollider",
+          "chunk_id": "105dac0b5848a525a55faf592bf00b33",
+          "chunk_path": "data/processed/chunks/105dac0b5848a525a55faf592bf00b33.json"
+        },
+        {
+          "faiss_id": 318,
+          "score": 0.9143528938293457,
+          "source_type": "supercollider",
+          "chunk_id": "04bdcc2b7b60295c116e6012b8d5bb98",
+          "chunk_path": "data/processed/chunks/04bdcc2b7b60295c116e6012b8d5bb98.json"
+        },
+        {
+          "faiss_id": 638,
+          "score": 0.9048028588294983,
+          "source_type": "supercollider",
+          "chunk_id": "5d585eb0ab7b7e861d4f9a59bbbcd844",
+          "chunk_path": "data/processed/chunks/5d585eb0ab7b7e861d4f9a59bbbcd844.json"
+        },
+        {
+          "faiss_id": 286,
+          "score": 0.9048028588294983,
+          "source_type": "supercollider",
+          "chunk_id": "cb2ff03f1ffee24bfb6d30a93d271d38",
+          "chunk_path": "data/processed/chunks/cb2ff03f1ffee24bfb6d30a93d271d38.json"
+        },
+        {
+          "faiss_id": 594,
+          "score": 0.894705057144165,
+          "source_type": "supercollider",
+          "chunk_id": "c662178a2aaa0da5f3c5d8aaef1aabf7",
+          "chunk_path": "data/processed/chunks/c662178a2aaa0da5f3c5d8aaef1aabf7.json"
+        },
+        {
+          "faiss_id": 316,
+          "score": 0.894705057144165,
+          "source_type": "supercollider",
+          "chunk_id": "b9d74e278faa1dd385ab6ed0a86bbc0f",
+          "chunk_path": "data/processed/chunks/b9d74e278faa1dd385ab6ed0a86bbc0f.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.8902523517608643,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 417,
+          "score": 0.887407660484314,
+          "source_type": "supercollider",
+          "chunk_id": "119902764981389c90be96b9e2764be9",
+          "chunk_path": "data/processed/chunks/119902764981389c90be96b9e2764be9.json"
+        },
+        {
+          "faiss_id": 120,
+          "score": 0.887407660484314,
+          "source_type": "supercollider",
+          "chunk_id": "23d14199b8d162b5d90c8ec8774713b9",
+          "chunk_path": "data/processed/chunks/23d14199b8d162b5d90c8ec8774713b9.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider synthdef",
+      "expected_domain": "supercollider",
+      "latency_ms": 6.82312500430271,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.5,
+      "catalog_hit_rate@10": 0.4,
+      "results": [
+        {
+          "faiss_id": 152,
+          "score": 0.9232030510902405,
+          "source_type": "supercollider",
+          "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+          "chunk_path": "data/processed/chunks/c5f921347e7824ebb44e71762ae57a24.json"
+        },
+        {
+          "faiss_id": 695,
+          "score": 0.9152147769927979,
+          "source_type": "supercollider",
+          "chunk_id": "105dac0b5848a525a55faf592bf00b33",
+          "chunk_path": "data/processed/chunks/105dac0b5848a525a55faf592bf00b33.json"
+        },
+        {
+          "faiss_id": 318,
+          "score": 0.9143528938293457,
+          "source_type": "supercollider",
+          "chunk_id": "04bdcc2b7b60295c116e6012b8d5bb98",
+          "chunk_path": "data/processed/chunks/04bdcc2b7b60295c116e6012b8d5bb98.json"
+        },
+        {
+          "faiss_id": 638,
+          "score": 0.9048028588294983,
+          "source_type": "supercollider",
+          "chunk_id": "5d585eb0ab7b7e861d4f9a59bbbcd844",
+          "chunk_path": "data/processed/chunks/5d585eb0ab7b7e861d4f9a59bbbcd844.json"
+        },
+        {
+          "faiss_id": 286,
+          "score": 0.9048028588294983,
+          "source_type": "supercollider",
+          "chunk_id": "cb2ff03f1ffee24bfb6d30a93d271d38",
+          "chunk_path": "data/processed/chunks/cb2ff03f1ffee24bfb6d30a93d271d38.json"
+        },
+        {
+          "faiss_id": 594,
+          "score": 0.894705057144165,
+          "source_type": "supercollider",
+          "chunk_id": "c662178a2aaa0da5f3c5d8aaef1aabf7",
+          "chunk_path": "data/processed/chunks/c662178a2aaa0da5f3c5d8aaef1aabf7.json"
+        },
+        {
+          "faiss_id": 316,
+          "score": 0.894705057144165,
+          "source_type": "supercollider",
+          "chunk_id": "b9d74e278faa1dd385ab6ed0a86bbc0f",
+          "chunk_path": "data/processed/chunks/b9d74e278faa1dd385ab6ed0a86bbc0f.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.8902523517608643,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 417,
+          "score": 0.887407660484314,
+          "source_type": "supercollider",
+          "chunk_id": "119902764981389c90be96b9e2764be9",
+          "chunk_path": "data/processed/chunks/119902764981389c90be96b9e2764be9.json"
+        },
+        {
+          "faiss_id": 120,
+          "score": 0.887407660484314,
+          "source_type": "supercollider",
+          "chunk_id": "23d14199b8d162b5d90c8ec8774713b9",
+          "chunk_path": "data/processed/chunks/23d14199b8d162b5d90c8ec8774713b9.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider in",
+      "expected_domain": "supercollider",
+      "latency_ms": 6.616999977268279,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.6,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 355,
+          "score": 0.8727552890777588,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 643,
+          "score": 0.8583613038063049,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 398,
+          "score": 0.8580132722854614,
+          "source_type": "supercollider",
+          "chunk_id": "d61e99d044e97b8953886e3512251445",
+          "chunk_path": "data/processed/chunks/d61e99d044e97b8953886e3512251445.json"
+        },
+        {
+          "faiss_id": 192,
+          "score": 0.8580132722854614,
+          "source_type": "supercollider",
+          "chunk_id": "9d9e4557d00f479439fedee85e26733c",
+          "chunk_path": "data/processed/chunks/9d9e4557d00f479439fedee85e26733c.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.854344367980957,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.8541235327720642,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 515,
+          "score": 0.853013277053833,
+          "source_type": "supercollider",
+          "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+          "chunk_path": "data/processed/chunks/a39147d7e0d1a5b31cc165e95ecfa831.json"
+        },
+        {
+          "faiss_id": 324,
+          "score": 0.8525269031524658,
+          "source_type": "supercollider",
+          "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+          "chunk_path": "data/processed/chunks/9ebbf50a388512ec568387ad46f5e641.json"
+        },
+        {
+          "faiss_id": 671,
+          "score": 0.8506061434745789,
+          "source_type": "supercollider",
+          "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+          "chunk_path": "data/processed/chunks/2fe2f99fa7986bd994a206253105db94.json"
+        },
+        {
+          "faiss_id": 152,
+          "score": 0.8501650094985962,
+          "source_type": "supercollider",
+          "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+          "chunk_path": "data/processed/chunks/c5f921347e7824ebb44e71762ae57a24.json"
+        }
+      ]
+    },
+    {
+      "query": "supercollider out",
+      "expected_domain": "supercollider",
+      "latency_ms": 7.308458967600018,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.3,
+      "catalog_hit_rate@10": 0.1,
+      "results": [
+        {
+          "faiss_id": 355,
+          "score": 0.8646670579910278,
+          "source_type": "supercollider",
+          "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+          "chunk_path": "data/processed/chunks/54bd483a0cc4adb49c0dfe02fec49e05.json"
+        },
+        {
+          "faiss_id": 149,
+          "score": 0.8533263206481934,
+          "source_type": "supercollider",
+          "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+          "chunk_path": "data/processed/chunks/3cf3c6150563538180f294b9f396a2f8.json"
+        },
+        {
+          "faiss_id": 321,
+          "score": 0.8528794646263123,
+          "source_type": "supercollider",
+          "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+          "chunk_path": "data/processed/chunks/4a455eaf5384838f89a0efa231fe1e42.json"
+        },
+        {
+          "faiss_id": 643,
+          "score": 0.8525943756103516,
+          "source_type": "supercollider",
+          "chunk_id": "f05b047294a7718156432509100b5270",
+          "chunk_path": "data/processed/chunks/f05b047294a7718156432509100b5270.json"
+        },
+        {
+          "faiss_id": 671,
+          "score": 0.8511199951171875,
+          "source_type": "supercollider",
+          "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+          "chunk_path": "data/processed/chunks/2fe2f99fa7986bd994a206253105db94.json"
+        },
+        {
+          "faiss_id": 398,
+          "score": 0.8491873741149902,
+          "source_type": "supercollider",
+          "chunk_id": "d61e99d044e97b8953886e3512251445",
+          "chunk_path": "data/processed/chunks/d61e99d044e97b8953886e3512251445.json"
+        },
+        {
+          "faiss_id": 192,
+          "score": 0.8491873741149902,
+          "source_type": "supercollider",
+          "chunk_id": "9d9e4557d00f479439fedee85e26733c",
+          "chunk_path": "data/processed/chunks/9d9e4557d00f479439fedee85e26733c.json"
+        },
+        {
+          "faiss_id": 318,
+          "score": 0.8486312627792358,
+          "source_type": "supercollider",
+          "chunk_id": "04bdcc2b7b60295c116e6012b8d5bb98",
+          "chunk_path": "data/processed/chunks/04bdcc2b7b60295c116e6012b8d5bb98.json"
+        },
+        {
+          "faiss_id": 137,
+          "score": 0.8481987118721008,
+          "source_type": "supercollider",
+          "chunk_id": "dbabb073b00f1a213c64292864f993e7",
+          "chunk_path": "data/processed/chunks/dbabb073b00f1a213c64292864f993e7.json"
+        },
+        {
+          "faiss_id": 324,
+          "score": 0.8477954268455505,
+          "source_type": "supercollider",
+          "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+          "chunk_path": "data/processed/chunks/9ebbf50a388512ec568387ad46f5e641.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra osc",
+      "expected_domain": "hydra",
+      "latency_ms": 21.7469580238685,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 36,
+          "score": 0.8884512186050415,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8875576853752136,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8874517679214478,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8872790932655334,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8868484497070312,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8863064050674438,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8852665424346924,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8851670026779175,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8830560445785522,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 611,
+          "score": 0.8826740980148315,
+          "source_type": "hydra",
+          "chunk_id": "443715ee5962311a3faf9d634d7c0351",
+          "chunk_path": "data/processed/chunks/443715ee5962311a3faf9d634d7c0351.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra rotate",
+      "expected_domain": "hydra",
+      "latency_ms": 21.98983303969726,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 320,
+          "score": 0.8705492615699768,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 536,
+          "score": 0.8664902448654175,
+          "source_type": "hydra",
+          "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+          "chunk_path": "data/processed/chunks/afa5346f4b99d5aceda53cebe9a1a66e.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8658366203308105,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8652393817901611,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 36,
+          "score": 0.8637955784797668,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8633209466934204,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.863075852394104,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8629329204559326,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8627529144287109,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 151,
+          "score": 0.8611097931861877,
+          "source_type": "hydra",
+          "chunk_id": "01c2c96d57fa84a5276a9994515a01a3",
+          "chunk_path": "data/processed/chunks/01c2c96d57fa84a5276a9994515a01a3.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra add",
+      "expected_domain": "hydra",
+      "latency_ms": 8.119207981508225,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 320,
+          "score": 0.8968261480331421,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8943532705307007,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 36,
+          "score": 0.8918377161026001,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8896036148071289,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 536,
+          "score": 0.8866579532623291,
+          "source_type": "hydra",
+          "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+          "chunk_path": "data/processed/chunks/afa5346f4b99d5aceda53cebe9a1a66e.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8862115144729614,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 151,
+          "score": 0.8857558965682983,
+          "source_type": "hydra",
+          "chunk_id": "01c2c96d57fa84a5276a9994515a01a3",
+          "chunk_path": "data/processed/chunks/01c2c96d57fa84a5276a9994515a01a3.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8848255276679993,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8833982944488525,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8832696676254272,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra diff",
+      "expected_domain": "hydra",
+      "latency_ms": 8.297124993987381,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 36,
+          "score": 0.8863664865493774,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8861758708953857,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8821367025375366,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8818134665489197,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8817741870880127,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8816694617271423,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8804666996002197,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 536,
+          "score": 0.8804415464401245,
+          "source_type": "hydra",
+          "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+          "chunk_path": "data/processed/chunks/afa5346f4b99d5aceda53cebe9a1a66e.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8779517412185669,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8774442672729492,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra out",
+      "expected_domain": "hydra",
+      "latency_ms": 7.738124986644834,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.1,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 432,
+          "score": 0.8581640124320984,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.856404721736908,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 36,
+          "score": 0.8559545278549194,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8555895090103149,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8543174266815186,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 536,
+          "score": 0.8539528250694275,
+          "source_type": "hydra",
+          "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+          "chunk_path": "data/processed/chunks/afa5346f4b99d5aceda53cebe9a1a66e.json"
+        },
+        {
+          "faiss_id": 429,
+          "score": 0.8539037704467773,
+          "source_type": "hydra",
+          "chunk_id": "4eb236395087c2ab7c56d0e0832cce87",
+          "chunk_path": "data/processed/chunks/4eb236395087c2ab7c56d0e0832cce87.json"
+        },
+        {
+          "faiss_id": 377,
+          "score": 0.8539037704467773,
+          "source_type": "hydra",
+          "chunk_id": "c22e6b1e51833aa3349f1b88f63283c6",
+          "chunk_path": "data/processed/chunks/c22e6b1e51833aa3349f1b88f63283c6.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8530594706535339,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8527690768241882,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra sin",
+      "expected_domain": "hydra",
+      "latency_ms": 8.257624984253198,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 124,
+          "score": 0.877311110496521,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8773102164268494,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8741082549095154,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8740793466567993,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8740349411964417,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8740339875221252,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8731370568275452,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        },
+        {
+          "faiss_id": 36,
+          "score": 0.8705995082855225,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8686088919639587,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 536,
+          "score": 0.8684833645820618,
+          "source_type": "hydra",
+          "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+          "chunk_path": "data/processed/chunks/afa5346f4b99d5aceda53cebe9a1a66e.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra Mod",
+      "expected_domain": "hydra",
+      "latency_ms": 7.998750021215528,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 36,
+          "score": 0.8886562585830688,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8859549760818481,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8842161893844604,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8833799362182617,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8831303119659424,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 611,
+          "score": 0.882675051689148,
+          "source_type": "hydra",
+          "chunk_id": "443715ee5962311a3faf9d634d7c0351",
+          "chunk_path": "data/processed/chunks/443715ee5962311a3faf9d634d7c0351.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8801423907279968,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8789118528366089,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8769177198410034,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8753853440284729,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        }
+      ]
+    },
+    {
+      "query": "hydra mod",
+      "expected_domain": "hydra",
+      "latency_ms": 7.451999990735203,
+      "precision@10": 1.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": 36,
+          "score": 0.8886562585830688,
+          "source_type": "hydra",
+          "chunk_id": "23f38ffcd5e05666830b957b14bf9220",
+          "chunk_path": "data/processed/chunks/23f38ffcd5e05666830b957b14bf9220.json"
+        },
+        {
+          "faiss_id": 124,
+          "score": 0.8859549760818481,
+          "source_type": "hydra",
+          "chunk_id": "111791e29f20f4263093cbae5f5b4cb2",
+          "chunk_path": "data/processed/chunks/111791e29f20f4263093cbae5f5b4cb2.json"
+        },
+        {
+          "faiss_id": 320,
+          "score": 0.8842161893844604,
+          "source_type": "hydra",
+          "chunk_id": "e160cf28de97a881f029d6f13feb0860",
+          "chunk_path": "data/processed/chunks/e160cf28de97a881f029d6f13feb0860.json"
+        },
+        {
+          "faiss_id": 690,
+          "score": 0.8833799362182617,
+          "source_type": "hydra",
+          "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+          "chunk_path": "data/processed/chunks/aa77b90afa53115672d694c94f0298a6.json"
+        },
+        {
+          "faiss_id": 174,
+          "score": 0.8831303119659424,
+          "source_type": "hydra",
+          "chunk_id": "c9093747edd50803e10295a47ba02fe4",
+          "chunk_path": "data/processed/chunks/c9093747edd50803e10295a47ba02fe4.json"
+        },
+        {
+          "faiss_id": 611,
+          "score": 0.882675051689148,
+          "source_type": "hydra",
+          "chunk_id": "443715ee5962311a3faf9d634d7c0351",
+          "chunk_path": "data/processed/chunks/443715ee5962311a3faf9d634d7c0351.json"
+        },
+        {
+          "faiss_id": 486,
+          "score": 0.8801423907279968,
+          "source_type": "hydra",
+          "chunk_id": "76e69778ff86de819cec109105ab8d06",
+          "chunk_path": "data/processed/chunks/76e69778ff86de819cec109105ab8d06.json"
+        },
+        {
+          "faiss_id": 154,
+          "score": 0.8789118528366089,
+          "source_type": "hydra",
+          "chunk_id": "61c8c5a61ac3a1b5aa785a7a9356e123",
+          "chunk_path": "data/processed/chunks/61c8c5a61ac3a1b5aa785a7a9356e123.json"
+        },
+        {
+          "faiss_id": 432,
+          "score": 0.8769177198410034,
+          "source_type": "hydra",
+          "chunk_id": "3e885fdac315b32df5a68c5830bc6316",
+          "chunk_path": "data/processed/chunks/3e885fdac315b32df5a68c5830bc6316.json"
+        },
+        {
+          "faiss_id": 272,
+          "score": 0.8753853440284729,
+          "source_type": "hydra",
+          "chunk_id": "377587c9bb68a0cb35e970016b31d45c",
+          "chunk_path": "data/processed/chunks/377587c9bb68a0cb35e970016b31d45c.json"
+        }
+      ]
+    }
+  ]
+}

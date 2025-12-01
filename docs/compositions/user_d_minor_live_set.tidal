@@ -1,0 +1,79 @@
+-- user_d_minor_live_set.tidal
+-- Cohesive, ready-to-play live set built on SuperDirt built-ins
+-- Sections: Intro → Groove A → Groove B → Break → Finale
+-- Evaluate each section block as you perform; stop with `hush`
+
+-- Tempo (≈108 BPM). In Tidal: bpm ≈ cps * 120
+setcps (0.9)
+
+-- Global comforts
+let hall = 0.35
+let shine = 0.25
+
+-- =====================
+-- Intro (space + simple pulse)
+-- Evaluate these to start
+once $ sound "~"
+d1 $ s "bd ~ bd ~" # gain 0.9 # room hall # size 0.6
+d2 $ s "~ sd"       # gain 0.8 # room hall # delay 0.25 # crush 2
+d3 $ s "ch(5,16)"   # gain 0.7 # hpf 5000 # shape shine # pan rand
+
+-- =====================
+-- Groove A (foundation drums + minor motif)
+-- Stop Intro (optional): `solo d1` then evaluate below
+d1 $ s "bd(3,8)" # lpf 600 # gain 1.0
+d2 $ s "sd(5,8)" # room hall # gain 0.85
+d3 $ s "ch(11,16)" # hpf 4500 # shape 0.3 # gain 0.75
+
+-- Minor motif using SuperDirt synth (supersaw responds to n/scale)
+d4 $ n (slow 2 $ "0 2 3 5 7 5 3 2")
+    # s "supersaw"
+    # scale "minor"
+    # resonance 0.2
+    # cutoff (range 800 2400 $ slow 4 $ sine)
+    # room hall # size 0.8 # gain 0.85
+
+-- =====================
+-- Groove B (trap-adjacent swing + pad)
+-- Evaluate to transition; optionally `unsolo` all
+let swing = 1.125
+d1 $ jux (iter 2) $ s "bd(3,8,2) bd(1,8)" # gain 1.0 # shape 0.2
+  |+| sometimesBy 0.3 (fast swing $ s "bd*2")
+d2 $ s "sd(3,8) ~ sd(2,8)" # room (hall+0.15) # gain 0.9
+d3 $ off 0.125 (|+| speed 1.25) $ s "ch(9,16)" # hpf 6000 # shape 0.35
+
+-- Pad layer (superhammond)
+d4 $ n (slow 4 $ "0 3 5 7")
+    # s "superhammond"
+    # scale "minor"
+    # sustain 0.75 # legato 1
+    # room (hall+0.2) # size 0.85 # gain 0.8
+
+-- =====================
+-- Break (reduce, widen space)
+-- Use during a drop; then re-enter Finale
+hush
+once $ sound "~"
+d2 $ s "sd(1,8)" # room 0.6 # size 0.9 # slow 2 # gain 0.7
+d4 $ n (slow 3 $ "0 ~ 5 ~ 7 ~ 5 ~")
+    # s "superhammond"
+    # scale "minor"
+    # room 0.6 # size 0.9 # gain 0.75
+
+-- =====================
+-- Finale (energy + variation)
+-- Bring everything back with added hat rolls
+d1 $ s "bd(5,16,2) bd(3,16)" # gain 1.0 # shape 0.25
+d2 $ s "sd(5,16)" # room hall # gain 0.9
+d3 $ stack [ s "ch(13,16)" # hpf 5500 # shape 0.35
+           , fast 2 $ s "oh(3,8)" # gain 0.65 # room 0.2 ]
+d4 $ n (slow 2 $ "0 2 3 5 7 5 3 2")
+    # s "supersaw" # scale "minor"
+    # resonance 0.25 # cutoff (range 900 2800 $ fast 2 $ tri)
+    # room 0.4 # size 0.7 # gain 0.9
+
+-- =====================
+-- Utilities
+-- Stop all: hush
+-- Mute one: `solo dX` / `unsolo` to return
+-- Record: use Dirt/SuperCollider recording or Tidal OSC capture

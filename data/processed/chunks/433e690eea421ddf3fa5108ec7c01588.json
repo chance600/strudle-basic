@@ -1,0 +1,187 @@
+{
+  "chunk_id": "433e690eea421ddf3fa5108ec7c01588",
+  "content": "g3.kr(cfreq, 0.1); mfreq = Lag3.kr(mfreq, 0.1); rq = Ramp.kr(rq, 0.1); zout = RLPF.ar(zin, LFNoise1.kr(rate, mfreq, cfreq), rq, 10).distort * 0.15; // replace the incoming bus with the effected version ReplaceOut.ar(out, zout); }).add; SynthDef(\"modulate\", { |out = 0, freq = 1, center = 440, plusMinus = 110| Out.kr(out, SinOsc.kr(freq, 0, plusMinus, center)); }).add; ) // execute these one at a time // y is playing on bus 0 y = Synth(\"moto-rev\", [\"out\", 0]); // z is reading from bus 0 and replacing that; It must be *after* y z = Synth.after(y, \"wah\", [\"out\", 0]); // stop the wah-ing z.run(false); // resume the wah-ing z.run(true); // add a rlpf after that, reading and writing to the same buss x = Synth.after(z, \"rlpf\", [\"out\", 0]); // create another rlpf after x t = Synth.after(x, \"rlpf\", [\"out\", 0]); x.set(\"ffreq\", 400); x.set(\\ffreq, 800); // Symbols work for control names too // Now let's modulate x's ffreq arg // First get a control Bus b = Bus.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 236,
+        "end": 359,
+        "content": "SynthDef(\"modulate\", { |out = 0, freq = 1, center = 440, plusMinus = 110| Out.kr(out, SinOsc.kr(freq, 0, plusMinus, center)"
+      },
+      {
+        "language": "supercollider",
+        "start": 432,
+        "end": 461,
+        "content": "Synth(\"moto-rev\", [\"out\", 0])"
+      },
+      {
+        "language": "supercollider",
+        "start": 815,
+        "end": 832,
+        "content": "set(\"ffreq\", 400)"
+      },
+      {
+        "language": "supercollider",
+        "start": 836,
+        "end": 852,
+        "content": "set(\\ffreq, 800)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "RLPF",
+      "type": "classe",
+      "signature": "RLPF",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rlpf",
+      "type": "classe",
+      "signature": "rlpf",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(cfreq, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(zin, LFNoise1.kr(rate, mfreq, cfreq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "after",
+      "type": "method",
+      "signature": ".after(y, \"wah\", [\"out\", 0])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "run",
+      "type": "method",
+      "signature": ".run(false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\"ffreq\", 400)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\"modulate\", { |out = 0, freq = 1, center = 440, plusMinus = 110| Out.kr(out, SinOsc.kr(freq, 0, plusMinus, center)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\"moto-rev\", [\"out\", 0])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 16,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.912644"
+}

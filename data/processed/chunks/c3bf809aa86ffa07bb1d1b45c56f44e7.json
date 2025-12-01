@@ -1,0 +1,85 @@
+{
+  "chunk_id": "c3bf809aa86ffa07bb1d1b45c56f44e7",
+  "content": "nts: condition an optional instance of Condition used for evaluating this..sendMsgSync(condition ... args) Send the following message to the server and wait until it has completed before resuming the thread.Arguments: condition an optional instance of Condition used for evaluating this.... args one or more valid OSC messages..sync(condition, bundles, latency) Send a /sync message to the server, which will reply with the message /synced when all pending asynchronous commands have been completed.Arguments: condition an optional instance of Condition used for evaluating this.bundles one or more OSC messages which will be bundled before the sync message (thus ensuring that they will arrive before the /sync message).latency allows for the message to be evaluated at a specific point in the future.Discussion: This may be slightly less safe than sendMsgSync under UDP on a wide area network, as packets may arrive out of order, but on a local network should be okay.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsgSync",
+      "type": "method",
+      "signature": ".sendMsgSync(condition ... args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sync",
+      "type": "method",
+      "signature": ".sync(condition, bundles, latency)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "message",
+      "type": "method",
+      "signature": "message (thus ensuring that they will arrive before the /sync message)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 43,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.682937"
+}

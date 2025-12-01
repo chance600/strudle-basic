@@ -1,0 +1,106 @@
+{
+  "chunk_id": "3ef484dc128ec33af170df4f9b3d567b",
+  "content": "ple rate and device (s.options.sampleRate = â¦; s.options.device = \"â¦\") 4. reboot the server: \"s.reboot\" â§â Some insights about common Server issues can be found on the FAQ Server IssuesClass Methods Server.new(name, addr, options, clientID) Create a new Server instance.Arguments: name a symbol; each Server object is stored in one global classvariable under its name.addr an optional instance of NetAddr, providing host and port. The default is the localhost address using port 57110; the same as the local server.options an optional instance of ServerOptions. If nil, an instance of ServerOptions will be created, using the default values.clientID an integer. In multi-client situations, every client can be given separate ranges for Nodes, Buffers, or Busses. In normal usage, the server will supply an ID automatically when a client registers for the notifications so you should not need to supply one here. N.B.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(name, addr, options, clientID)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "device",
+      "type": "method",
+      "signature": "device (s.options.sampleRate = â¦; s.options.device = \"â¦\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.429861"
+}

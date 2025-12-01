@@ -1,0 +1,115 @@
+{
+  "chunk_id": "ee18fc29b2c35431ed2719028d1b975a",
+  "content": "\"<.4 .8 1 1.2 1.4 1.6 1.8 2>/8\" ) . fast ( 1 ) . note ( ) . clip ( 1 ) . s ( 'kalimba' ) . delay ( .2 ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello. about strudel is a JavaScript version of tidalcycles , which is a popular live coding language for music, written in Haskell. You can find the source code at github . Please consider to support this project to ensure ongoing development 💖 CODE_BLOCKS:",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_32.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1622,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 49,
+        "end": 57,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 73,
+        "end": 88,
+        "content": "s ( 'kalimba' )"
+      },
+      {
+        "language": "javascript",
+        "start": 91,
+        "end": 103,
+        "content": "delay ( .2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 36,
+        "end": 46,
+        "content": "fast ( 1 )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "fast",
+      "type": "function",
+      "signature": "fast ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "clip",
+      "type": "function",
+      "signature": "clip ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "function",
+      "signature": "delay ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "operator",
+      "signature": "delay",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "operator",
+      "signature": "fast",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "stack",
+    "note",
+    "sound",
+    "javascript",
+    "fast",
+    "sample",
+    "cat",
+    "felix",
+    "delay",
+    "slow",
+    "repl",
+    "also",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.305451"
+}

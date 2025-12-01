@@ -1,0 +1,41 @@
+{
+  "chunk_id": "3513c5271a8f7cf7b3483560de7525b7",
+  "content": "rity Function glossary",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1783,
+    "code_blocks": 0,
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "oscillator",
+    "june",
+    "numeric",
+    "iteration",
+    "geometry",
+    "render",
+    "modularity",
+    "pixelate",
+    "edit",
+    "image",
+    "hydra",
+    "portuguese",
+    "updating",
+    "diff",
+    "instead",
+    "output",
+    "clicks",
+    "processor",
+    "textures",
+    "kaleid"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-03T23:31:47.922640"
+}

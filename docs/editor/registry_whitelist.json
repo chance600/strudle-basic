@@ -1,0 +1,13 @@
+{
+  "macros": [
+    "sceneRamp",
+    "sceneRelax",
+    "sceneHalf",
+    "rampLead",
+    "relaxLead",
+    "tightenBd",
+    "softenBd",
+    "widenPad",
+    "layer"
+  ]
+}

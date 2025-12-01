@@ -1,0 +1,99 @@
+{
+  "chunk_id": "637f5f201214bc7c785e3c115b52393d",
+  "content": "quit has failed.watchShutDown a boolean to tell the server whether to watch status during shutdown..reboot(func, onFailure) quit and restart the server applicationArguments: func a function that is called between quit and (re-)boot.onFailure A function that is called when quit has failed..freeAll free all nodes in this server.status query the server status.notify .notify = flag The server sends notifications, for example, if a node was created, a 'tr' message from a SendTrig, or a /done action. If flag is set to false, these messages will not be sent to this client. The default is true. If true the server will respond with a clientID (scsynth only) which can be useful in multi-client situations. If this is different from any previously received ID new allocators will be created. See Local vs. Remote Servers, Multi-client Configurations for more information..ping(n: 1, wait: 0.1, func) measure the time between server and client, which may vary.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reboot",
+      "type": "method",
+      "signature": ".reboot(func, onFailure)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ping",
+      "type": "method",
+      "signature": ".ping(n: 1, wait: 0.1, func)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "and",
+      "type": "method",
+      "signature": "and (re-)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "clientID",
+      "type": "method",
+      "signature": "clientID (scsynth only)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 18,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.862361"
+}

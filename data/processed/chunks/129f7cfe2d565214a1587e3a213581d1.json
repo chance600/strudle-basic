@@ -1,0 +1,50 @@
+{
+  "chunk_id": "129f7cfe2d565214a1587e3a213581d1",
+  "content": "i><li class=\"theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed\"><div class=\"menu__list-item-collapsible\"><a class=\"menu__link menu__link--sublist menu__link--sublist-caret\" aria-expanded=\"false\" href=\"/docs/reference/even-more\">Reference</a></div></li></ul></nav></div></aside><main class=\"docMainContainer_gTbr\"><div class=\"container padding-top--md padding-bottom--lg\"><div class=\"row\"><div class=\"col docItemCol_VOVn\"><div class=\"docItemContainer_Djhp\"><article><nav class=\"theme-doc-breadcrumbs breadcrumbsContainer_Z_bl\" aria-label=\"Breadcrumbs\"><ul class=\"breadcrumbs\" itemscope=\"\" itemtype=\"https://schema.org/BreadcrumbList\"><li class=\"breadcrumbs__item\"><a aria-label=\"Home page\" class=\"breadcrumbs__link\" href=\"/\"><svg viewBox=\"0 0 24 24\" class=\"breadcrumbHomeIcon_OVgt\"><path d=\"M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.447243"
+}

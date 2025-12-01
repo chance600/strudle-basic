@@ -1,0 +1,169 @@
+{
+  "chunk_id": "9d262d24c8451c56000046231fe73424",
+  "content": "slides up in pitch, negative slides downdecay (0): for a different envelope shapeaccelerate (0): for constant pitch glidesuperzow​Phased saws:decay (0): for envelope shapingaccelerate (0): for pitch bendslide (1): how fast it moves through the phasedetune (1): for oscillator detuningsupertron​Feedback PWM:accelerate (0): pitch-glidevoice (0): number of voicesdetune (0): detune amountd1 $ s \"supertron\" # octave 3 # accelerate \"0.2\"superreese​Vaguely Reese-like synth:accelerate (0): pitch-glide.voice (0): number of voicesdetune (0): detune amountsupernoise​Digital noise in several flavors with a bandpass filter:superstatic​Impulse noise with a fadein/fadeout.voice: at 0 is a digital noise for which “n” controls rate, at 1 is Brown+White noise for which “n” controls knee frequencyaccelerate: causes glide in n, “rate” will cause it to repeatpitch1: scales the bandpass frequency (which tracks “n”)slide: works like accelerate on the bandpassresonance: is the filter",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "saw",
+      "type": "classe",
+      "signature": "saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "voice",
+      "type": "method",
+      "signature": ".voice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "downdecay",
+      "type": "method",
+      "signature": "downdecay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "shapeaccelerate",
+      "type": "method",
+      "signature": "shapeaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "method",
+      "signature": "decay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "shapingaccelerate",
+      "type": "method",
+      "signature": "shapingaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bendslide",
+      "type": "method",
+      "signature": "bendslide (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "phasedetune",
+      "type": "method",
+      "signature": "phasedetune (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": "accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidevoice",
+      "type": "method",
+      "signature": "glidevoice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "voicesdetune",
+      "type": "method",
+      "signature": "voicesdetune (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequency",
+      "type": "method",
+      "signature": "frequency (which tracks “n”)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.432259"
+}

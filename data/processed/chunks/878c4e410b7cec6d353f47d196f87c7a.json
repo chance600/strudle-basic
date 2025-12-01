@@ -1,0 +1,214 @@
+{
+  "chunk_id": "878c4e410b7cec6d353f47d196f87c7a",
+  "content": "s and calls. Source: Sandin Image Processor # You can continue adding transformations to this chain. For example: Repeat: For more available sources and transformations, see the interactive function reference. The logic is to start with a source (such as osc(), shape(), or noise()), and then add transformations to geometry and color (such as .rotate(), .kaleid(), .pixelate() ), and in the end always connect the chain of transformations to the output screen .out() . Code concepts # What is an error? # Sometimes, you will try to run a line of code, and nothing will happen. If you have an error you’ll notice text in red at the left-bottom on your screen. Something like ‘Unexpected token ‘.’ (in red) will appear. This doesn’t affect your code, but you won’t be able to continue coding until you fix the error. Usually it is a typing error or something related to the syntax. What is a comment? # // Hello I’m a comment line. I’m a text that won’t change your code.",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/getting started_1762214830.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10233,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 262,
+        "end": 269,
+        "content": "shape()"
+      },
+      {
+        "language": "javascript",
+        "start": 274,
+        "end": 281,
+        "content": "noise()"
+      },
+      {
+        "language": "javascript",
+        "start": 345,
+        "end": 353,
+        "content": "rotate()"
+      },
+      {
+        "language": "javascript",
+        "start": 356,
+        "end": 364,
+        "content": "kaleid()"
+      },
+      {
+        "language": "javascript",
+        "start": 367,
+        "end": 377,
+        "content": "pixelate()"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "source",
+      "type": "function",
+      "signature": "source (such as osc()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "type": "function",
+      "signature": "shape()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noise",
+      "type": "function",
+      "signature": "noise()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "type": "function",
+      "signature": "color (such as .rotate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "kaleid",
+      "type": "function",
+      "signature": "kaleid()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "function",
+      "signature": "pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "type": "operator",
+      "signature": "shape",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noise",
+      "type": "operator",
+      "signature": "noise",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "operator",
+      "signature": "rotate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "kaleid",
+      "type": "operator",
+      "signature": "kaleid",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "operator",
+      "signature": "pixelate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "time",
+      "type": "operator",
+      "signature": "time",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "method",
+      "signature": ".rotate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "kaleid",
+      "type": "method",
+      "signature": ".kaleid()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "method",
+      "signature": ".pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "method",
+      "signature": ".out()",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "modifies",
+    "scroll",
+    "show",
+    "repeat",
+    "this",
+    "olivia",
+    "hello",
+    "mastodon",
+    "usually",
+    "iteration",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "code",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:48.523348"
+}

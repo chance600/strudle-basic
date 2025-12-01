@@ -1,0 +1,141 @@
+{
+  "chunk_id": "dde643280333de89a22730e0ea2c1c70",
+  "content": "m' key..unmute unmute the server. This can also be toggled from the Server window with the 'm' key..reorder(nodeList, target, addAction: 'addToHead') Move the nodes in nodeList to the location specified by target and addAction, placing them there in the order indicated by nodeList.Discussion: Any nodes which have already been freed will be skipped. Passing nil for target and addAction will result in the location being the head of the default group.g = Group.new; x = Array.fill(5, { Synth(\\default) }); s.queryAllNodes; s.reorder(x, g, \\addToTail); s.queryAllNodes; â§â .inputBus Return a Bus object that represents the input audio bus..outputBus Return a Bus object that represents the output audio bus.Information and debugging .dumpOSC(code: 1) Arguments: code 0turn dumping OFF.1print the parsed contents of the message.2print the contents in hexadecimal.3print both the parsed and hexadecimal representations of the contents.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 487,
+        "end": 502,
+        "content": "Synth(\\default)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reorder",
+      "type": "method",
+      "signature": ".reorder(nodeList, target, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": ".fill(5, { Synth(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "dumpOSC",
+      "type": "method",
+      "signature": ".dumpOSC(code: 1)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 20,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.899915"
+}

@@ -1,0 +1,50 @@
+{
+  "chunk_id": "3ed7e7b6acafb5c2d9a2d68feac9d251",
+  "content": "code>: a pattern of numbers. Specifies whether <code>delaytime</code> is calculated relative to cps. When set to 1, <code>delaytime</code> is a direct multiple of a cycle.</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"reverb\">Reverb<a class=\"hash-link\" href=\"#reverb\" title=\"Direct link to heading\">​</a></h4><p><strong>Tidal</strong> default reverb effect, by Jost Muxfeld and James McCartney. Values from 0 to 1:</p><ul><li><code>dry</code>: dry amount</li><li><code>room</code>: room size</li><li><code>size</code> / <code>sz</code>: metaphor for depth</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"leslie\">Leslie<a class=\"hash-link\" href=\"#leslie\" title=\"Direct link to heading\">​</a></h4><p>Emulation of a Leslie speaker: speakers rotating in a wooden amplified cabinet:</p><ul><li><code>leslie</code>: dry and wet amount</li><li><code>lrate</code>: modulation rate (<code>6.7</code> for fast, <code>0.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 18,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.439587"
+}

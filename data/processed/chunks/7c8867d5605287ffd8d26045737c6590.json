@@ -1,0 +1,57 @@
+{
+  "chunk_id": "7c8867d5605287ffd8d26045737c6590",
+  "content": "rch-Button\" aria-label=\"Search\"><span class=\"DocSearch-Button-Container\"><svg width=\"20\" height=\"20\" class=\"DocSearch-Search-Icon\" viewBox=\"0 0 20 20\"><path d=\"M14.386 14.386l4.0877 4.0877-4.0877-4.0877c-2.9418 2.9419-7.7115 2.9419-10.6533 0-2.9419-2.9418-2.9419-7.7115 0-10.6533 2.9418-2.9419 7.7115-2.9419 10.6533 0 2.9419 2.9418 2.9419 7.7115 0 10.6533z\" stroke=\"currentColor\" fill=\"none\" fill-rule=\"evenodd\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg><span class=\"DocSearch-Button-Placeholder\">Search</span></span><span class=\"DocSearch-Button-Keys\"></span></button></div></div></div><div role=\"presentation\" class=\"navbar-sidebar__backdrop\"></div></nav><div id=\"docusaurus_skipToContent_fallback\" class=\"main-wrapper mainWrapper_z2l0 docsWrapper_BCFX\"><button aria-label=\"Scroll back to top\" class=\"clean-btn theme-back-to-top-button backToTopButton_sjWU\" type=\"button\"></button><div class=\"docPage__5DB\"><aside class=\"theme-doc-sidebar-container docSidebarContainer_b6E3\"><div",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.679458"
+}

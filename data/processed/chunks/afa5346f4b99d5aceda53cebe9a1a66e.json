@@ -1,0 +1,27 @@
+{
+  "chunk_id": "afa5346f4b99d5aceda53cebe9a1a66e",
+  "content": "{'url': 'https://hydra.ojack.xyz/hydra-docs-v2/docs/learning/getting-started/', 'timestamp': 1762215595, 'hash': '3ddf02897b5052cb', 'content_type': 'docs', 'identifier': 'hydra_docs_v2_docs_learning_getting_started', 'page_type': 'documentation', 'path': 'hydra-docs-v2/docs/learning/getting-started/', 'suite': 'hydra'}",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_getting_started_1762215595.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://hydra.ojack.xyz/hydra-docs-v2/docs/learning/getting-started/",
+      "timestamp": 1762215595,
+      "hash": "3ddf02897b5052cb",
+      "content_type": "docs",
+      "identifier": "hydra_docs_v2_docs_learning_getting_started",
+      "page_type": "documentation",
+      "path": "hydra-docs-v2/docs/learning/getting-started/",
+      "suite": "hydra"
+    },
+    "file_size": 321,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.980286"
+}

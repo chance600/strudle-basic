@@ -1,0 +1,92 @@
+{
+  "chunk_id": "0f69ea99cf3d85a602813d76d91d3deb",
+  "content": "msg[1].postln }, '/hey', argTemplate: ['you']); m.sendMsg(\"/hey\", \"you\"); // oscdef will respond m.sendMsg(\"/hey\", \"there\"); // oscdef will not respond, filtered out by argTemplate OSCdef(\\argtest, argTemplate: nil); // this has no effect m.sendMsg(\"/hey\", \"you\"); // oscdef will respond m.sendMsg(\"/hey\", \"there\"); // oscdef will not respond, still filtered out by argTemplate OSCdef(\\argtest).free; // in order to get rid of the argTemplate, free the def... OSCdef(\\argtest, { |msg ... args| msg[1].postln }, '/hey'); // ... and recreate it. m.sendMsg(\"/hey\", \"you\"); // oscdef will respond m.sendMsg(\"/hey\", \"there\"); // oscdef will respond ⧉✔ Timing in incoming bundles The time argument indicates the time the message was sent plus, if given, the latency added to the bundle:( OSCdef(\\x, { |msg, time| \"reception time: %\\nscheduling time: %\\ndelta: %\\n\\n\".postf(Main.elapsedTime, time, time - Main.elapsedTime) }, \\time); n = NetAddr(\"127.0.0.1\", 57120); ) ( n.sendBundle(0.0, [\\time]); n.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_OSCdef_1762228652_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7794,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\"/hey\", \"you\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postf",
+      "type": "method",
+      "signature": ".postf(Main.elapsedTime, time, time - Main.elapsedTime)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendBundle",
+      "type": "method",
+      "signature": ".sendBundle(0.0, [\\time])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "OSCdef",
+      "type": "method",
+      "signature": "OSCdef(\\argtest, argTemplate: nil)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "NetAddr",
+      "type": "method",
+      "signature": "NetAddr(\"127.0.0.1\", 57120)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "abstractresponderfunc",
+    "generally",
+    "thus",
+    "arguments",
+    "note",
+    "classes",
+    "template",
+    "methods",
+    "array",
+    "boolean",
+    "main",
+    "function",
+    "changed",
+    "synth",
+    "while",
+    "this",
+    "abstractdispatcher",
+    "source",
+    "class",
+    "supercollider"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 10,
+  "processing_timestamp": "2025-11-09T17:54:49.350964"
+}

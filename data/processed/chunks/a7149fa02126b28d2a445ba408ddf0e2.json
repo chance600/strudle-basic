@@ -1,0 +1,99 @@
+{
+  "chunk_id": "a7149fa02126b28d2a445ba408ddf0e2",
+  "content": ", midinote: 69, amp: 0.1)).play; /* The NodeTreeView window dynamically displays active synth nodes. Initially, it shows the first node, and upon each refresh, it retains the previous node while adding a new one. This results in the display of one or two subsequent nodes at each interval. */ // stop updating plotTree: s.nodeTreeView.stop; // start updating plotTree: s.nodeTreeView.start; // stop the playback of the pattern: x.stop; s.nodeTreeView.close; â§â Arguments: interval Polling interval.( s.waitForBoot { // Open a plotTree window with a refresh rate of 2 seconds: s.plotTree(2); // Define and play a repeating pattern that generates a new synth every 0.5 seconds: x = Pn((dur: 0.5, midinote: 69, amp: 0.1)).play; /* Since the plotTree window refreshes every 2 seconds, displaying only the most recent node, the first node will appear after a 2-second delay (once four notes have played), meaning only every fourth synth node is visible. */ 5.wait; // wait for 5 seconds. x.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "waitForBoot",
+      "type": "function",
+      "signature": "waitForBoot { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "splay",
+      "type": "classe",
+      "signature": "splay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "plotTree",
+      "type": "method",
+      "signature": ".plotTree(2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pn",
+      "type": "method",
+      "signature": "Pn((dur: 0.5, midinote: 69, amp: 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "method",
+      "signature": "delay (once four notes have played)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 35,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.455067"
+}

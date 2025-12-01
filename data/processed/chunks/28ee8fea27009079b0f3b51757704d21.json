@@ -1,0 +1,64 @@
+{
+  "chunk_id": "28ee8fea27009079b0f3b51757704d21",
+  "content": "as its interface. A set of messages that implement a specific kind behaviour is known as a protocol. An object's interface may include several protocols which allow the object to interact in several different contexts. For example all objects implement the 'dependancy' protocol which allow the object to notify other dependant objects that the object has changed and that the dependant should do any necessary action to update itself. An object's internal state may only be changed by sending it messages. This allows the implementation of the object to be hidden from the client. The advantage to this is that the client does not depend on the object's implementation and that that implementation can be changed without having to change the client. See Messages for more information about messages.Classes, Instance Variables, Methods An object's class contains the description of the object's data and operations. A class also describes how to create an object which is an instance of that class.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Guides_Intro-to-Objects_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 4741,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "classes",
+    "terminology",
+    "methods",
+    "some",
+    "this",
+    "others",
+    "class",
+    "supercollider",
+    "many",
+    "instance",
+    "objects",
+    "summary",
+    "polymorphism",
+    "intro",
+    "variables",
+    "stream",
+    "object",
+    "messages",
+    "still",
+    "language"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.241212"
+}

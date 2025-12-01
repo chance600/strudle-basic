@@ -1,0 +1,140 @@
+{
+  "chunk_id": "f8aff8b5a483c7304d3d801ea6a084ea",
+  "content": "cify the amount of blending by adding a separate parameter to .blend(), for example .blend(o1, 0.9).There are multiple blend modes in hydra, similar to blend modes you might find in a graphics program such as photoshop or gimp. See the function reference for more possibilities.Modulation #While blend functions combine the colors from two visual sources, modulate functions use the colors from one source to affect the geometry of the second source. This creates a sort of warping or distorting effect. An analogy in the real world would be looking through a texture glass window. modulate() does not change color or luminosity but distorts one visual source using another visual source.Using the same sources from above, we can use an oscillator to modulate or warp the camera image:You can add a second parameter to the modulate() function to control the amount of warping: modulate(o1, 0.9).",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_getting_started_1762215595.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 9115,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 63,
+        "end": 70,
+        "content": "blend()"
+      },
+      {
+        "language": "javascript",
+        "start": 85,
+        "end": 99,
+        "content": "blend(o1, 0.9)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "blend",
+      "type": "function",
+      "signature": "blend()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "modulate",
+      "type": "function",
+      "signature": "modulate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "modulate",
+      "type": "operator",
+      "signature": "modulate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "operator",
+      "signature": "blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mult",
+      "type": "operator",
+      "signature": "mult",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o1",
+      "type": "operator",
+      "signature": "o1",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "method",
+      "signature": ".blend()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mod",
+      "type": "shader",
+      "signature": "Mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "canvas",
+    "modifies",
+    "gardeniteration",
+    "scroll",
+    "show",
+    "repeat",
+    "adding",
+    "this",
+    "olivia",
+    "hello",
+    "usually",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 11,
+  "processing_timestamp": "2025-11-09T17:54:49.412355"
+}

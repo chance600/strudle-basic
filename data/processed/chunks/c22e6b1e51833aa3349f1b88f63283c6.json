@@ -1,0 +1,57 @@
+{
+  "chunk_id": "c22e6b1e51833aa3349f1b88f63283c6",
+  "content": "s://hydra.ojack.xyz. Close the top window by clicking the [x] in the top right. Change some numbers. Type ctrl+shift+enter to run the code (or use the triangle run button on the top right corner). Have fun! There is no “wrong” way to code in hydra :] Next steps # For a more in-depth introduction, see the “Getting Started” page. For an overview of available guides and resources, see the “learning” area. June 6, 2025 Edit this page Next steps ```strudel ctrl+shift+enter ```",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/quick start_1762214829.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1287,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "code",
+      "type": "function",
+      "signature": "code (or use the triangle run button on the top right corner)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "world",
+    "record",
+    "there",
+    "clicks",
+    "book",
+    "embed",
+    "updating",
+    "getting",
+    "output",
+    "hello",
+    "june",
+    "javascript",
+    "close",
+    "next",
+    "iteration",
+    "hydra",
+    "start",
+    "started",
+    "glsl"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:49.075077"
+}

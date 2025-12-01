@@ -1,0 +1,9 @@
+{
+  "input_source": "data/raw/hydra_docs/api/reference_1762215592.html",
+  "mode": "render",
+  "input_chars": 1344,
+  "snippet_chars": 0,
+  "snippet_present": false,
+  "success": false,
+  "stderr": "No hydra code snippet found in input file"
+}

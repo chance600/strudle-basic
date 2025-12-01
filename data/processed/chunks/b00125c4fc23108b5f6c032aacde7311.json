@@ -1,0 +1,57 @@
+{
+  "chunk_id": "b00125c4fc23108b5f6c032aacde7311",
+  "content": "plain\"> # amp1 1</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # amp2 1</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # amp3 0.8</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # amp4 0</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # amp5 0.8</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # amp6 1</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # ratio2 2</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # ratio3 8</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # ratio4 5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # ratio5 5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 45,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:48.365585"
+}

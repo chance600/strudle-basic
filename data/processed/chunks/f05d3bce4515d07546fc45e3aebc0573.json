@@ -1,0 +1,92 @@
+{
+  "chunk_id": "f05d3bce4515d07546fc45e3aebc0573",
+  "content": "~dirt = dirt; ~out = synthBus; ~dryBus = dryBus; ~effectBus = globalEffectBus; ~numChannels = dirt.numChannels; ~server = server; ~notFound = { \"no synth or sample named '%' could be found.\".format(~s).postln; }; } } }",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 130,
+        "end": 211,
+        "content": "~notFound = { \"no synth or sample named '%' could be found.\".format(~s).postln; }"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "notFound",
+      "type": "function",
+      "signature": "~notFound = {",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(~s)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.458022"
+}

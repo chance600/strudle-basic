@@ -1,0 +1,134 @@
+{
+  "chunk_id": "08756ebe3ea16ad319afb45cc71dc3ae",
+  "content": "event } readFileIfNecessary { |event| var buffer = event[\\bufferObject]; if(buffer.notNil) { buffer.readWithInfo(onComplete: { event[\\notYetRead] = false }) } } makeEventForBuffer { |buffer, metaData| var baseFreq = 60.midicps; var baseFreqToMetaFreqRatio = metaData !? _[\\baseFreqToMetaFreqRatio] ? 1.0; ^( buffer: buffer.bufnum, bufferObject: buffer, notYetRead: doNotReadYet, instrument: this.instrumentForBuffer(buffer), stretchInstrument: this.stretchInstrumentForBuffer(buffer), bufNumFrames: buffer.numFrames, bufNumChannels: buffer.numChannels, baseFreqToMetaFreqRatio: baseFreqToMetaFreqRatio, metaDataTuneRatio: { if(~metatune.notNil) { ~metatune.linexp(0.0, 1.0, 1.0, ~baseFreqToMetaFreqRatio) } { 1.0 } }, unitDuration: { buffer.duration * baseFreq / (~freq.value * ~metaDataTuneRatio.value) }, hash: buffer.identityHash, note: 0 ) } instrumentForBuffer { |buffer| var needs64BitPrecision = buffer.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "readFileIfNecessary",
+      "type": "function",
+      "signature": "readFileIfNecessary { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeEventForBuffer",
+      "type": "function",
+      "signature": "makeEventForBuffer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "instrumentForBuffer",
+      "type": "function",
+      "signature": "instrumentForBuffer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readWithInfo",
+      "type": "method",
+      "signature": ".readWithInfo(onComplete: { event[\\notYetRead] = false })",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "instrumentForBuffer",
+      "type": "method",
+      "signature": ".instrumentForBuffer(buffer)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "stretchInstrumentForBuffer",
+      "type": "method",
+      "signature": ".stretchInstrumentForBuffer(buffer)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "linexp",
+      "type": "method",
+      "signature": ".linexp(0.0, 1.0, 1.0, ~baseFreqToMetaFreqRatio)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(buffer.notNil)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:48.771052"
+}

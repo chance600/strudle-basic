@@ -1,0 +1,148 @@
+{
+  "chunk_id": "a022e2dd36f848c0a9568b8cf3ed039d",
+  "content": "t on operating system if(sortFiles) { files.sort }; if(files.notEmpty) { name = name.asSymbol; this.loadSoundFilePaths(files, name, appendToExisting); \"% (%) \".postf(name, buffers[name].size); } { \"empty sample folder: %\\n\".postf(folderPath) } } loadSoundFilePaths { |filePaths, name, appendToExisting = false| filePaths.do { |filepath| try { var buf, metaData; buf = this.readSoundFile(filepath); if(buf.notNil) { metaData = this.readMetaData(filepath); this.addBuffer(name, buf, appendToExisting, metaData); appendToExisting = true; // append all others }; } { |erreur| erreur.reportError; } } } loadSoundFile { |path, name, appendToExisting = false| var buf, metaData; buf = this.readSoundFile(path); if(buf.notNil) { metaData = this.readMetaData(path); this.addBuffer(name, buf, appendToExisting, metaData); } } readSoundFile { |path| var fileExt = (path.splitext[1] ? \"\").toLower; if(fileExtensions.includesEqual(fileExt).not) { if(verbose) { \"\\nignored file: %\\n\".postf(path) }; ^nil } ^Buffer.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "loadSoundFilePaths",
+      "type": "function",
+      "signature": "loadSoundFilePaths { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "try",
+      "type": "function",
+      "signature": "try { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFile",
+      "type": "function",
+      "signature": "loadSoundFile { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSoundFile",
+      "type": "function",
+      "signature": "readSoundFile { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFilePaths",
+      "type": "method",
+      "signature": ".loadSoundFilePaths(files, name, appendToExisting)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postf",
+      "type": "method",
+      "signature": ".postf(name, buffers[name].size)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSoundFile",
+      "type": "method",
+      "signature": ".readSoundFile(filepath)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readMetaData",
+      "type": "method",
+      "signature": ".readMetaData(filepath)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addBuffer",
+      "type": "method",
+      "signature": ".addBuffer(name, buf, appendToExisting, metaData)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "includesEqual",
+      "type": "method",
+      "signature": ".includesEqual(fileExt)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(sortFiles)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:49.505005"
+}

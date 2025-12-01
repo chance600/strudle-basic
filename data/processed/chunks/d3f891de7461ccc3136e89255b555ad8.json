@@ -1,0 +1,50 @@
+{
+  "chunk_id": "d3f891de7461ccc3136e89255b555ad8",
+  "content": "a data-rh=\"true\" name=\"docsearch:docusaurus_tag\" content=\"docs-default-current\"><meta data-rh=\"true\" property=\"og:title\" content=\"Audio effects | Tidal Cycles\"><meta data-rh=\"true\" name=\"description\" content=\"Basic effects\"><meta data-rh=\"true\" property=\"og:description\" content=\"Basic effects\"><link data-rh=\"true\" rel=\"icon\" href=\"/img/favicon.ico\"><link data-rh=\"true\" rel=\"canonical\" href=\"https://tidalcycles.org/docs/reference/audio_effects\"><link data-rh=\"true\" rel=\"alternate\" href=\"https://tidalcycles.org/docs/reference/audio_effects\" hreflang=\"en\"><link data-rh=\"true\" rel=\"alternate\" href=\"https://tidalcycles.org/docs/reference/audio_effects\" hreflang=\"x-default\"><link data-rh=\"true\" rel=\"preconnect\" href=\"https://J249KQ0XHA-dsn.algolia.net\" crossorigin=\"anonymous\"><link rel=\"alternate\" type=\"application/rss+xml\" href=\"/blog/rss.xml\" title=\"Tidal Cycles RSS Feed\"> <link rel=\"alternate\" type=\"application/atom+xml\" href=\"/blog/atom.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.242540"
+}

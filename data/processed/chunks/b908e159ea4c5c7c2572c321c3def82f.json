@@ -1,0 +1,120 @@
+{
+  "chunk_id": "b908e159ea4c5c7c2572c321c3def82f",
+  "content": "le(nil, x.newMsg); // Now send a message; create at the head of s' default group s.queryAllNodes; x.free; â§â After creation, use instance methods newMsg, addToHeadMsg, addToTailMsg, addBeforeMsg, addAfterMsg, addReplaceMsg to instantiate this synth on the server. See Instance Methods below.Inherited class methods Instance Methods Synth is a subclass of Node, and thus many of its most useful and important methods are documented in the Node help file..defName .defName = value Returns: the name of this Synth's SynthDef.Creation without Instantiation on the Server Use class method basicNew to create a Synth without instantiating it on the server. Then use the following instance methods:.newMsg(target, args, addAction: 'addToHead') See *new above for details of addActions and args.Returns: a message of the type s_new which can be bundled. When sent to the server this message will instantiate this synth.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newMsg",
+      "type": "method",
+      "signature": ".newMsg(target, args, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "le",
+      "type": "method",
+      "signature": "le(nil, x.newMsg)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 9,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.647528"
+}

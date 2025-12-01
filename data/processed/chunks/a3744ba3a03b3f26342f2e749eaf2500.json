@@ -1,0 +1,208 @@
+{
+  "chunk_id": "a3744ba3a03b3f26342f2e749eaf2500",
+  "content": "noise. You can set the both the scale and how fast the noise changes using the first two arguments. noise( scale = 10, offset = 0.1 ) Please note that the noise generator outputs both positive and negative values. # voronoi # Generates Voronoi shapes. You can set the scale, the speed at which they change and their blending. voronoi( scale = 5, speed = 0.3, blending = 0.3 ) shape # Generates simple polygons, You can set how many sides they have, the size radius and how smooth the edges are. shape( sides = 3, radius = 0.3, smoothing = 0.01 ) gradient # Outputs a simple gradient sequence. You can set the speed at which the blue channel oscillates. gradient( speed ) A special src # src # Accepts a texture (framebuffer) and shows it on screen, such as external sources (s0, s1, s2, s3) or a Hydra output (o0, o1, o2, o3). This allows us to include external images in our patch or to connect patches with each other.",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/sources_1762214832.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 3445,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 100,
+        "end": 133,
+        "content": "noise( scale = 10, offset = 0.1 )"
+      },
+      {
+        "language": "javascript",
+        "start": 326,
+        "end": 375,
+        "content": "voronoi( scale = 5, speed = 0.3, blending = 0.3 )"
+      },
+      {
+        "language": "javascript",
+        "start": 495,
+        "end": 545,
+        "content": "shape( sides = 3, radius = 0.3, smoothing = 0.01 )"
+      },
+      {
+        "language": "javascript",
+        "start": 653,
+        "end": 670,
+        "content": "gradient( speed )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "noise",
+      "type": "function",
+      "signature": "noise( scale = 10, offset = 0.1 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "voronoi",
+      "type": "function",
+      "signature": "voronoi( scale = 5, speed = 0.3, blending = 0.3 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "type": "function",
+      "signature": "shape( sides = 3, radius = 0.3, smoothing = 0.01 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "gradient",
+      "type": "function",
+      "signature": "gradient( speed )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "texture",
+      "type": "function",
+      "signature": "texture (framebuffer)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sources",
+      "type": "function",
+      "signature": "sources (s0, s1, s2, s3)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "output",
+      "type": "function",
+      "signature": "output (o0, o1, o2, o3)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noise",
+      "type": "operator",
+      "signature": "noise",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "voronoi",
+      "type": "operator",
+      "signature": "voronoi",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Voronoi",
+      "type": "operator",
+      "signature": "Voronoi",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "type": "operator",
+      "signature": "shape",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "gradient",
+      "type": "operator",
+      "signature": "gradient",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "operator",
+      "signature": "blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "operator",
+      "signature": "Out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "operator",
+      "signature": "src",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o0",
+      "type": "operator",
+      "signature": "o0",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o1",
+      "type": "operator",
+      "signature": "o1",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "record",
+    "oscillator",
+    "clicks",
+    "book",
+    "embed",
+    "some",
+    "blue",
+    "accepts",
+    "generates",
+    "this",
+    "scale",
+    "noise",
+    "updating",
+    "output",
+    "june",
+    "gradient",
+    "javascript",
+    "outputs",
+    "outputting"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 5,
+  "processing_timestamp": "2025-11-09T17:54:48.795802"
+}

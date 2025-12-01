@@ -1,0 +1,85 @@
+{
+  "chunk_id": "fc1bd7eb3d8eb9e38a71ff16cd0cea51",
+  "content": "d clients. See Node Notifications below for the format of the /n_info message./n_trace Trace a node. N * intnode IDs Causes a synth to print out the values of the inputs and outputs of its unit generators for one control period. Causes a group to print the node IDs and names of each node in the group for one control period./n_order Move and order a list of nodes. intadd action (0,1,2 or 3 see below)intadd target IDN * intnode IDs Move the listed nodes to the location specified by the target and add action, and place them in the order specified. Nodes which have already been freed will be ignored. add actions: 0construct the node order at the head of the group specified by the add target ID.1construct the node order at the tail of the group specified by the add target ID.2construct the node order just before the node specified by the add target ID.3construct the node order just after the node specified by the add target ID. Synth Commands /s_new Create a new synth.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "action",
+      "type": "method",
+      "signature": "action (0,1,2 or 3 see below)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 14,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.830562"
+}

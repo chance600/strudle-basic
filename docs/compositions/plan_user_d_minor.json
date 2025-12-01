@@ -1,0 +1,138 @@
+{
+  "title": "User D minor cinematic set",
+  "domain": "strudel",
+  "key": "D:minor",
+  "bpm": 120,
+  "sections": [
+    {
+      "name": "intro",
+      "duration_bars": 8,
+      "layers": [
+        {
+          "let_name": "pad",
+          "role": "pad",
+          "comment": "Cinematic pad (similar to hollow choir)",
+          "pattern": "note(\"<[d3 f3 a3] [bb2 d3 f3] [f2 a2 c3] [c3 e3 g3]>*2\")",
+          "ops": [
+            ".s(\"sine\")",
+            ".room(0.6)",
+            ".roomsize(4)",
+            ".lpf(1200)",
+            ".lpq(0.8)",
+            ".decay(1.5)"
+          ],
+          "mix": [
+            ".gain(0.32)"
+          ]
+        },
+        {
+          "let_name": "fifthDrone",
+          "role": "drone",
+          "comment": "Fifth drone: two triangles an octave apart",
+          "pattern": "stack(\n    n(\"0\").scale(\"D:minor\").note().s(\"triangle\").slow(4).gain(0.25),\n    n(\"0\").add(7).scale(\"D:minor\").note().s(\"triangle\").slow(4).gain(0.18)\n  )",
+          "ops": [
+            ".room(0.3)",
+            ".roomsize(3)"
+          ],
+          "mix": []
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "duration_bars": 16,
+      "layers": [
+        {
+          "let_name": "arp",
+          "role": "arp",
+          "comment": "Arpeggio with eighth-note feel",
+          "pattern": "n(\"0 2 4 7 9 7 4 2\").scale(\"D:minor\").note()",
+          "ops": [
+            ".s(\"sine\")",
+            ".fast(2)",
+            ".pan(sine.slow(8))",
+            ".lpf(sine.slow(4).range(800, 4000))"
+          ],
+          "mix": [
+            ".gain(0.25)"
+          ]
+        },
+        {
+          "let_name": "lead80s",
+          "role": "lead",
+          "comment": "80s-style lead: delayed with gentle low-pass",
+          "pattern": "n(\"0 2 4 7 9 7 4 2\").scale(\"D:minor\").note()",
+          "ops": [
+            ".s(\"sine\")",
+            ".delay(0.375)",
+            ".lpf(2200)",
+            ".lpq(1.2)"
+          ],
+          "mix": [
+            ".gain(0.28)"
+          ]
+        },
+        {
+          "let_name": "popSynth",
+          "role": "synth",
+          "comment": "Crunchy pop synth: square wave with crush",
+          "pattern": "n(\"0 0 7 7 9 9 7 ~\").scale(\"D:minor\").note()",
+          "ops": [
+            ".s(\"sine\")",
+            ".coarse(4)",
+            ".crush(6)",
+            ".fast(2)"
+          ],
+          "mix": [
+            ".gain(0.22)"
+          ]
+        },
+        {
+          "let_name": "sub",
+          "role": "bass",
+          "comment": "Sub bass with slight high-pass",
+          "pattern": "n(\"0 ~ 0 0 ~ 0 ~ -3\").scale(\"D:minor\").note()",
+          "ops": [
+            ".s(\"sine\")",
+            ".hpf(30)",
+            ".hpq(0.5)",
+            ".decay(0.4)"
+          ],
+          "mix": [
+            ".gain(0.5)"
+          ]
+        },
+        {
+          "let_name": "kick",
+          "role": "drums",
+          "comment": "Kick pattern",
+          "pattern": "s(\"bd ~ [bd] ~\")",
+          "ops": [],
+          "mix": [
+            ".gain(0.9)"
+          ]
+        },
+        {
+          "let_name": "hats",
+          "role": "drums",
+          "comment": "Hi-hats",
+          "pattern": "s(\"hh*16\")",
+          "ops": [],
+          "mix": [
+            ".gain(0.6)"
+          ]
+        },
+        {
+          "let_name": "clap",
+          "role": "drums",
+          "comment": "Clap",
+          "pattern": "s(\"cp ~ ~ cp\")",
+          "ops": [],
+          "mix": [
+            ".gain(0.8)"
+          ]
+        }
+      ]
+    }
+  ]
+}

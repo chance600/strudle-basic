@@ -1,0 +1,50 @@
+{
+  "chunk_id": "715a695fe4e0a6021877d34d9d1854da",
+  "content": "modulation frequency</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"tremolo\">Tremolo<a class=\"hash-link\" href=\"#tremolo\" title=\"Direct link to heading\">​</a></h4><ul><li><code>tremolodepth</code> / <code>tremdp</code>: tremolo depth</li><li><code>tremolorate</code> / <code>tremr</code>: tremolo speed</li></ul><h3 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"time-and-space\">Time and Space<a class=\"hash-link\" href=\"#time-and-space\" title=\"Direct link to heading\">​</a></h3><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"delay\">Delay<a class=\"hash-link\" href=\"#delay\" title=\"Direct link to heading\">​</a></h4><p><strong>Tidal</strong> default delay effect:</p><ul><li><code>delay</code>: wet/dry</li><li><code>delaytime</code> / <code>delayt</code>: delay time</li><li><code>delayfeedback</code> / <code>delayfb</code>: feedback amount</li><li><code>lock</code>: a pattern of numbers. Specifies whether <code>delaytime</code> is calculated relative to cps.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 17,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.156657"
+}

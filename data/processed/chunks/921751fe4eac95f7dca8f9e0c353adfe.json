@@ -1,0 +1,113 @@
+{
+  "chunk_id": "921751fe4eac95f7dca8f9e0c353adfe",
+  "content": "essage will instantiate this synth. If aGroup is a Group it will be added at the head of that group. If it is nil, it will be added at the head of the default_group of this Synth's server (as specified when *basicNew was called)..addToTailMsg(aGroup, args) See *new above for details on args.Returns: a message of the type s_new which can be bundled. When sent to the server this message will instantiate this synth. If aGroup is a Group it will be added at the tail of that group. If it is nil, it will be added at the tail of the default_group of this Synth's server (as specified when *basicNew was called)..addBeforeMsg(aNode, args) See *new above for details on args.Returns: a message of the type s_new which can be bundled. When sent to the server this message will instantiate this synth, immediately before aNode..addAfterMsg(aNode, args) See *new above for details on args.Returns: a message of the type s_new which can be bundled.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addToTailMsg",
+      "type": "method",
+      "signature": ".addToTailMsg(aGroup, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addBeforeMsg",
+      "type": "method",
+      "signature": ".addBeforeMsg(aNode, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addAfterMsg",
+      "type": "method",
+      "signature": ".addAfterMsg(aNode, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "method",
+      "signature": "server (as specified when *basicNew was called)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.234496"
+}

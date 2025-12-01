@@ -1,0 +1,196 @@
+{
+  "chunk_id": "17c824db6fd8a6d9910c2dbcadf00490",
+  "content": "delay in seconds. If time is set to false the bundle will not be sent.func The function to evaluate.bundle allows you to pass in a preexisting bundle and continue adding to it.Returns: The bundle so that it can be further used if needed.Discussion: Calling sync inside func will split the bundle and wait for asynchronous actions to complete before continuing. If an error is encountered while evaluating func this method will throw an Error and stop message deferral.s.boot; ( // send a synth def to server SynthDef(\"tpulse\", { |out = 0, freq = 700, sawFreq = 440.0| Out.ar(out, SyncSaw.ar(freq, sawFreq, 0.1)) }).add; ) // all OSC-commands generated in the function contained below will be added to a bundle // and executed simultaneously after 2 seconds. ( s.makeBundle(2.0, { x = Synth.new(\"tpulse\"); a = Bus.control.set(440); x.map(\\freq, a); }); ) x.free; // don't send ( b = s.makeBundle(false, { x = { PinkNoise.ar(0.1) * In.kr(0, 1) }.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 508,
+        "end": 610,
+        "content": "SynthDef(\"tpulse\", { |out = 0, freq = 700, sawFreq = 440.0| Out.ar(out, SyncSaw.ar(freq, sawFreq, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 821,
+        "end": 829,
+        "content": "set(440)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "saw",
+      "type": "classe",
+      "signature": "saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "PinkNoise",
+      "type": "classe",
+      "signature": "PinkNoise",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, SyncSaw.ar(freq, sawFreq, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeBundle",
+      "type": "method",
+      "signature": ".makeBundle(2.0, { x = Synth.new(\"tpulse\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(440)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "map",
+      "type": "method",
+      "signature": ".map(\\freq, a)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(0, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\"tpulse\", { |out = 0, freq = 700, sawFreq = 440.0| Out.ar(out, SyncSaw.ar(freq, sawFreq, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "send",
+      "type": "method",
+      "signature": "send ( b = s.makeBundle(false, { x = { PinkNoise.ar(0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 26,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.765822"
+}

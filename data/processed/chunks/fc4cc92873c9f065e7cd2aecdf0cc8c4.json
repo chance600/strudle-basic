@@ -1,0 +1,64 @@
+{
+  "chunk_id": "fc4cc92873c9f065e7cd2aecdf0cc8c4",
+  "content": "specifies the amplitude for n = 1, the second float value specifies the amplitude for n = 2, and so on. To eliminate a DC offset when used as a waveshaper, the wavetable is offset so that the center value is zero. Other Commands copy intsample position in destinationintsource buffer numberintsample position in sourceintnumber of samples to copy Copy samples from the source buffer to the destination buffer specified in the b_gen command. If the number of samples to copy is negative, the maximum number of samples possible is copied. Asynchronous.Replies to sender with /done when complete. Command Numbers These are the currently defined command numbers. More may be added to the end of the list in the future.enum { cmd_none = 0, cmd_notify = 1, cmd_status = 2, cmd_quit = 3, cmd_cmd = 4, cmd_d_recv = 5, cmd_d_load = 6, cmd_d_loadDir = 7, cmd_d_freeAll = 8, cmd_s_new = 9, cmd_n_trace = 10, cmd_n_free = 11, cmd_n_run = 12, cmd_n_cmd = 13, cmd_n_map = 14, cmd_n_set = 15, cmd_n_setn = 16,",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "enum",
+      "type": "function",
+      "signature": "enum { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 38,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.832983"
+}

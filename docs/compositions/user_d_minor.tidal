@@ -1,0 +1,99 @@
+-- User D minor cinematic set (TidalCycles + SuperDirt)
+-- Derived deterministically from docs/compositions/plan_user_d_minor.json
+
+-- Tempo
+setcps (120/60)
+
+-- Global notes:
+-- - Uses SuperDirt synths: sine, triangle, square, and samples: bd, hh, cp
+-- - Effects map: lpf/hpf/lpq/hpq/pan/room/roomsize/gain/coarse/crush/delay/decay
+-- - Section hints are comments; trigger each dX as desired during performance
+
+-- SECTION: intro (8 bars)
+-- pad: Cinematic pad (similar to hollow choir)
+d1 $
+  s "sine"
+  -- Approximate chordal movement via scale degrees in D:minor
+  -- Original: note("<[d3 f3 a3] [bb2 d3 f3] [f2 a2 c3] [c3 e3 g3]>*2")
+  -- Here: arpeggiated degrees that outline the same harmonic motion
+  n (slow 2 $ "0 3 7  10 0 3  5 9 0  0 4 7")
+  # scale "d:minor"
+  # room 0.6
+  # roomsize 4
+  # lpf 1200
+  # lpq 0.8
+  # decay 1.5
+  # gain 0.32
+
+-- fifthDrone: two triangles an octave apart
+d2 $
+  stack [
+    s "triangle" # n (slow 4 $ "0") # scale "d:minor" # gain 0.25,
+    s "triangle" # n (slow 4 $ "0") # scale "d:minor" # octave 1 # gain 0.18
+  ]
+  # room 0.3
+  # roomsize 3
+
+-- SECTION: build (16 bars)
+-- arp: Arpeggio with eighth-note feel
+d3 $
+  s "sine"
+  n ("0 2 4 7 9 7 4 2")
+  # scale "d:minor"
+  fast 2
+  # pan (range 0 1 $ slow 8 sine)
+  # lpf (range 800 4000 $ slow 4 sine)
+  # gain 0.25
+
+-- lead80s: delayed with gentle low-pass
+d4 $
+  s "sine"
+  n ("0 2 4 7 9 7 4 2")
+  # scale "d:minor"
+  # delay 0.375
+  # lpf 2200
+  # lpq 1.2
+  # gain 0.28
+
+-- popSynth: crunchy pop synth (square) with crush/coarse
+d5 $
+  s "square"
+  n ("0 0 7 7 9 9 7 ~")
+  # scale "d:minor"
+  fast 2
+  # coarse 4
+  # crush 6
+  # gain 0.22
+
+-- sub: bass with slight high-pass
+d6 $
+  s "sine"
+  n ("0 ~ 0 0 ~ 0 ~ -3")
+  # scale "d:minor"
+  # hpf 30
+  # hpq 0.5
+  # decay 0.4
+  # gain 0.5
+
+-- drums
+d7 $ s "bd ~ [bd] ~" # gain 0.9
+d8 $ s "hh*16"       # gain 0.6
+d9 $ s "cp ~ ~ cp"   # gain 0.8
+
+-- Combine tips:
+-- - Evaluate d1..d9 individually to layer sections.
+-- - Use solo dX / unsolo dX, or xfade for transitions.
+-- - hush to stop all.
+
+-- OPTIONAL: Built-in percussion variants (no external samples)
+-- Alt groove layers to bring energy without external packs
+d10 $ stack [ s "bd*4" # gain 0.85, s "hh(3,8)" # gain 0.55 ]
+d11 $ s "cp(3,8)" # gain 0.8 # rev 0.25
+
+-- SAMPLE STUBS: Uncomment after loading local samples and regenerating manifest
+-- ~dirt.loadSamples("/absolute/path/to/docs/compositions/samples");
+-- See docs/compositions/samples/README.md and samples_manifest.json
+-- d12 $ s "strings" # n "0 1 2" # slow 2 # room 0.7 # lpq 0.2
+-- d13 $ s "choir"   # n "0*4"   # slow 4 # room 0.8
+-- d14 $ s "808"     # n "0 1 2 3" # rev 0.5 # gain 0.9
+-- d15 $ s "nature"  # n "0 1" # slow 8 # room 0.8 # lpf 1800

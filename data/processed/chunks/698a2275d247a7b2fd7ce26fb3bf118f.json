@@ -1,0 +1,64 @@
+{
+  "chunk_id": "698a2275d247a7b2fd7ce26fb3bf118f",
+  "content": "3 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z\"></path></svg></span>caution</div><div class=\"admonitionContent_S0QG\"><p>It might get loud</p></div></div><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"squiz\">Squiz<a class=\"hash-link\" href=\"#squiz\" title=\"Direct link to heading\">​</a></h4><p>Made by Calum Gunn. Reminiscent of some weird mixture of filter, ring-modulator and pitch-shifter. Try passing multiples of <code>2</code> to it - <code>2</code>, <code>4</code>, <code>8</code> etc. The SuperCollider manual defines <code>Squiz</code> as:</p><blockquote><p>A simplistic pitch-raising algorithm. It's not meant to sound natural; its sound is reminiscent of some weird mixture of filter, ring-modulator and pitch-shifter, depending on the input. The algorithm works by cutting the signal into fragments (delimited by upwards-going zero-crossings) and squeezing those fragments in the time domain (i.e.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mix",
+      "type": "classe",
+      "signature": "mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fragments",
+      "type": "method",
+      "signature": "fragments (delimited by upwards-going zero-crossings)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 29,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.394337"
+}

@@ -1,0 +1,113 @@
+{
+  "chunk_id": "ec3338b5b160408f563b4e3990c52ea8",
+  "content": "structed maxLocalBufs metadata numChannels optimizeGraph rate removeUGen replaceUGen setControlNames storeOnce topologicalSort widthFirstUGens writeConstants writeDef writeOnce Examples Basic Argument Rates Variants Array Arguments Wrapping Example: 'factory' production of effects defs common argument names: out and gate Inline ControlSpec definitions Classes | Server > Abstractions SynthDef : Object Client-side representation of a synth definition Source: SynthDef.scSubclasses: ProxySynthDef, SynthDefOld See also: Synth, Synth Definition File Format, SynthDesc Description The server application uses synth definitions as templates for creating Synth nodes. (Methods such as Function: -play, etc. are simply conveniences which automatically create such a def.) The SynthDef class encapsulates the client-side representation of a given def, and provides methods for creating new defs, writing them to disk, and streaming them to a server.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.522512"
+}

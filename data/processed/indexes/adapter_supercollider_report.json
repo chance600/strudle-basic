@@ -1,0 +1,12 @@
+{
+  "sclang_found": false,
+  "sclang_bin": "",
+  "input_source": "data/raw/supercollider_docs/superdirt/readme_1762228647.txt",
+  "mode": "compile",
+  "code_chars": 4526,
+  "success": false,
+  "exit_code": null,
+  "stdout": "",
+  "stderr": "sclang not found on PATH; compile step skipped",
+  "duration_ms": 0
+}

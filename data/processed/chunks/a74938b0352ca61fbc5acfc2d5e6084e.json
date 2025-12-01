@@ -1,0 +1,64 @@
+{
+  "chunk_id": "a74938b0352ca61fbc5acfc2d5e6084e",
+  "content": "=\"table-of-contents__link toc-highlight\">Audio Input</a></li><li><a href=\"#other-synths-and-goodies\" class=\"table-of-contents__link toc-highlight\">Other synths and goodies</a></li></ul></li></ul></div></div></div></div></main></div></div><footer class=\"footer footer--dark\"><div class=\"container container-fluid\"><div class=\"row footer__links\"><div class=\"col footer__col\"><div class=\"footer__title\">Docs</div><ul class=\"footer__items clean-list\"><li class=\"footer__item\"><a class=\"footer__link-item\" href=\"/docs/\">TidalCycles</a></li><li class=\"footer__item\"><a class=\"footer__link-item\" href=\"/docs/community/\">Community</a></li></ul></div><div class=\"col footer__col\"><div class=\"footer__title\">Community</div><ul class=\"footer__items clean-list\"><li class=\"footer__item\"><a href=\"https://club.tidalcycles.org\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"footer__link-item\">Discourse<svg width=\"13.5\" height=\"13.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 64,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.368926"
+}

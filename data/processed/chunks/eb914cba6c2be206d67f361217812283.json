@@ -1,0 +1,34 @@
+{
+  "chunk_id": "eb914cba6c2be206d67f361217812283",
+  "content": "popular live coding language for music, written in Haskell. You can find the source code at github . Please consider to support this project to ensure ongoing development 💖 CODE_BLOCKS:",
+  "content_type": "text",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_146.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1053,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "scale",
+    "harris",
+    "note",
+    "javascript",
+    "sample",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "barry",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:37.110200"
+}

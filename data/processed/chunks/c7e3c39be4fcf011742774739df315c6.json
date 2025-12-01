@@ -1,0 +1,85 @@
+{
+  "chunk_id": "c7e3c39be4fcf011742774739df315c6",
+  "content": "f\", [\"/s_new\", \"void\", 1001, 1, 0] // completion message ] ⧉✔ Top-Level Commands /quit Quit program. Exits the synthesis server. Asynchronous.Replies to sender with /done just before completion. /notify Register to receive notifications from server int1 to receive notifications, 0 to stop receiving them.intclient ID (optional) If the first argument is 1, server will remember your return address and send you notifications; if 0, server will stop sending notifications. Asynchronous.Replies to sender with /done /notify clientID [maxLogins] when complete. If this client has registered for notifications before, this may be the same ID. Otherwise it will be a new one. Clients can use this ID in multi-client situations to avoid conflicts when allocating resources such as node IDs, bus indices, and buffer numbers. maxLogins is only returned when the client ID argument is supplied in this command. maxLogins is not supported by supernova. /status Query the status.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ID",
+      "type": "method",
+      "signature": "ID (optional)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.376749"
+}

@@ -1,0 +1,26 @@
+{
+  "chunk_id": "aa77b90afa53115672d694c94f0298a6",
+  "content": "{'url': 'https://hydra.ojack.xyz/api/', 'timestamp': 1762215592, 'hash': 'f9f78d7d6a03ba79', 'content_type': 'api', 'identifier': 'reference', 'page_type': 'api_reference', 'suite': 'hydra'}",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/api/reference_1762215592.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://hydra.ojack.xyz/api/",
+      "timestamp": 1762215592,
+      "hash": "f9f78d7d6a03ba79",
+      "content_type": "api",
+      "identifier": "reference",
+      "page_type": "api_reference",
+      "suite": "hydra"
+    },
+    "file_size": 190,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.983591"
+}

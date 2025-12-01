@@ -1,0 +1,208 @@
+{
+  "chunk_id": "00b9e4709a3ef8d67ca60b469f1bc808",
+  "content": "| outBus = bus; this.initNodeTree; } set { |...pairs| pairs.pairsDo { |key, val| defaultParentEvent.put(key, val) } } get { |key| ^defaultParentEvent.at(key) } setGlobalEffects { |...pairs| var event = ().putPairs(pairs); globalEffects.do { |x| x.set(event) }; } getGlobalEffect { |name| var effect = globalEffects.detect { |x| x.name == name }; if(effect.isNil) { Error(\"No global effect with this name: '%'\".format(name)).throw; }; ^effect } amp_ { |val| this.set(\\amp, val) } amp { ^this.get(\\amp) } fadeTime_ { |val| this.set(\\fadeTime, val) } fadeTime { ^this.get(\\fadeTime) } freeSynths { server.bind { server.sendMsg(\"/n_free\", group); this.initNodeTree } } startSendRMS { |rmsReplyRate = 8, rmsPeakLag = 3| this.getGlobalEffect(\\dirt_rms).set((rmsReplyRate: rmsReplyRate, rmsPeakLag: rmsPeakLag)).active_(true); this.initNodeTree; // we need this because the reply rate can't be modulated } stopSendRMS { this.getGlobalEffect(\\dirt_rms).active_(false) } free { dirt.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 247,
+        "end": 257,
+        "content": "set(event)"
+      },
+      {
+        "language": "supercollider",
+        "start": 462,
+        "end": 476,
+        "content": "set(\\amp, val)"
+      },
+      {
+        "language": "supercollider",
+        "start": 526,
+        "end": 545,
+        "content": "set(\\fadeTime, val)"
+      },
+      {
+        "language": "supercollider",
+        "start": 747,
+        "end": 803,
+        "content": "set((rmsReplyRate: rmsReplyRate, rmsPeakLag: rmsPeakLag)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "set",
+      "type": "function",
+      "signature": "set { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pairsDo",
+      "type": "function",
+      "signature": "pairsDo { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "function",
+      "signature": "get { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setGlobalEffects",
+      "type": "function",
+      "signature": "setGlobalEffects { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getGlobalEffect",
+      "type": "function",
+      "signature": "getGlobalEffect { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "detect",
+      "type": "function",
+      "signature": "detect { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "amp_",
+      "type": "function",
+      "signature": "amp_ { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "amp",
+      "type": "function",
+      "signature": "amp { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fadeTime_",
+      "type": "function",
+      "signature": "fadeTime_ { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fadeTime",
+      "type": "function",
+      "signature": "fadeTime { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freeSynths",
+      "type": "function",
+      "signature": "freeSynths { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bind",
+      "type": "function",
+      "signature": "bind { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "startSendRMS",
+      "type": "function",
+      "signature": "startSendRMS { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "stopSendRMS",
+      "type": "function",
+      "signature": "stopSendRMS { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "free",
+      "type": "function",
+      "signature": "free { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.299494"
+}

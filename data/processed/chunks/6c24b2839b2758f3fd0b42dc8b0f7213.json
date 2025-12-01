@@ -1,0 +1,244 @@
+{
+  "chunk_id": "6c24b2839b2758f3fd0b42dc8b0f7213",
+  "content": "ur, showing each output in a different section of the screen.Using a different variable inside the .out() function renders the chain to a different output. For example, .out(o1) will render a function chain to graphics buffer o1.By default, only output o0 is rendered to the screen, while the render() command divides the screen in four. Show a specific output on the screen by adding it inside of render(), for example render(o2) to show buffer o2.Trick: try to create different sketches and switch them in your live performance or even combine them.Blending multiple visual sources together #You can use blend functions to combine multiple visual sources. .blend() combines the colors from two sources to create a third source.Try adding transformations to the above sources (such as osc(10).rotate(0, 0.1).out(o1)) to see how it affects the combined image. You can also specify the amount of blending by adding a separate parameter to .blend(), for example .blend(o1, 0.9).",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_getting_started_1762215595.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 9115,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 786,
+        "end": 793,
+        "content": "osc(10)"
+      },
+      {
+        "language": "javascript",
+        "start": 794,
+        "end": 808,
+        "content": "rotate(0, 0.1)"
+      },
+      {
+        "language": "javascript",
+        "start": 659,
+        "end": 666,
+        "content": "blend()"
+      },
+      {
+        "language": "javascript",
+        "start": 939,
+        "end": 946,
+        "content": "blend()"
+      },
+      {
+        "language": "javascript",
+        "start": 961,
+        "end": 975,
+        "content": "blend(o1, 0.9)"
+      },
+      {
+        "language": "javascript",
+        "start": 170,
+        "end": 177,
+        "content": "out(o1)"
+      },
+      {
+        "language": "javascript",
+        "start": 293,
+        "end": 301,
+        "content": "render()"
+      },
+      {
+        "language": "javascript",
+        "start": 398,
+        "end": 406,
+        "content": "render()"
+      },
+      {
+        "language": "javascript",
+        "start": 420,
+        "end": 430,
+        "content": "render(o2)"
+      },
+      {
+        "language": "javascript",
+        "start": 809,
+        "end": 816,
+        "content": "out(o1)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "function",
+      "signature": "render()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "function",
+      "signature": "blend()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sources",
+      "type": "function",
+      "signature": "sources (such as osc(10)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "function",
+      "signature": "rotate(0, 0.1)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "operator",
+      "signature": "rotate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "diff",
+      "type": "operator",
+      "signature": "diff",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Blend",
+      "type": "operator",
+      "signature": "Blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mult",
+      "type": "operator",
+      "signature": "mult",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "operator",
+      "signature": "blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "operator",
+      "signature": "render",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o1",
+      "type": "operator",
+      "signature": "o1",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o0",
+      "type": "operator",
+      "signature": "o0",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "o2",
+      "type": "operator",
+      "signature": "o2",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "method",
+      "signature": ".out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "method",
+      "signature": ".blend()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "method",
+      "signature": ".rotate(0, 0.1)",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "canvas",
+    "modifies",
+    "gardeniteration",
+    "scroll",
+    "show",
+    "repeat",
+    "adding",
+    "this",
+    "olivia",
+    "hello",
+    "usually",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 11,
+  "processing_timestamp": "2025-11-09T17:54:49.410099"
+}

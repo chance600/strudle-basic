@@ -1,0 +1,219 @@
+{
+  "chunk_id": "89fc641b5a3187ec9716746123a4b7ac",
+  "content": "\"freq\", 200); // or by index y.set(2, 100.0); // modulate out to bus number 1 (the right speaker) y.set(0, 1); // multiple set commands in one message y.set(\"out\", 0, \"freq\", 300); // free the synth from the server y.free; â§â Filtering ( // first collect some things to play with SynthDef(\"moto-rev\", { |out = 0| var x; x = RLPF.ar(LFPulse.ar(SinOsc.kr(0.2, 0, 10, 21), [0, 0.1], 0.1), 100, 0.1).clip2(0.4); Out.ar(out, x); }).add; SynthDef(\"bubbles\", { |out = 0| var f, zout; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)).midicps; zout = CombN.ar(SinOsc.ar(f, 0, 0.04), 0.2, 0.2, 4); // echoing sine wave Out.ar(out, zout); }).add; SynthDef(\"rlpf\", { |out = 0, ffreq = 600, rq = 0.1| ReplaceOut.ar(out, RLPF.ar(In.ar(out), ffreq, rq)) }).add; SynthDef(\"wah\", { |out, rate = 1.5, cfreq = 1400, mfreq = 1200, rq = 0.1| var zin, zout; zin = In.ar(out, 2); cfreq = Lag3.kr(cfreq, 0.1); mfreq = Lag3.kr(mfreq, 0.1); rq = Ramp.kr(rq, 0.1); zout = RLPF.ar(zin, LFNoise1.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 284,
+        "end": 372,
+        "content": "SynthDef(\"moto-rev\", { |out = 0| var x; x = RLPF.ar(LFPulse.ar(SinOsc.kr(0.2, 0, 10, 21)"
+      },
+      {
+        "language": "supercollider",
+        "start": 436,
+        "end": 535,
+        "content": "SynthDef(\"bubbles\", { |out = 0| var f, zout; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)"
+      },
+      {
+        "language": "supercollider",
+        "start": 647,
+        "end": 736,
+        "content": "SynthDef(\"rlpf\", { |out = 0, ffreq = 600, rq = 0.1| ReplaceOut.ar(out, RLPF.ar(In.ar(out)"
+      },
+      {
+        "language": "supercollider",
+        "start": 758,
+        "end": 866,
+        "content": "SynthDef(\"wah\", { |out, rate = 1.5, cfreq = 1400, mfreq = 1200, rq = 0.1| var zin, zout; zin = In.ar(out, 2)"
+      },
+      {
+        "language": "supercollider",
+        "start": 31,
+        "end": 44,
+        "content": "set(2, 100.0)"
+      },
+      {
+        "language": "supercollider",
+        "start": 100,
+        "end": 109,
+        "content": "set(0, 1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 153,
+        "end": 179,
+        "content": "set(\"out\", 0, \"freq\", 300)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 19
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pulse",
+      "type": "classe",
+      "signature": "Pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "RLPF",
+      "type": "classe",
+      "signature": "RLPF",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rlpf",
+      "type": "classe",
+      "signature": "rlpf",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(2, 100.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(LFPulse.ar(SinOsc.kr(0.2, 0, 10, 21)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "clip2",
+      "type": "method",
+      "signature": ".clip2(0.4)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Filtering",
+      "type": "method",
+      "signature": "Filtering ( // first collect some things to play with SynthDef(\"moto-rev\", { |out = 0| var x; x = RLPF.ar(LFPulse.ar(SinOsc.kr(0.2, 0, 10, 21)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\"bubbles\", { |out = 0| var f, zout; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 15,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.416289"
+}

@@ -1,0 +1,123 @@
+{
+  "chunk_id": "944713caa9fdcb0e86bd020381fdd0cb",
+  "content": "( 1 / 4 , add ( 2 ) ) . off ( 1 / 2 , add ( 6 ) ) . scale ( 'D minor' ) . note ( ) //.pianoroll() . csound ( 'CoolSynth' ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello. about strudel is a JavaScript version of tidalcycles , which is a popular live coding language for music, written in Haskell. You can find the source code at github . Please consider to support this project to ensure ongoing development 💖 CODE_BLOCKS:",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_60.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1682,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 74,
+        "end": 82,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 101,
+        "end": 122,
+        "content": "sound ( 'CoolSynth' )"
+      },
+      {
+        "language": "javascript",
+        "start": 52,
+        "end": 71,
+        "content": "scale ( 'D minor' )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "pianoroll",
+      "type": "function",
+      "signature": ".pianoroll()",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "off",
+      "type": "function",
+      "signature": "off ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "function",
+      "signature": "add ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": "scale ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "csound",
+      "type": "function",
+      "signature": "csound ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "sound",
+      "type": "operator",
+      "signature": "sound",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "filter",
+    "roos",
+    "note",
+    "sound",
+    "javascript",
+    "sample",
+    "envelope",
+    "felix",
+    "also",
+    "repl",
+    "gain",
+    "coolsynth",
+    "synth",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:49.318126"
+}

@@ -1,0 +1,99 @@
+{
+  "chunk_id": "b709e313d6847a48ac8b8dab94b23e04",
+  "content": "the index of the bus to poll. This command is synchronous and only works with the internal server..setSharedControl(num, value) set the current value of a shared control bus to value. num is the index of the bus to set. This command is synchronous and only works with the internal server..allocSharedControls(numControls: 1024) set the number of shared control buses. Must be done before the internal server is booted. The default is 1024.Persistent Node Trees The class ServerTree can be used to store functions which will be evaluated after the server is booted, after all nodes are freed, and after cmd-. is pressed. This allows, for example, for one to create a persistent basic node structure. ServerTree is evaluated in the method initTree after the default group is created, so its existence can be relied upon..initTree This method initializes the Default Group and runs ServerTree.Discussion: This method is called automatically when you boot a Server from the language. N.B.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setSharedControl",
+      "type": "method",
+      "signature": ".setSharedControl(num, value)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "allocSharedControls",
+      "type": "method",
+      "signature": ".allocSharedControls(numControls: 1024)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 28,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.293647"
+}

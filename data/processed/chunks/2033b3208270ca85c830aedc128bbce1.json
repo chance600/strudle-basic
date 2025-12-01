@@ -1,0 +1,240 @@
+{
+  "chunk_id": "2033b3208270ca85c830aedc128bbce1",
+  "content": "sources | hydra video synth hydra video synth English 日本語 Portuguese | Português quick start learning getting started web editor video synth basics sources outputs transforms blending modulation settings & state external sources sequencing arrays arrow functions interactivity mouse audio midi extending extensions other libraries custom glsl developing & contributing editor developing hydra-synth backend server guides JavaScript for Hydra users Iteration & generative patches Updating frames & precise timing Textures [Hydra Book] Audio-reactivity explained Clicks & keys How to... Embed Hydra on your webpage Record Hydra's output Use Hydra without showing the code reference community blog contribute grants sources Some source functions osc solid noise voronoi shape gradient A special src src Outputting out sources # Sources are functions that generate video signals.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 3102,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "instruments",
+      "signature": "instruments (guitars, oscillators, keyboards)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "transforms",
+      "signature": "transforms (effects)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "channel",
+      "signature": "channel (Red, Green and Blue)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "signature": "osc( frequency = 60, sync = 0.1, offset )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "channel",
+      "signature": "channel (Red, Green, Blue and Alpha)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "solid",
+      "signature": "solid( r, g, b, a = 1 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "noise",
+      "signature": "noise( scale = 10, offset = 0.1 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "voronoi",
+      "signature": "voronoi( scale = 5, speed = 0.3, blending = 0.3 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "signature": "shape( sides = 3, radius = 0.3, smoothing = 0.01 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "gradient",
+      "signature": "gradient( speed )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "texture",
+      "signature": "texture (framebuffer)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "sources",
+      "signature": "sources (s0, s1, s2, s3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "output",
+      "signature": "output (o0, o1, o2, o3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "signature": "src( tex )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "instruments",
+      "signature": "instruments (sources)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "effects",
+      "signature": "effects (transforms)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "speakers",
+      "signature": "speakers (output)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "signature": "out( output = o0 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/sources_1762214832.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "record",
+    "oscillator",
+    "clicks",
+    "book",
+    "embed",
+    "some",
+    "blue",
+    "accepts",
+    "generates",
+    "this",
+    "scale",
+    "noise",
+    "updating",
+    "output",
+    "june",
+    "gradient",
+    "javascript",
+    "outputs",
+    "outputting"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 4,
+  "processing_timestamp": "2025-11-09T17:54:37.385858"
+}

@@ -1,0 +1,85 @@
+{
+  "chunk_id": "8c1e1cdc0f68d7935551863693abbb88",
+  "content": "</a></h4><p>A controllable synth siren, defaults to 1 second, draw it out with <code>sustain</code>.</p><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"supergrind\">supergrind<a class=\"hash-link\" href=\"#supergrind\" title=\"Direct link to heading\">​</a></h4><p>From <code>synthdef.art</code> fragment(2018-08-16):</p><ul><li><code>accelerate</code> (0): for pitch glide</li><li><code>detune</code> (0): in Hz, but even small values are quite noticeable</li><li><code>voice</code> (0): changes harmonics</li><li><code>rate</code> (1): is the impulse trigger rate</li></ul></div><footer class=\"theme-doc-footer docusaurus-mt-lg\"><div class=\"theme-doc-footer-edit-meta-row row\"><div class=\"col\"><a href=\"https://github.com/tidalcycles/tidal-doc/tree/main/docs/reference/synthesizers.md\" target=\"_blank\" rel=\"noreferrer noopener\" class=\"theme-edit-this-page\"><svg fill=\"currentColor\" height=\"20\" width=\"20\" viewBox=\"0 0 40 40\" class=\"iconEdit_Z9Sw\" aria-hidden=\"true\"><g><path d=\"m34.5 11.7l-3 3.1-6.3-6.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fragment",
+      "type": "method",
+      "signature": "fragment(2018-08-16)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 61,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.509625"
+}

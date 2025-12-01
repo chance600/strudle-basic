@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3cf3c6150563538180f294b9f396a2f8",
+  "content": "{'url': 'https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtEvent.sc', 'timestamp': 1762228648, 'hash': '97cb949500e7c220', 'content_type': 'superdirt', 'identifier': 'classes_DirtEvent', 'file_type': 'supercollider_class', 'file_path': 'classes/DirtEvent.sc', 'suite': 'superdirt'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtEvent.sc",
+      "timestamp": 1762228648,
+      "hash": "97cb949500e7c220",
+      "content_type": "superdirt",
+      "identifier": "classes_DirtEvent",
+      "file_type": "supercollider_class",
+      "file_path": "classes/DirtEvent.sc",
+      "suite": "superdirt"
+    },
+    "file_size": 301,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "superdirt",
+    "dirtevent",
+    "event"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.998580"
+}

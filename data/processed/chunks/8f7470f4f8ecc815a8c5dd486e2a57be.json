@@ -1,0 +1,113 @@
+{
+  "chunk_id": "8f7470f4f8ecc815a8c5dd486e2a57be",
+  "content": "!? _[1]; }); note = noteStr !? _.asInteger; fract = fractStr !? _.asFloat; if(note.notNil && fract.notNil) { // as of 2022-06-24, the libsndfile calculation that gives the pitch fraction seems to be wrong... // https://github.com/libsndfile/libsndfile/blob/33e765ccba9a0eb225694fdbf9e299683a8338ee/src/wav.c#L1399 // basically, all values other than 0 are inverted and scaled incorrectly. // here we assume this is the case and correct the math. // TODO: maybe have a flag to skip this, to support a potential fixed libsndfile? if(fract > 0) { fract = fract.reciprocal * 0.5; }; midinote = note + fract; }; } { |e| e.reportError }; ^if(midinote.notNil) { ( midinote: midinote, baseFreqToMetaFreqRatio: (60 - midinote).midiratio ) } } /* access */ findBuffer { |buf| buffers.keysValuesDo { |key, val| var index = val.indexOf(buf); if(index.notNil) { ^[key, index] }; }; ^nil } getEvent { |name, index| var allEvents = this.at(name); var event; if(allEvents.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "findBuffer",
+      "type": "function",
+      "signature": "findBuffer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "keysValuesDo",
+      "type": "function",
+      "signature": "keysValuesDo { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getEvent",
+      "type": "function",
+      "signature": "getEvent { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "indexOf",
+      "type": "method",
+      "signature": ".indexOf(buf)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(note.notNil && fract.notNil)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:48.376456"
+}

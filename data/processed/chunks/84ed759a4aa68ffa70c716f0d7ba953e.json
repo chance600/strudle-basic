@@ -1,0 +1,120 @@
+{
+  "chunk_id": "84ed759a4aa68ffa70c716f0d7ba953e",
+  "content": "values or unit generators to be passed into the inner function from the enclosing SynthDef context. Any inner function argument that receives a prependArg value (including nil) will use that value, suppressing creation of a control for that argument. The longer example below demonstrates this technique. This is very useful for mass-producing SynthDefs that have a common \"shell\" defining features such as enveloping or triggering mechanisms that apply to different subgraphs of unit generators. The common features need be written only once; the UGens that differ between the SynthDefs are plugged into the supporting architecture.SynthDef.synthDefDir SynthDef.synthDefDir = dir Get or set the default directory to which defs are written.SynthDef.removeAt(name, libname: 'global') Remove the synthdef name from the SynthDescLib named libname and from its servers.SynthDef.writeOnce(name, func, rates, prependArgs, variants, dir, metadata, mdPlugin) Create a new SynthDef.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthDef",
+      "type": "classe",
+      "signature": "synthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "removeAt",
+      "type": "method",
+      "signature": ".removeAt(name, libname: 'global')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "writeOnce",
+      "type": "method",
+      "signature": ".writeOnce(name, func, rates, prependArgs, variants, dir, metadata, mdPlugin)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value (including nil)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 11,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:49.478096"
+}

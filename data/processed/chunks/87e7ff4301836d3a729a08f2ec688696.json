@@ -1,0 +1,162 @@
+{
+  "chunk_id": "87e7ff4301836d3a729a08f2ec688696",
+  "content": "asArray.do { |name| buffers.removeAt(name).asArray.do { |buf| if(this.findBuffer(buf).notNil) { buf.free } // don't free aliases }; bufferEvents.removeAt(name); metaDataEvents.removeAt(name); } } freeSynths { |names| names.asArray.do { |name| synthEvents.removeAt(name); metaDataEvents.removeAt(name); } } set { |name, indices ... pairs| var allEvents = this.at(name); if(allEvents.isNil) { \"set: no events found with this name: %\\n\".format(name).warn } { if(indices.notNil) { allEvents = allEvents.at(indices.asArray) }; allEvents.do { |each| each.putPairs(pairs) } } } at { |name| ^bufferEvents[name] ?? { synthEvents[name] } } freeAllSoundFiles { buffers.do { |x| x.asArray.do { |buf| buf.free } }; buffers = IdentityDictionary.new; bufferEvents = IdentityDictionary.new; } /* file loading */ loadOnly { |names, path, appendToExisting = false| path = path ?? { \"../../Dirt-Samples/\".resolveRelative }; names.do { |name| this.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freeSynths",
+      "type": "function",
+      "signature": "freeSynths { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "function",
+      "signature": "set { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "function",
+      "signature": "at { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freeAllSoundFiles",
+      "type": "function",
+      "signature": "freeAllSoundFiles { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadOnly",
+      "type": "function",
+      "signature": "loadOnly { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "removeAt",
+      "type": "method",
+      "signature": ".removeAt(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "findBuffer",
+      "type": "method",
+      "signature": ".findBuffer(buf)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "putPairs",
+      "type": "method",
+      "signature": ".putPairs(pairs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(this.findBuffer(buf)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:49.208014"
+}

@@ -1,0 +1,169 @@
+{
+  "chunk_id": "508f302f12bf281a77b715159042d827",
+  "content": "n frequency in semitones of fundamental pitch1 (2000): resonance filter frequency (Hz) resonance (0.1): resonance of bandpass and resonz filters (min: 0, max: 1) freq (405): frequencyAudio Input​in​Live audio input:in: audio inputinr​Pitch shifted live audio input:inr: audio inputaccelerate (0): pitch-glideOther synths and goodies​imp​Modulated band limited impulse:accelerate (0): pitch-glide amountpsin​Modulated phase mod sines:accelerate (0): pitch-glide amountgabor​Gabor graincyclo​Shepard on a cycle:accelerate (0): pitch-glide amount.supersiren​A controllable synth siren, defaults to 1 second, draw it out with sustain.supergrind​From synthdef.art fragment(2018-08-16):accelerate (0): for pitch glidedetune (0): in Hz, but even small values are quite noticeablevoice (0): changes harmonicsrate (1): is the impulse trigger rateEdit this pageLast updated on Oct 25, 2025PreviousOscillatorsNextAudio effectsBasic instrumentsAdditive synthesisSubstractive synthesisPhysical modellingFM",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "resonz",
+      "type": "classe",
+      "signature": "resonz",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pitch1",
+      "type": "method",
+      "signature": "pitch1 (2000)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequency",
+      "type": "method",
+      "signature": "frequency (Hz)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "resonance",
+      "type": "method",
+      "signature": "resonance (0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "filters",
+      "type": "method",
+      "signature": "filters (min: 0, max: 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freq",
+      "type": "method",
+      "signature": "freq (405)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "inputaccelerate",
+      "type": "method",
+      "signature": "inputaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": "accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fragment",
+      "type": "method",
+      "signature": "fragment(2018-08-16)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidedetune",
+      "type": "method",
+      "signature": "glidedetune (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "noticeablevoice",
+      "type": "method",
+      "signature": "noticeablevoice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "harmonicsrate",
+      "type": "method",
+      "signature": "harmonicsrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 14,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.940956"
+}

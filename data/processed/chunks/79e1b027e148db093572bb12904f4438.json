@@ -1,0 +1,85 @@
+{
+  "chunk_id": "79e1b027e148db093572bb12904f4438",
+  "content": "# SuperDirt SuperCollider implementation of the Dirt sampler, originally designed for the [TidalCycles](https://github.com/tidalcycles/tidal) environment. SuperDirt is a general purpose framework for playing samples and synths, controllable over the Open Sound Control protocol, and locally from the SuperCollider language. SuperDirt is also used by [Sardine](https://sardine.raphaelforment.fr), a live coding environment for Python 3.10+. (C) 2015-2025 Julian Rohrhuber, Alex McLean and [contributors](https://github.com/musikinformatik/SuperDirt/graphs/contributors). Partially a port of [dirt](https://codeberg.org/uzu/dirt)/datadirt by Alex McLean (2005) which was heavily based on [MSG](https://cors.slab.org/MSG-1.10.tar.gz) by Adrian Ward (2001). SuperDirt is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/readme_1762228647_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4496,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "McLean",
+      "type": "method",
+      "signature": "McLean (2005)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Ward",
+      "type": "method",
+      "signature": "Ward (2001)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "or",
+      "type": "method",
+      "signature": "or (at your option)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "simple",
+    "purpose",
+    "automatic",
+    "note",
+    "sound",
+    "classes",
+    "free",
+    "extensions",
+    "synthdef",
+    "synth",
+    "requirements",
+    "dirtsamples",
+    "this",
+    "superdirt",
+    "supercollider",
+    "fitness",
+    "alex",
+    "foundation",
+    "public",
+    "warranty"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.544262"
+}

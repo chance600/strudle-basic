@@ -1,0 +1,415 @@
+{
+  "chunk_id": "323bb8190203aa3045462bc75a1a6895",
+  "content": "Strudel REPL 🌀strudel REPLplayupdate shufflesharelearn991234567891011121314151617181920212223242526272829303132333435363738394041›⌄⌄// licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/// by Felix Roossamples({ bd: 'samples/tidal/bd/BT0A0D0.wav', sn: 'samples/tidal/sn/ST0T0S3.wav', hh: 'samples/tidal/hh/000_hh3closedhh.wav', rhodes: { E1: 'samples/rhodes/MK2Md2000.mp3', E2: 'samples/rhodes/MK2Md2012.mp3', E3: 'samples/rhodes/MK2Md2024.mp3', E4: 'samples/rhodes/MK2Md2036.mp3', E5: 'samples/rhodes/MK2Md2048.mp3', E6: 'samples/rhodes/MK2Md2060.mp3', E7: 'samples/rhodes/MK2Md2072.mp3' }}, 'https://loophole-letters.vercel.app/')const scales = cat('C major', 'C mixolydian', 'F lydian', ['F minor', cat('Db major','Db mixolydian')])stack( s(\"<bd sn> <hh hh*2 hh*3>\").color('#00B8D4'), \"<g4 c5 a4 [ab4 <eb5 f5>]>\" .scale(scales) .struct(\"x*8\") .scaleTranspose(\"0 [-5,-2] -7 [-9,-2]\") .legato(.3) .slow(2) .note() .s('rhodes') .clip(1) .room(.5) .delay(.3) .",
+  "content_type": "code",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_139.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1974,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 237,
+        "end": 661,
+        "content": "s({ bd: 'samples/tidal/bd/BT0A0D0.wav', sn: 'samples/tidal/sn/ST0T0S3.wav', hh: 'samples/tidal/hh/000_hh3closedhh.wav', rhodes: { E1: 'samples/rhodes/MK2Md2000.mp3', E2: 'samples/rhodes/MK2Md2012.mp3', E3: 'samples/rhodes/MK2Md2024.mp3', E4: 'samples/rhodes/MK2Md2036.mp3', E5: 'samples/rhodes/MK2Md2048.mp3', E6: 'samples/rhodes/MK2Md2060.mp3', E7: 'samples/rhodes/MK2Md2072.mp3' }}, 'https://loophole-letters.vercel.app/')"
+      },
+      {
+        "language": "javascript",
+        "start": 771,
+        "end": 798,
+        "content": "s(\"<bd sn> <hh hh*2 hh*3>\")"
+      },
+      {
+        "language": "javascript",
+        "start": 937,
+        "end": 943,
+        "content": "note()"
+      },
+      {
+        "language": "javascript",
+        "start": 945,
+        "end": 956,
+        "content": "s('rhodes')"
+      },
+      {
+        "language": "javascript",
+        "start": 977,
+        "end": 986,
+        "content": "delay(.3)"
+      },
+      {
+        "language": "javascript",
+        "start": 676,
+        "end": 762,
+        "content": "cat('C major', 'C mixolydian', 'F lydian', ['F minor', cat('Db major','Db mixolydian')"
+      },
+      {
+        "language": "javascript",
+        "start": 764,
+        "end": 798,
+        "content": "stack( s(\"<bd sn> <hh hh*2 hh*3>\")"
+      },
+      {
+        "language": "javascript",
+        "start": 928,
+        "end": 935,
+        "content": "slow(2)"
+      },
+      {
+        "language": "javascript",
+        "start": 846,
+        "end": 859,
+        "content": "scale(scales)"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "scale",
+      "signature": ".scale(scales)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": ".note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": ".s('rhodes')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": ".gain(.5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": ".note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": ".gain(.3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": ".s('sawtooth')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "cutoff",
+      "signature": ".cutoff(600)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "signature": ".color('#F8E71C')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "signature": ".fast(3/2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "pianoroll",
+      "signature": ".pianoroll({fold:1})",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "Roossamples",
+      "signature": "Roossamples({ bd: 'samples/tidal/bd/BT0A0D0.wav', sn: 'samples/tidal/sn/ST0T0S3.wav', hh: 'samples/tidal/hh/000_hh3closedhh.wav', rhodes: { E1: 'samples/rhodes/MK2Md2000.mp3', E2: 'samples/rhodes/MK2Md2012.mp3', E3: 'samples/rhodes/MK2Md2024.mp3', E4: 'samples/rhodes/MK2Md2036.mp3', E5: 'samples/rhodes/MK2Md2048.mp3', E6: 'samples/rhodes/MK2Md2060.mp3', E7: 'samples/rhodes/MK2Md2072.mp3' }}, 'https://loophole-letters.vercel.app/')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "cat",
+      "signature": "cat('C major', 'C mixolydian', 'F lydian', ['F minor', cat('Db major','Db mixolydian')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "signature": "stack( s(\"<bd sn> <hh hh*2 hh*3>\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": "scale(scales)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s('rhodes')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": "gain(.5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": "gain(.3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s('sawtooth')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "cutoff",
+      "signature": "cutoff(600)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "signature": "color('#F8E71C')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "signature": "fast(3/2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    },
+    {
+      "name": "pianoroll",
+      "signature": "pianoroll({fold:1})",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_139.html",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "note",
+    "cat",
+    "strudel",
+    "scale",
+    "stack",
+    "javascript",
+    "slow",
+    "gain",
+    "please",
+    "cycle",
+    "fast",
+    "felix",
+    "also",
+    "repl",
+    "haskell",
+    "replplayupdate",
+    "roossamples",
+    "sample",
+    "delay"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:36.216804"
+}

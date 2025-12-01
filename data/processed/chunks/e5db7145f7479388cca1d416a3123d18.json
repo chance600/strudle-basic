@@ -1,0 +1,78 @@
+{
+  "chunk_id": "e5db7145f7479388cca1d416a3123d18",
+  "content": "r numberstringcommand name...command arguments Plug-ins can define commands that operate on buffers. The arguments after the command name are defined by the command. The currently defined buffer fill commands are listed below in a separate section. /b_gen does not accept a completion message as the final argument. Asynchronous.Replies to sender with /done /b_gen bufNum when complete. /b_close Close soundfile. intbuffer numberbytesan OSC message to execute upon completion. (optional) After using a buffer with DiskOut, close the soundfile and write header information. Asynchronous.Replies to sender with /done /b_close bufNum when complete. /b_query Get buffer info. N * intbuffer number(s) Responds to the sender with a /b_info message. The arguments to /b_info are as follows: N * intbuffer numberintnumber of framesintnumber of channelsfloatsample rate /b_get Get sample value(s). intbuffer numberN * inta sample index Replies to sender with the corresponding /b_set command.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "number",
+      "type": "method",
+      "signature": "number(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 30,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.568769"
+}

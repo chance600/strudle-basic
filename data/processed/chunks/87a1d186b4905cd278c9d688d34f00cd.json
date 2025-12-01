@@ -1,0 +1,85 @@
+{
+  "chunk_id": "87a1d186b4905cd278c9d688d34f00cd",
+  "content": "Adds the node to the tail (last to be executed) of the group./g_freeAll Delete all nodes in a group. N * intgroup ID(s) Frees all nodes in the group. A list of groups may be specified./g_deepFree Free all synths in this group and all its sub-groups. N * intgroup ID(s) Traverses all groups below this group and frees all the synths. Sub-groups are not freed. A list of groups may be specified./g_dumpTree Post a representation of this group's node subtree. N * intgroup IDintflag; if not 0 the current control (arg) values for synths will be posted Posts a representation of this group's node subtree, i.e. all the groups and synths contained within it, optionally including the current control values for synths./g_queryTree Get a representation of this group's node subtree. N * intgroup IDintflag: if not 0 the current control (arg) values for synths will be included Request a representation of this group's node subtree, i.e. all the groups and synths contained within it.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tail",
+      "type": "method",
+      "signature": "tail (last to be executed)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ID",
+      "type": "method",
+      "signature": "ID(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "control",
+      "type": "method",
+      "signature": "control (arg)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 21,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.390751"
+}

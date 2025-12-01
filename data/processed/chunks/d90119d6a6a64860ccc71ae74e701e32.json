@@ -1,0 +1,141 @@
+{
+  "chunk_id": "d90119d6a6a64860ccc71ae74e701e32",
+  "content": "â Browse the properties of SynthDescs:SynthDescLib.global.browse; â§â Class Methods SynthDesc.read(path, keepDefs: false, dict) Adds all synthDescs in a path to a dict. You should not use this method or *readFile to read SynthDescs into a SynthDescLib. Use SynthDescLib: read or SynthDescLib: readStream instead.Inherited class methods Undocumented class methods SynthDesc.defNameFromBytes(int8Array) SynthDesc.mdPlugin SynthDesc.mdPlugin = value SynthDesc.newFrom(synthdef) SynthDesc.populateMetadataFunc SynthDesc.populateMetadataFunc = value SynthDesc.readFile(stream, keepDefs: false, dict, path) Instance Methods .name .name = value Returns: the name of the SynthDef.controls .controls = value Returns: an array of instances of ControlName, each of which have the following fields: name, index, rate, defaultValueDiscussion: SynthDescLib.global.at(\\default).controlNames.postln; â§â .controlDict .controlDict = value An IdentityDictionary of the ControlName's, indexed by name.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pDef",
+      "type": "classe",
+      "signature": "pDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthDesc",
+      "type": "classe",
+      "signature": "synthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "read",
+      "type": "method",
+      "signature": ".read(path, keepDefs: false, dict)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "defNameFromBytes",
+      "type": "method",
+      "signature": ".defNameFromBytes(int8Array)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newFrom",
+      "type": "method",
+      "signature": ".newFrom(synthdef)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readFile",
+      "type": "method",
+      "signature": ".readFile(stream, keepDefs: false, dict, path)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:49.515210"
+}

@@ -1,0 +1,71 @@
+{
+  "chunk_id": "815e8d2486dff0ed57f1e0a247172d20",
+  "content": "with /done /b_alloc bufNum when complete. /b_allocRead Allocate buffer space and read a sound file. intbuffer numberstringpath name of a sound file.intstarting frame in file (optional. default = 0)intnumber of frames to read (optional. default = 0, see below)bytesan OSC message to execute upon completion. (optional) Allocates buffer to number of channels of file and number of samples requested, or fewer if sound file is smaller than requested. Reads sound file data from the given starting frame in the file. If the number of frames argument is less than or equal to zero, the entire file is read. Asynchronous.Replies to sender with /done /b_allocRead bufNum when complete. /b_allocReadChannel Allocate buffer space and read channels from a sound file. intbuffer numberstringpath name of a sound fileintstarting frame in fileintnumber of frames to readN *N >= 0 intsource file channel index bytesan OSC message to execute upon completion.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "file",
+      "type": "method",
+      "signature": "file (optional. default = 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "read",
+      "type": "method",
+      "signature": "read (optional. default = 0, see below)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 24,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.272935"
+}

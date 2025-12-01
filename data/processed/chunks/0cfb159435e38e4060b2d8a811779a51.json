@@ -1,0 +1,102 @@
+{
+  "chunk_id": "0cfb159435e38e4060b2d8a811779a51",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 99 1 2 3 4 5 6 7 8 9 10 11 › // licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ // by Felix Roos \"<0 2 [4 6](3,4,2) 3*2>\" . scale ( 'D minor' ) . color ( 'salmon' ) . off ( 1 / 4 , x => x . scaleTranspose ( 2 ) . color ( 'green' ) ) . off ( 1 / 2 , x => x . scaleTranspose ( 6 ) . color ( 'steelblue' ) ) . legato ( .5 ) . echo ( 4 , 1 / 8 , .5 ) . note ( ) . piano ( ) . pianoroll ( ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello.",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_102.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1251,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 442,
+        "end": 450,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 217,
+        "end": 236,
+        "content": "scale ( 'D minor' )"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "scale",
+      "signature": "scale ( 'D minor' )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_102.txt",
+      "line_number": 1
+    },
+    {
+      "name": "echo",
+      "signature": "echo ( 4 , 1 / 8 , .5 )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_102.txt",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note ( )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_102.txt",
+      "line_number": 1
+    },
+    {
+      "name": "piano",
+      "signature": "piano ( )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_102.txt",
+      "line_number": 1
+    },
+    {
+      "name": "pianoroll",
+      "signature": "pianoroll ( )",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_102.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "note",
+    "javascript",
+    "sample",
+    "felix",
+    "also",
+    "repl",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:36.919600"
+}

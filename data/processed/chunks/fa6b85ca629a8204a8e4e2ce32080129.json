@@ -1,0 +1,190 @@
+{
+  "chunk_id": "fa6b85ca629a8204a8e4e2ce32080129",
+  "content": "lows the mouse) p5.draw = () => { p5.fill(p5.mouseX/5, p5.mouseY/5, 255, 100) p5.rect(p5.mouseX, p5.mouseY, 30, 150) } // To use P5 as an input to hydra, simply use the canvas as a source: s0.init({src: p5.canvas}) // Then render the canvas src(s0).repeat().out() breakdown of p5.js functions in hydra #p1 = new P5() // first, load p5 in instance mode You can also specify some settings:p1 = new P5({width: 512, height: 512, mode: 'P2D'}) Now the p5 canvas is overlaying the Hydra canvas. You can hide it by running:p1.hide() // p1.show() to revert And you may load it to a source to use p5’s canvas as one:s0.init({src: p1.canvas}) p5.setup() #When live coding, the setup() function of p5 has basically no use; anything that you would have called in setup() you can simply call outside of any function. For example:p1.noStroke() p1.fill(255, 0, 100) p5.draw() #Now, to set a draw loop simply use all the functions and variables you are used to on global p5 from the variable you’re using:p1.",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 241,
+        "end": 248,
+        "content": "src(s0)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "draw",
+      "type": "function",
+      "signature": "draw = () =>",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "function",
+      "signature": "fill(p5.mouseX/5, p5.mouseY/5, 255, 100)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "function",
+      "signature": "rect(p5.mouseX, p5.mouseY, 30, 150)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "init",
+      "type": "function",
+      "signature": "init({src: p5.canvas})",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "function",
+      "signature": "src(s0)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "repeat",
+      "type": "function",
+      "signature": "repeat()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "P5",
+      "type": "function",
+      "signature": "P5()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "hide",
+      "type": "function",
+      "signature": "hide()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "show",
+      "type": "function",
+      "signature": "show()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "setup",
+      "type": "function",
+      "signature": "setup()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "noStroke",
+      "type": "function",
+      "signature": "noStroke()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "operator",
+      "signature": "src",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "operator",
+      "signature": "render",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mouse",
+      "type": "operator",
+      "signature": "mouse",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": ".fill(p5.mouseX/5, p5.mouseY/5, 255, 100)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "method",
+      "signature": ".rect(p5.mouseX, p5.mouseY, 30, 150)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "init",
+      "type": "method",
+      "signature": ".init({src: p5.canvas})",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "repeat",
+      "type": "method",
+      "signature": ".repeat()",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.818078"
+}

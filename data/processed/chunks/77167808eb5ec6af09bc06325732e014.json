@@ -1,0 +1,71 @@
+{
+  "chunk_id": "77167808eb5ec6af09bc06325732e014",
+  "content": "e low 32 bits of the time it was executed. The command was received too late to be executed on time. Sent only to the sender of the original message.Node Notifications from Server These messages are sent as notification of some event to all clients who have registered via the /notify command. All of these have the same arguments: intnode IDintthe node's parent group IDintprevious node ID, -1 if no previous node.intnext node ID, -1 if no next node.int1 if the node is a group, 0 if it is a synthThe following two arguments are only sent if the node is a group:intthe ID of the head node, -1 if there is no head node.intthe ID of the tail node, -1 if there is no tail node. /n_go A node was started. This command is sent to all registered clients when a node is created./n_end A node ended. This command is sent to all registered clients when a node ends and is deallocated./n_off A node was turned off. This command is sent to all registered clients when a node is turned off.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 34,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.347666"
+}

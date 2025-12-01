@@ -1,0 +1,106 @@
+{
+  "chunk_id": "6c6740de813fef564d79b085144fb1a7",
+  "content": "ber of shared control buses. Must be done before the internal server is booted. The default is 1024.Persistent Node Trees The class ServerTree can be used to store functions which will be evaluated after the server is booted, after all nodes are freed, and after cmd-. is pressed. This allows, for example, for one to create a persistent basic node structure. ServerTree is evaluated in the method initTree after the default group is created, so its existence can be relied upon..initTree This method initializes the Default Group and runs ServerTree.Discussion: This method is called automatically when you boot a Server from the language. N.B. If you started a server app from the command line you will have to call initTree manually if you need this functionality.s.quit; f = { Group.new(s.defaultGroup); \"Other code can be evaluated too\".postln }; ServerTree.add(f); s.boot; s.queryAllNodes; // note the group within the default group ServerTree.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(s.defaultGroup)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "method",
+      "signature": ".add(f)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 29,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.392926"
+}

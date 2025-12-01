@@ -1,0 +1,168 @@
+{
+  "chunk_id": "f39f513315ef28304bf731424c3be118",
+  "content": "nctionality is useful for a variety of effects, and SynthDef-wrap // lets you reuse the common code. ( // the basic wrapper ~makeEffect = { |name, func, lags, numChannels = 2| SynthDef(name, { |i_bus = 0, gate = 1, wet = 1| var in, sound, env, lfo; in = In.ar(i_bus, numChannels); env = Linen.kr(gate, 2, 1, 2, 2); // fade in the effect // call the wrapped function. The in and env arguments are passed to the function // as the first two arguments (prependArgs). // Any other arguments of the wrapped function will be Controls. sound = SynthDef.wrap(func, lags, [in, env]); XOut.ar(i_bus, wet * env, sound); }, [0, 0, 0.1]).add; }; ) // now make a wah ( ~makeEffect.value(\\wah, { |in, env, rate = 0.7, ffreq = 1200, depth = 0.8, rq = 0.1| // in and env come from the wrapper. The rest are controls var lfo; lfo = LFNoise1.kr(rate, depth * ffreq, ffreq); RLPF.ar(in, lfo, rq, 10).distort * 0.15; }, [0.1, 0.1, 0.1, 0.",
+  "content_type": "code",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 176,
+        "end": 279,
+        "content": "SynthDef(name, { |i_bus = 0, gate = 1, wet = 1| var in, sound, env, lfo; in = In.ar(i_bus, numChannels)"
+      },
+      {
+        "language": "supercollider",
+        "start": 124,
+        "end": 610,
+        "content": "~makeEffect = { |name, func, lags, numChannels = 2| SynthDef(name, { |i_bus = 0, gate = 1, wet = 1| var in, sound, env, lfo; in = In.ar(i_bus, numChannels); env = Linen.kr(gate, 2, 1, 2, 2); // fade in the effect // call the wrapped function. The in and env arguments are passed to the function // as the first two arguments (prependArgs). // Any other arguments of the wrapped function will be Controls. sound = SynthDef.wrap(func, lags, [in, env]); XOut.ar(i_bus, wet * env, sound); }"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "makeEffect",
+      "type": "function",
+      "signature": "~makeEffect = {",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "RLPF",
+      "type": "classe",
+      "signature": "RLPF",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Line",
+      "type": "classe",
+      "signature": "Line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(i_bus, numChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(gate, 2, 1, 2, 2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wrap",
+      "type": "method",
+      "signature": ".wrap(func, lags, [in, env])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": ".value(\\wah, { |in, env, rate = 0.7, ffreq = 1200, depth = 0.8, rq = 0.1| // in and env come from the wrapper. The rest are controls var lfo; lfo = LFNoise1.kr(rate, depth * ffreq, ffreq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(name, { |i_bus = 0, gate = 1, wet = 1| var in, sound, env, lfo; in = In.ar(i_bus, numChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "arguments",
+      "type": "method",
+      "signature": "arguments (prependArgs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wah",
+      "type": "method",
+      "signature": "wah ( ~makeEffect.value(\\wah, { |in, env, rate = 0.7, ffreq = 1200, depth = 0.8, rq = 0.1| // in and env come from the wrapper. The rest are controls var lfo; lfo = LFNoise1.kr(rate, depth * ffreq, ffreq)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 25,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.349301"
+}

@@ -1,0 +1,183 @@
+{
+  "chunk_id": "10780828a1f7767ac40b75d76a39e0c5",
+  "content": "cription Contains a description of a SynthDef, including its name, control names and default values. Information is also stored on its outputs and inputs and whether it has a gate control. SynthDescs are needed by the event stream system, so when using Pbind, the instruments' default parameters are derived from the SynthDesc.Creation SynthDescs are created by SynthDescLib, by reading a compiled synth def file.SynthDescLib.global.read(\"synthdefs/default.scsyndef\"); SynthDescLib.global.synthDescs.at(\\default) SynthDescLib.global.at(\\default) // shortcut, same as line above ⧉✔ aSynthDef.store and aSynthDef.add also create a synthDesc in the global library. .storesaves a synthdef file on disk (like .load);.addcreates the synthDesc wholly in memory and sends the synthdef to registered servers. ( SynthDef(\"test\", { |out, freq, xFade| XOut.ar(out, xFade, SinOsc.ar(freq)) }).store ); ⧉✔ Browse the properties of SynthDescs:SynthDescLib.global.browse; ⧉✔ Class Methods SynthDesc.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 10200,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 802,
+        "end": 875,
+        "content": "SynthDef(\"test\", { |out, freq, xFade| XOut.ar(out, xFade, SinOsc.ar(freq)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 19
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pbind",
+      "type": "classe",
+      "signature": "Pbind",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthDesc",
+      "type": "classe",
+      "signature": "synthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "read",
+      "type": "method",
+      "signature": ".read(\"synthdefs/default.scsyndef\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, xFade, SinOsc.ar(freq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "disk",
+      "type": "method",
+      "signature": "disk (like .load)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\"test\", { |out, freq, xFade| XOut.ar(out, xFade, SinOsc.ar(freq)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 12,
+  "processing_timestamp": "2025-11-09T17:54:48.611170"
+}

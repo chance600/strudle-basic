@@ -1,0 +1,191 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Strudel REPL
+
+
+
+
+
+
+
+
+
+
+🌀
+strudel
+ 
+REPL
+play
+update
+ shuffle
+share
+learn
+99
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+›
+// licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+// by Felix Roos
+await
+ 
+loadCsound
+`
+instr CoolSynth
+    iduration = p3
+    ifreq = p4
+    igain = p5
+    ioct = octcps(ifreq)
+    kpwm = oscili(.05, 8)
+    asig = vco2(igain, ifreq, 4, .5 + kpwm)
+    asig += vco2(igain, ifreq * 2)
+    idepth = 2
+    acut = transegr:a(0, .005, 0, idepth, .06, -4.2, 0.001, .01, -4.2, 0) ; filter envelope
+    asig = zdf_2pole(asig, cpsoct(ioct + acut + 2), 0.5)
+    iattack = .01
+    isustain = .5
+    idecay = .1
+    irelease = .1
+    asig *= linsegr:a(0, iattack, 1, idecay, isustain, iduration, isustain, irelease, 0)
+ 
+    out(asig, asig)
+endin`
+"<0 2 [4 6](3,4,2) 3*2>"
+.
+off
+(
+1
+/
+4
+, 
+add
+(
+2
+)
+)
+.
+off
+(
+1
+/
+2
+, 
+add
+(
+6
+)
+)
+.
+scale
+(
+'D minor'
+)
+.
+note
+(
+)
+//.pianoroll()
+.
+csound
+(
+'CoolSynth'
+)
+welcome
+samples
+console
+reference
+settings
+🌀
+ welcome
+You have found 
+strudel
+, a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started:
+1. hit play
+ - 
+2. change something
+ - 
+3. hit update
+If you don't like what you hear, try 
+shuffle
+!
+To learn more about what this all means, check out the 
+interactive tutorial
+. Also feel free to join the 
+tidalcycles discord channel
+ to ask any questions, give feedback or just say hello.
+about
+strudel is a JavaScript version of 
+tidalcycles
+, which is a popular live coding language for music, written in Haskell. You can find the source code at 
+github
+. Please consider to 
+support this project
+ to ensure ongoing development 💖
+
+
+
+
+
+CODE_BLOCKS:
+
+

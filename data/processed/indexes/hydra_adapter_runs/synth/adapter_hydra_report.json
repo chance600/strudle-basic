@@ -1,0 +1,6 @@
+{
+  "input_source": "synth",
+  "mode": "render",
+  "success": false,
+  "stderr": "Failed to read input file: [Errno 2] No such file or directory: 'synth'"
+}

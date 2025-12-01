@@ -1,0 +1,71 @@
+{
+  "chunk_id": "1438ea6b9f503591a399fa9e066be12c",
+  "content": "at\", \"double\", \"mulaw\", \"alaw\" Not all combinations of header format and sample format are possible. If number of frames is less than zero, all samples from the starting frame to the end of the buffer are written. If opening a file to be used by DiskOut ugen then you will want to set \"leave file open\" to one, otherwise set it to zero. If \"leave file open\" is set to one then the file is created, but no frames are written until the DiskOut ugen does so. Asynchronous.Replies to sender with /done /b_write bufNum when complete. /b_free Free buffer data. intbuffer numberbytesan OSC message to execute upon completion. (optional) Frees buffer space allocated for this buffer. Asynchronous.Replies to sender with /done /b_free bufNum when complete. /b_zero Zero sample data. intbuffer numberbytesan OSC message to execute upon completion. (optional) Sets all samples in the buffer to zero. Asynchronous.Replies to sender with /done /b_zero bufNum when complete. /b_set Set sample value(s).",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 27,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.002914"
+}

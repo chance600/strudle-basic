@@ -1,0 +1,64 @@
+{
+  "chunk_id": "297f8084b794311f0dca633dbb446419",
+  "content": "perc-*\"bytesan OSC message to execute upon completion. (optional) Loads a file of synth definitions. Resident definitions with the same names are overwritten. Asynchronous.Replies to sender with /done when complete. /d_loadDir Load a directory of synth definitions. stringpathname of directory.bytesan OSC message to execute upon completion. (optional) Loads a directory of synth definitions files. Resident definitions with the same names are overwritten. Asynchronous.Replies to sender with /done when complete. /d_free Delete synth definition. N * stringsynth def name Removes a synth definition. The definition is removed immediately, and does not wait for synth nodes based on that definition to end.Node Commands /n_free Delete a node. N * intnode ID Stops a node abruptly, removes it from its group, and frees its memory. A list of node IDs may be specified. Using this method can cause a click if the node is not silent at the time it is freed./n_run Turn node on or off.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.900657"
+}

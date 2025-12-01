@@ -1,0 +1,41 @@
+{
+  "chunk_id": "7f58b07b663f3f000b22f371bb3fb71a",
+  "content": "rity Function glossary",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1783,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "english",
+    "record",
+    "oscillator",
+    "pixelate",
+    "clicks",
+    "book",
+    "embed",
+    "function",
+    "processor",
+    "diff",
+    "instead",
+    "image",
+    "noise",
+    "updating",
+    "output",
+    "june",
+    "javascript",
+    "modularity",
+    "iteration",
+    "kaleid"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:37.356014"
+}

@@ -1,0 +1,120 @@
+{
+  "chunk_id": "15b531946321d5d8f2aa3928708bfa70",
+  "content": "P on a wide area network, as packets may arrive out of order, but on a local network should be okay. Under TCP this should always be safe.( Routine.run { var c; // create a condition variable to control execution of the Routine c = Condition.new; s.bootSync(c); \\BOOTED.postln; s.sendMsgSync(c, \"/b_alloc\", 0, 44100, 2); s.sendMsgSync(c, \"/b_alloc\", 1, 44100, 2); s.sendMsgSync(c, \"/b_alloc\", 2, 44100, 2); \\b_alloc_DONE.postln; }; ) ( Routine.run { var c; // create a condition variable to control execution of the Routine c = Condition.new; s.bootSync(c); \\BOOTED.postln; s.sendMsg(\"/b_alloc\", 0, 44100, 2); s.sendMsg(\"/b_alloc\", 1, 44100, 2); s.sendMsg(\"/b_alloc\", 2, 44100, 2); s.sync(c); \\b_alloc_DONE.postln; }; ) ⧉✔ Bela .belaScope(scopeChannel, index: 0, numChannels) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Audio/Bela/BelaScope.sc Scope a number of channels from a Bus on this Server, to Bela's Oscilloscope (see BelaScope for required setup).",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "run",
+      "type": "function",
+      "signature": "run { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bootSync",
+      "type": "method",
+      "signature": ".bootSync(c)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsgSync",
+      "type": "method",
+      "signature": ".sendMsgSync(c, \"/b_alloc\", 0, 44100, 2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\"/b_alloc\", 0, 44100, 2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sync",
+      "type": "method",
+      "signature": ".sync(c)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "belaScope",
+      "type": "method",
+      "signature": ".belaScope(scopeChannel, index: 0, numChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Oscilloscope",
+      "type": "method",
+      "signature": "Oscilloscope (see BelaScope for required setup)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 44,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.788659"
+}

@@ -1,0 +1,119 @@
+{
+  "chunk_id": "ec0ef3a074821345d2d627dcc39b9625",
+  "content": "nd is completed, the completionMessage (a valid OSC message) is immediately executed by the server..store(libname: 'global', dir, completionMsg, mdPlugin) Write the defFile and store it in the SynthDescLib specified by libname, and send a message to the library's server to load this file. When this asynchronous command is completed, the completionMessage (a valid OSC message) is immediately executed by the server. Default for libname is \\global, for dir is synthdefs/. This is needed to use defs with the event stream system. See Streams and Pattern.Arguments: libname name of the SynthDescLibdircompletionMsgmdPlugin (optional) The metadata plug-in class that will be used to persist metadata. If not supplied, the default plug-in is used. See the SynthDesc help file for details..play(target, args, addAction: 'addToHead') A convenience method which compiles the def and sends it to target's server.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 619,
+        "end": 632,
+        "content": "in (optional)"
+      },
+      {
+        "language": "supercollider",
+        "start": 786,
+        "end": 828,
+        "content": "play(target, args, addAction: 'addToHead')"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "store",
+      "type": "method",
+      "signature": ".store(libname: 'global', dir, completionMsg, mdPlugin)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "play",
+      "type": "method",
+      "signature": ".play(target, args, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "completionMessage",
+      "type": "method",
+      "signature": "completionMessage (a valid OSC message)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDescLibdircompletionMsgmdPlugin",
+      "type": "method",
+      "signature": "SynthDescLibdircompletionMsgmdPlugin (optional)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 16,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:48.378169"
+}

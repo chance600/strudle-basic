@@ -1,0 +1,50 @@
+{
+  "chunk_id": "3df000cad642626f165d1bff2a787edb",
+  "content": "#distortion\" class=\"table-of-contents__link toc-highlight\">Distortion</a></li><li><a href=\"#phasing\" class=\"table-of-contents__link toc-highlight\">Phasing</a></li><li><a href=\"#shaping\" class=\"table-of-contents__link toc-highlight\">Shaping</a></li><li><a href=\"#tremolo-1\" class=\"table-of-contents__link toc-highlight\">Tremolo</a></li><li><a href=\"#leslie-1\" class=\"table-of-contents__link toc-highlight\">Leslie</a></li><li><a href=\"#spectral\" class=\"table-of-contents__link toc-highlight\">Spectral</a></li><li><a href=\"#bits\" class=\"table-of-contents__link toc-highlight\">Bits</a></li><li><a href=\"#other\" class=\"table-of-contents__link toc-highlight\">Other</a></li></ul></li></ul></div></div></div></div></main></div></div><footer class=\"footer footer--dark\"><div class=\"container container-fluid\"><div class=\"row footer__links\"><div class=\"col footer__col\"><div class=\"footer__title\">Docs</div><ul class=\"footer__items clean-list\"><li class=\"footer__item\"><a class=\"footer__link-item\"",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 39,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.609271"
+}

@@ -1,0 +1,23 @@
+{
+  "chunk_id": "2ecd87f1d7cbc9a3439b80bda75c2f0d",
+  "content": "{'url': 'https://urswilke.github.io/strudel/#doc-43', 'doc_id': 43, 'timestamp': 1762211434.184055, 'status': 200}",
+  "content_type": "text",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/meta/doc_43.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://urswilke.github.io/strudel/#doc-43",
+      "doc_id": 43,
+      "timestamp": 1762211434.184055,
+      "status": 200
+    },
+    "file_size": 114,
+    "code_blocks": 0,
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-03T23:16:33.783227"
+}

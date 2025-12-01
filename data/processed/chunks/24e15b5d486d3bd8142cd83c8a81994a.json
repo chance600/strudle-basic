@@ -1,0 +1,57 @@
+{
+  "chunk_id": "24e15b5d486d3bd8142cd83c8a81994a",
+  "content": "ssary to implement a message for a particular class.instanceone of the objects described by a class.instance variablea part of an object's internal state helpfile source: /usr/local/share/SuperCollider/HelpSource/Guides/Intro-to-Objects.schelplink::Guides/Intro-to-Objects::",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Guides_Intro-to-Objects_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 4741,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "classes",
+    "terminology",
+    "methods",
+    "some",
+    "this",
+    "others",
+    "class",
+    "supercollider",
+    "many",
+    "instance",
+    "objects",
+    "summary",
+    "polymorphism",
+    "intro",
+    "variables",
+    "stream",
+    "object",
+    "messages",
+    "still",
+    "language"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.320874"
+}

@@ -1,0 +1,106 @@
+{
+  "chunk_id": "c662178a2aaa0da5f3c5d8aaef1aabf7",
+  "content": "Synth | SuperCollider 3.14.0 Help Synth: Filter: Description Order of Execution Bundling Class methods Creation with Immediate Instantiation on the Server new newPaused grain Convenience methods for add actions after before head tail replace Creation without Instantiation on the Server basicNew Inherited class methods Instance methods defName Creation without Instantiation on the Server newMsg addToHeadMsg addToTailMsg addBeforeMsg addAfterMsg addReplaceMsg Control get getMsg getn getnMsg set seti Inherited instance methods Undocumented instance methods asGroup replace Examples Filtering Classes | Server > Nodes | Server > Abstractions Synth : Node : Object Client-side representation of a synth node on the server Source: Node.scSee also: Node, SynthDef Description A Synth is the client-side representation of a synth node on the server. A Synth represents a single sound producing unit.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.428017"
+}

@@ -1,0 +1,153 @@
+{
+  "chunk_id": "de339485c39d84f0b67f34177167c2a4",
+  "content": "rs of the oscillator by putting a number inside the parentheses of osc(), for example osc(10).out(). Re-run the code by pressing the run button again, and seeing the visuals update. Try adding other values to control the oscillator’s frequency, sync, and color offset. Trick: you can also use the keyboard shortcut ‘ctrl + shift + enter’ to have the same effect as the run button. Transformations # We can add a transformation to the oscillator above, by adding a function such as rotate() after the oscillator: Modularity # As you can see, you have first an input source osc() and things that come after (rotate() and out()) are connected with a dot ‘.’ In this sense, Hydra is inspired by modular synthesis. Instead of connecting modules with cables you connect different kinds of JavaScript functions using dots and calls. Source: Sandin Image Processor # You can continue adding transformations to this chain.",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/getting started_1762214830.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 9478,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 86,
+        "end": 93,
+        "content": "osc(10)"
+      },
+      {
+        "language": "javascript",
+        "start": 481,
+        "end": 489,
+        "content": "rotate()"
+      },
+      {
+        "language": "javascript",
+        "start": 606,
+        "end": 614,
+        "content": "rotate()"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "osc",
+      "type": "function",
+      "signature": "osc()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "function",
+      "signature": "rotate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "after",
+      "type": "function",
+      "signature": "after (rotate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "type": "operator",
+      "signature": "rotate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "diff",
+      "type": "operator",
+      "signature": "diff",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "method",
+      "signature": ".out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mod",
+      "type": "shader",
+      "signature": "Mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "modifies",
+    "scroll",
+    "show",
+    "repeat",
+    "this",
+    "olivia",
+    "hello",
+    "mastodon",
+    "usually",
+    "iteration",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "code",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 12,
+  "processing_timestamp": "2025-11-09T17:54:48.665670"
+}

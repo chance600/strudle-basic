@@ -1,0 +1,14 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/quick start_1762214829.html",
+  "mode": "render",
+  "input_chars": 18158,
+  "snippet_chars": 41,
+  "snippet_present": true,
+  "snippet_source": "chain_out",
+  "playwright_found": true,
+  "success": true,
+  "screenshot": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/hydra_harness/quick_start_output.png",
+  "stderr": "",
+  "stdout": "",
+  "duration_ms": 3368
+}

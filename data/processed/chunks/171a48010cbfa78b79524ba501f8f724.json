@@ -1,0 +1,57 @@
+{
+  "chunk_id": "171a48010cbfa78b79524ba501f8f724",
+  "content": "><nav class=\"navbar navbar--fixed-top\"><div class=\"navbar__inner\"><div class=\"navbar__items\"><button aria-label=\"Toggle navigation bar\" aria-expanded=\"false\" class=\"navbar__toggle clean-btn\" type=\"button\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 30 30\" aria-hidden=\"true\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-miterlimit=\"10\" stroke-width=\"2\" d=\"M4 7h22M4 15h22M4 23h22\"></path></svg></button><a class=\"navbar__brand\" href=\"/\"><div class=\"navbar__logo\"><img src=\"/img/tidal.png\" alt=\"TidalCycles Logo\" class=\"themedImage_ToTc themedImage--light_HNdA\"><img src=\"/img/tidal.png\" alt=\"TidalCycles Logo\" class=\"themedImage_ToTc themedImage--dark_i4oU\"></div><b class=\"navbar__title text--truncate\">Tidal Cycles</b></a><a aria-current=\"page\" class=\"navbar__item navbar__link navbar__link--active\" href=\"/docs/\">Documentation</a><a aria-current=\"page\" class=\"navbar__item navbar__link navbar__link--active\" href=\"/docs/reference/cycles\">Reference</a><a class=\"navbar__item",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.188918"
+}

@@ -1,0 +1,148 @@
+{
+  "chunk_id": "e0a4fd227e3ceee594ee9cde87f9f4cf",
+  "content": "on every client.// example usage: // on machine running the server ( s.options.bindAddress = \"0.0.0.0\"; // allow connections from any address s.options.maxLogins = 2; // set to correct number of clients s.boot; ) // on remote machine connecting to server ( o = ServerOptions.new; o.maxLogins = 2; t = Server.remote(\\remote, NetAddr(\"192.168.0.130\", 57110), o); // set to correct address and port // info about returned client ID should be posted in the post window t.makeWindow; // make a window for monitoring ) // if you want to use the remote server without the need to explicitly pass it to e.g. Synth or Function -play, set it to be the default server: //Server.default = t; //otherwise, make some sound on the remote server {Resonz.ar(Saw.ar([100,101]), Line.kr(100,5000,10, doneAction: 2),mul: -12.dbamp)}.play(target: t); //use target to specify the remote server â§â Server.local Server.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 813,
+        "end": 828,
+        "content": "play(target: t)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "server",
+      "type": "function",
+      "signature": "server {",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Resonz",
+      "type": "classe",
+      "signature": "Resonz",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Line",
+      "type": "classe",
+      "signature": "Line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "remote",
+      "type": "method",
+      "signature": ".remote(\\remote, NetAddr(\"192.168.0.130\", 57110)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(Saw.ar([100,101])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(100,5000,10, doneAction: 2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "play",
+      "type": "method",
+      "signature": ".play(target: t)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "method",
+      "signature": "server ( s.options.bindAddress = \"0.0.0.0\"; // allow connections from any address s.options.maxLogins = 2; // set to correct number of clients s.boot; )",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.653430"
+}

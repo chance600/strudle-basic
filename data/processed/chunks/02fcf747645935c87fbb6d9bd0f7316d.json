@@ -1,0 +1,99 @@
+{
+  "chunk_id": "02fcf747645935c87fbb6d9bd0f7316d",
+  "content": "{ |msg, time, addr, recvPort| 'Changed Unmatching'.postln }, '/chat', n); // replace at key \\test m.sendMsg(\"/chat\", \"Hello App 1\"); OSCdef(\\test).add(f = { \\foo.postln }); // add another func m.sendMsg(\"/chat\", \"Hello App 1\"); OSCdef(\\test).clear; // remove all functions m.sendMsg(\"/chat\", \"Hello App 1\"); OSCdef(\\test).free; // unregister OSCdef //////// Use an argTemplate for finer grained matching s.boot; x = Synth(\\default); OSCdef(\\watchForXEnd, { 'ended!'.postln }, '/n_end', s.addr, nil, [x.nodeID]).oneShot; x.release(3); // Args for which nil is passed will use the old values. While this facilitates swapping only parts of an OSCdef, such as the function, it also means you will have to free and recreate an OSCdef to remove parts. OSCdef(\\argtest, { |msg ... args| msg[1].postln }, '/hey', argTemplate: ['you']); m.sendMsg(\"/hey\", \"you\"); // oscdef will respond m.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_OSCdef_1762228652_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7794,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 416,
+        "end": 431,
+        "content": "Synth(\\default)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\"/chat\", \"Hello App 1\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "method",
+      "signature": ".add(f = { \\foo.postln })",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "release",
+      "type": "method",
+      "signature": ".release(3)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "OSCdef",
+      "type": "method",
+      "signature": "OSCdef(\\test)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "abstractresponderfunc",
+    "generally",
+    "thus",
+    "arguments",
+    "note",
+    "classes",
+    "template",
+    "methods",
+    "array",
+    "boolean",
+    "main",
+    "function",
+    "changed",
+    "synth",
+    "while",
+    "this",
+    "abstractdispatcher",
+    "source",
+    "class",
+    "supercollider"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 10,
+  "processing_timestamp": "2025-11-09T17:54:48.589429"
+}

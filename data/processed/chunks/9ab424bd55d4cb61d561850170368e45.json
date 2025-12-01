@@ -1,0 +1,242 @@
+{
+  "chunk_id": "9ab424bd55d4cb61d561850170368e45",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 99 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 › ⌄ // licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ // by Felix Roos samples ( { 'kalimba' : { c5 : 'https://freesound.org/data/previews/536/536549_11935698-lq.mp3' } } ) const scales = cat ( 'C major' , 'C mixolydian' , 'F lydian' , [ 'F minor' , 'Db major' ] ) stack ( \"[0 2 4 6 9 2 0 -2]*3\" . add ( \"<0 2>/4\" ) . scale ( scales ) . struct ( \"x*8\" ) . velocity ( \"<.8 .3 .6>*8\" ) . slow ( 2 ) , \"<c2 c2 f2 [[F2 C2] db2]>\" . scale ( scales ) . scaleTranspose ( \"[0 <2 4>]*2\" ) . struct ( \"x*4\" ) . velocity ( \"<.8 .5>*4\" ) . velocity ( 0.8 ) . slow ( 2 ) ) . legato ( \"<.4 .8 1 1.2 1.4 1.6 1.8 2>/8\" ) . fast ( 1 ) . note ( ) . clip ( 1 ) . s ( 'kalimba' ) . delay ( .",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_32.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1622,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 252,
+        "end": 347,
+        "content": "s ( { 'kalimba' : { c5 : 'https://freesound.org/data/previews/536/536549_11935698-lq.mp3' } } )"
+      },
+      {
+        "language": "javascript",
+        "start": 795,
+        "end": 803,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 819,
+        "end": 834,
+        "content": "s ( 'kalimba' )"
+      },
+      {
+        "language": "javascript",
+        "start": 363,
+        "end": 439,
+        "content": "cat ( 'C major' , 'C mixolydian' , 'F lydian' , [ 'F minor' , 'Db major' ] )"
+      },
+      {
+        "language": "javascript",
+        "start": 440,
+        "end": 490,
+        "content": "stack ( \"[0 2 4 6 9 2 0 -2]*3\" . add ( \"<0 2>/4\" )"
+      },
+      {
+        "language": "javascript",
+        "start": 561,
+        "end": 571,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 722,
+        "end": 732,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 782,
+        "end": 792,
+        "content": "fast ( 1 )"
+      },
+      {
+        "language": "javascript",
+        "start": 493,
+        "end": 509,
+        "content": "scale ( scales )"
+      },
+      {
+        "language": "javascript",
+        "start": 603,
+        "end": 619,
+        "content": "scale ( scales )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "samples",
+      "type": "function",
+      "signature": "samples ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "cat",
+      "type": "function",
+      "signature": "cat ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "type": "function",
+      "signature": "stack ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "function",
+      "signature": "add ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": "scale ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "struct",
+      "type": "function",
+      "signature": "struct ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "legato",
+      "type": "function",
+      "signature": "legato ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "function",
+      "signature": "fast ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "clip",
+      "type": "function",
+      "signature": "clip ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "function",
+      "signature": "delay ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "sound",
+      "type": "operator",
+      "signature": "sound",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "operator",
+      "signature": "delay",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "cat",
+      "type": "operator",
+      "signature": "cat",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "type": "operator",
+      "signature": "stack",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "operator",
+      "signature": "fast",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "stack",
+    "note",
+    "sound",
+    "javascript",
+    "fast",
+    "sample",
+    "cat",
+    "felix",
+    "delay",
+    "slow",
+    "repl",
+    "also",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:49.210933"
+}

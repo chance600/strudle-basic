@@ -1,0 +1,120 @@
+{
+  "chunk_id": "4e0f7bd469472f871f1ad4efa3d19c02",
+  "content": "\"127.0.0.1\", 57130)); s.postln; // see: it is alice. â§â Switching the server application Server.supernova Switches the server program to supernova. Check ParGroup how to make use of multicore hardware with the supernova server.Server.scsynth Switches the server program to scsynth. This is the default server.Inherited class methods Undocumented class methods Server.bufferAllocClass Server.bufferAllocClass = value Server.busAllocClass Server.busAllocClass = value Server.defaultOptionsClass Server.defaultOptionsClass = value Server.fromName(name) Server.nodeAllocClass Server.nodeAllocClass = value Server.program Server.program = value Server.resumeThreads Server.set Server.set = item From extension in /usr/local/share/SuperCollider/SCClassLibrary/deprecated/3.10/deprecated-3.10.sc Instance Methods .sendMsg( ... msg) send an OSC-message to the server.Discussion: s.sendMsg(\"/s_new\", \"default\", s.nextNodeID, 0, 1); â§â .sendBundle(time ... msgs) send an OSC-bundle to the server.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fromName",
+      "type": "method",
+      "signature": ".fromName(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg( ... msg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendBundle",
+      "type": "method",
+      "signature": ".sendBundle(time ... msgs)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 11,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.470360"
+}

@@ -1,0 +1,57 @@
+{
+  "chunk_id": "7531c62ebb60dfccf9bd52f7494bbf4c",
+  "content": "ink\" href=\"#magnitude-smearing\" title=\"Direct link to heading\">​</a></h4><p>Made by Mads Kjeldgaard. Accepts floats to determine the amount of smearing:</p><ul><li><code>smear</code>: amount of smearing</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"spectral-conformer\">Spectral conformer<a class=\"hash-link\" href=\"#spectral-conformer\" title=\"Direct link to heading\">​</a></h4><p>Made by <a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>. SuperCollider description:</p><blockquote><p>Applies the conformal mapping z → (z - a) / (1 - za*) to the phase vocoder bins z with a given by the real and imag inputs to the UGen. Makes a transformation of the complex plane so the output is full of phase vocoder artifacts but may be musically fun. Usually keep |a| < 1 but you can of course try bigger values to make it really noisy. a = 0 should give back the input mostly unperturbed.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 35,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.146427"
+}

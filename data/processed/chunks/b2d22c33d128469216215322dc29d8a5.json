@@ -1,0 +1,162 @@
+{
+  "chunk_id": "b2d22c33d128469216215322dc29d8a5",
+  "content": "ate can't be modulated } stopSendRMS { this.getGlobalEffect(\\dirt_rms).active_(false) } free { dirt.closeNetworkConnection; ServerTree.remove(this, server); globalEffects.do(_.release); server.freePermNodeID(group); synthBus.free; globalEffectBus.free; } makeDefaultParentEvent { defaultParentEvent = Event.make { ~cps = 1.0; ~offset = 0.0; ~begin = 0.0; ~end = 1.0; ~speed = 1.0; ~pan = 0.5; ~gain = 1.0; ~overgain = 0.0; ~cut = 0.0; ~unit = \\r; ~n = \\none; // sample number or note ~octave = 5; ~midinote = #{ ~note ? ~n + (~octave * 12) }; ~freq = #{ ~midinote.value.midicps }; ~dur = 1.0; ~delta = #{ ~dur.value }; ~latency = 0.0; ~lag = 0.0; ~length = 1.0; ~loop = 1.0; ~dry = 0.0; ~lock = 0; // if set to 1, syncs delay times with cps ~amp = 0.4; ~fadeTime = 0.001; // values from the dirt bus ~orbit = this; ~dirt = dirt; ~out = synthBus; ~dryBus = dryBus; ~effectBus = globalEffectBus; ~numChannels = dirt.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "stopSendRMS",
+      "type": "function",
+      "signature": "stopSendRMS { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "free",
+      "type": "function",
+      "signature": "free { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeDefaultParentEvent",
+      "type": "function",
+      "signature": "makeDefaultParentEvent { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "make",
+      "type": "function",
+      "signature": "make { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getGlobalEffect",
+      "type": "method",
+      "signature": ".getGlobalEffect(\\dirt_rms)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "active_",
+      "type": "method",
+      "signature": ".active_(false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "remove",
+      "type": "method",
+      "signature": ".remove(this, server)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "method",
+      "signature": ".do(_.release)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freePermNodeID",
+      "type": "method",
+      "signature": ".freePermNodeID(group)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.437943"
+}

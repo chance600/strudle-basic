@@ -1,0 +1,180 @@
+{
+  "chunk_id": "6950efa04dd8ca7621070f23b5a7ad15",
+  "content": "r(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)).midicps; zout = CombN.ar(SinOsc.ar(f, 0, 0.04), 0.2, 0.2, 4); // echoing sine wave Out.ar(out, zout); }).add; SynthDef(\"rlpf\", { |out = 0, ffreq = 600, rq = 0.1| ReplaceOut.ar(out, RLPF.ar(In.ar(out), ffreq, rq)) }).add; SynthDef(\"wah\", { |out, rate = 1.5, cfreq = 1400, mfreq = 1200, rq = 0.1| var zin, zout; zin = In.ar(out, 2); cfreq = Lag3.kr(cfreq, 0.1); mfreq = Lag3.kr(mfreq, 0.1); rq = Ramp.kr(rq, 0.1); zout = RLPF.ar(zin, LFNoise1.kr(rate, mfreq, cfreq), rq, 10).distort * 0.15; // replace the incoming bus with the effected version ReplaceOut.ar(out, zout); }).add; SynthDef(\"modulate\", { |out = 0, freq = 1, center = 440, plusMinus = 110| Out.kr(out, SinOsc.kr(freq, 0, plusMinus, center)); }).add; ) // execute these one at a time // y is playing on bus 0 y = Synth(\"moto-rev\", [\"out\", 0]); // z is reading from bus 0 and replacing that; It must be *after* y z = Synth.after(y, \"wah\", [\"out\", 0]); // stop the wah-ing z.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 155,
+        "end": 244,
+        "content": "SynthDef(\"rlpf\", { |out = 0, ffreq = 600, rq = 0.1| ReplaceOut.ar(out, RLPF.ar(In.ar(out)"
+      },
+      {
+        "language": "supercollider",
+        "start": 266,
+        "end": 374,
+        "content": "SynthDef(\"wah\", { |out, rate = 1.5, cfreq = 1400, mfreq = 1200, rq = 0.1| var zin, zout; zin = In.ar(out, 2)"
+      },
+      {
+        "language": "supercollider",
+        "start": 622,
+        "end": 745,
+        "content": "SynthDef(\"modulate\", { |out = 0, freq = 1, center = 440, plusMinus = 110| Out.kr(out, SinOsc.kr(freq, 0, plusMinus, center)"
+      },
+      {
+        "language": "supercollider",
+        "start": 818,
+        "end": 847,
+        "content": "Synth(\"moto-rev\", [\"out\", 0])"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rlpf",
+      "type": "classe",
+      "signature": "rlpf",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "RLPF",
+      "type": "classe",
+      "signature": "RLPF",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr([8, 7.23], 0, 3, 80)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(SinOsc.ar(f, 0, 0.04)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "after",
+      "type": "method",
+      "signature": ".after(y, \"wah\", [\"out\", 0])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\"rlpf\", { |out = 0, ffreq = 600, rq = 0.1| ReplaceOut.ar(out, RLPF.ar(In.ar(out)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\"moto-rev\", [\"out\", 0])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 15,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.654570"
+}

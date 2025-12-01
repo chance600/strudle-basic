@@ -1,0 +1,134 @@
+{
+  "chunk_id": "748c4f7550b728607b137f85c562b5ef",
+  "content": "s work for control names too // Now let's modulate x's ffreq arg // First get a control Bus b = Bus.control(s, 1); // now the modulator, *before* x m = Synth.before(x, \"modulate\", [\\out, b]); // now map x's ffreq to b x.map(\"ffreq\", b); m.set(\"freq\", 4, \"plusMinus\", 20); x.free; z.free; m.free; // now place another synth after y, on the same bus // they both write to the buss, adding their outputs r = Synth.after(y, \"bubbles\", [\"out\", 0]); y.free; r.free; // look at the Server window // still see 4 UGens and 1 synth? // you can't hear me, but don't forget to free me t.free; â§â helpfile source: /usr/local/share/SuperCollider/HelpSource/Classes/Synth.schelplink::Classes/Synth:: ```strudel [\\frequency, 440, \\amplitude, 1, ...] ``` ```strudel nodeToReplace ``` ```strudel newMsg, addToHeadMsg, addToTailMsg, addBeforeMsg, addAfterMsg, addReplaceMsg ```",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 239,
+        "end": 270,
+        "content": "set(\"freq\", 4, \"plusMinus\", 20)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "control",
+      "type": "method",
+      "signature": ".control(s, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "before",
+      "type": "method",
+      "signature": ".before(x, \"modulate\", [\\out, b])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "map",
+      "type": "method",
+      "signature": ".map(\"ffreq\", b)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\"freq\", 4, \"plusMinus\", 20)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "after",
+      "type": "method",
+      "signature": ".after(y, \"bubbles\", [\"out\", 0])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 17,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.268289"
+}

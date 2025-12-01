@@ -1,0 +1,106 @@
+{
+  "chunk_id": "c715cd47a225ac4a382c0cf399b6a507",
+  "content": ": -12.dbamp)}.play(target: t); //use target to specify the remote server â§â Server.local Server.local = value get/set the local server, stored in classvar local (created already on initClass)Server.internal Server.internal = value get/set the internal server, stored in classvar internal (created already on initClass) See: Server GuideServer.default Server.default = server Get or set the default server. By default this is the local server (see above).Discussion: Setting this will also assign it to the Interpreter variable 's'.// set the internal Server to be the default Server Server.default = Server.internal; s.postln; // internal â§â Accessing all servers Server.all Server.all = value Returns: a Set containing all servers.Server.all â§â Server.allRunningServers Returns: a Set containing all running servers, according to the definition of -serverRunning.Server.allRunningServers â§â Server.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 14,
+        "end": 29,
+        "content": "play(target: t)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "play",
+      "type": "method",
+      "signature": ".play(target: t)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "local",
+      "type": "method",
+      "signature": "local (created already on initClass)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "internal",
+      "type": "method",
+      "signature": "internal (created already on initClass)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "method",
+      "signature": "server (see above)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 9,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.108882"
+}

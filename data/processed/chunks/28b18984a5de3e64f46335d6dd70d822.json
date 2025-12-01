@@ -1,0 +1,78 @@
+{
+  "chunk_id": "28b18984a5de3e64f46335d6dd70d822",
+  "content": "k 1</code> : op1 feedback (self modulate), need to specify feedback level</li><li><code># detune1 0.2</code> : op1 detune</li><li><code># egrate11 0.01</code> : op1 EG stage 1 rate (stage 1 is the attack)</li><li><code># eglevel11 1</code> : op1 EG stage 1 level</li><li><code># egrate12 5</code> : op1 EG stage 2 rate (stage )</li></ul><div class=\"theme-admonition theme-admonition-info alert alert--info admonition_LlT9\"><div class=\"admonitionHeading_tbUL\"><span class=\"admonitionIcon_kALy\"><svg viewBox=\"0 0 14 16\"><path fill-rule=\"evenodd\" d=\"M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z\"></path></svg></span>info</div><div class=\"admonitionContent_S0QG\"><p>Higher env generator (egrate) values go faster!</p></div></div><p>superfm examples </p><div class=\"codeBlockContainer_Ckt0 theme-code-block\"",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "feedback",
+      "type": "method",
+      "signature": "feedback (self modulate)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rate",
+      "type": "method",
+      "signature": "rate (stage 1 is the attack)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "generator",
+      "type": "method",
+      "signature": "generator (egrate)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 39,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.197062"
+}

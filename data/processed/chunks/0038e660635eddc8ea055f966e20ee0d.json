@@ -1,0 +1,85 @@
+{
+  "chunk_id": "0038e660635eddc8ea055f966e20ee0d",
+  "content": "\" title=\"Tidal Cycles RSS Feed\"> <link rel=\"alternate\" type=\"application/atom+xml\" href=\"/blog/atom.xml\" title=\"Tidal Cycles Atom Feed\"> <link rel=\"search\" type=\"application/opensearchdescription+xml\" title=\"Tidal Cycles\" href=\"/opensearch.xml\"><link rel=\"stylesheet\" href=\"/assets/css/styles.c31ea3b4.css\"> <link rel=\"preload\" href=\"/assets/js/runtime~main.16d46d55.js\" as=\"script\"> <link rel=\"preload\" href=\"/assets/js/main.d1f45213.js\" as=\"script\"> </head> <body class=\"navigation-with-keyboard\"> <script>!function(){function t(t){document.documentElement.setAttribute(\"data-theme\",t)}var e=function(){var t=null;try{t=localStorage.getItem(\"theme\")}catch(t){}return t}();t(null!==e?e:\"light\")}()</script><div id=\"__docusaurus\"> <div role=\"region\" aria-label=\"Skip to main content\"><a class=\"skipToContent_fXgn\" href=\"#docusaurus_skipToContent_fallback\">Skip to main content</a></div><nav class=\"navbar navbar--fixed-top\"><div class=\"navbar__inner\"><div class=\"navbar__items\"><button",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "try",
+      "type": "function",
+      "signature": "try{",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setAttribute",
+      "type": "method",
+      "signature": ".setAttribute(\"data-theme\",t)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getItem",
+      "type": "method",
+      "signature": ".getItem(\"theme\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "function",
+      "type": "method",
+      "signature": "function()",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "catch",
+      "type": "method",
+      "signature": "catch(t)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.352838"
+}

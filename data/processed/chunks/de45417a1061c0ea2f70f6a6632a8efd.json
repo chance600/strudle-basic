@@ -1,0 +1,92 @@
+{
+  "chunk_id": "de45417a1061c0ea2f70f6a6632a8efd",
+  "content": "sequentially to buses. If the node is a group, then it maps the controls of every node in the group. If the audio bus index is -1 then any current mapping is undone. Any n_set, n_setn and n_fill command will also unmap the control. For the full audio rate signal, the argument must have its rate set to \\ar./n_before Place a node before another. N * intthe ID of the node to place (A)intthe ID of the node before which the above is placed (B) Places node A in the same group as node B, to execute immediately before node B./n_after Place a node after another. N * intthe ID of the node to place (A)intthe ID of the node after which the above is placed (B) Places node A in the same group as node B, to execute immediately after node B./n_query Get info about a node. N * intnode ID The server sends an /n_info message for each node to registered clients. See Node Notifications below for the format of the /n_info message./n_trace Trace a node.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "place",
+      "type": "method",
+      "signature": "place (A)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "placed",
+      "type": "method",
+      "signature": "placed (B)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 13,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.092897"
+}

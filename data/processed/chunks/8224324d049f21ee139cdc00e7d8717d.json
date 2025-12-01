@@ -1,0 +1,50 @@
+{
+  "chunk_id": "8224324d049f21ee139cdc00e7d8717d",
+  "content": "the contents in hexadecimal.3print both the parsed and hexadecimal representations of the contents. /sync Notify when async commands have completed. inta unique number identifying this command. Replies with a /synced message when all asynchronous commands received before this one have completed. The reply will contain the sent unique ID. Asynchronous.Replies to sender with /synced, ID when complete. /clearSched Clear all scheduled bundles. Removes all bundles from the scheduling queue./error Enable/disable error message posting. intmode Turn on or off error messages sent to the SuperCollider post window. Useful when sending a message, such as /n_free, whose failure does not necessarily indicate anything wrong. The values for mode are as follows: 0turn off error posting until the next ['/error', 1] message.1turn on error posting. For convenience of client-side methods, you can also suppress errors temporarily, for the scope of a single bundle.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.357161"
+}

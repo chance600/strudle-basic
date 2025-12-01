@@ -1,0 +1,826 @@
+{
+  "summary": {
+    "num_queries": 10,
+    "latency_ms": {
+      "mean": 76.98097069514915,
+      "median": 25.101791485212743,
+      "p95": 158.56524999253452
+    },
+    "precision_by_domain": {
+      "strudel": 0.02
+    },
+    "keyword_hit_rate_by_domain": {
+      "strudel": 0.02
+    },
+    "catalog_hit_rate_by_domain": {
+      "strudel": 0.02
+    },
+    "top_k": 10,
+    "model": "BAAI/bge-small-en",
+    "mode": "dense_numpy",
+    "embeddings_npy": "data/processed/indexes/embeddings_strudel.npy",
+    "embeddings_meta": "data/processed/indexes/embeddings_meta_strudel.json"
+  },
+  "queries": [
+    {
+      "query": "strudel stack",
+      "expected_domain": "strudel",
+      "latency_ms": 349.5402920525521,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8937399387359619,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.893695592880249,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.892352819442749,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8915026187896729,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8912668228149414,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8909255862236023,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8907963037490845,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.890668511390686,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8903050422668457,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8902719616889954,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel slow",
+      "expected_domain": "strudel",
+      "latency_ms": 56.51024996768683,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8619856238365173,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.861521303653717,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8614335656166077,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8607332706451416,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606547117233276,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606489300727844,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8603076934814453,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8602561950683594,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601917624473572,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601635694503784,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel stack",
+      "expected_domain": "strudel",
+      "latency_ms": 16.900249989703298,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8937399387359619,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.893695592880249,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.892352819442749,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8915026187896729,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8912668228149414,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8909255862236023,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8907963037490845,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.890668511390686,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8903050422668457,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8902719616889954,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel slow",
+      "expected_domain": "strudel",
+      "latency_ms": 22.86933292634785,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8619856238365173,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.861521303653717,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8614335656166077,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8607332706451416,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606547117233276,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606489300727844,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8603076934814453,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8602561950683594,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601917624473572,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601635694503784,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel REPL",
+      "expected_domain": "strudel",
+      "latency_ms": 158.56524999253452,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8951550722122192,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8939670324325562,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8933893442153931,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8932716846466064,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8930739164352417,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8930568695068359,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8930241465568542,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8929976224899292,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8929920196533203,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8928812742233276,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel samples",
+      "expected_domain": "strudel",
+      "latency_ms": 19.247416057623923,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8765599727630615,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8752458691596985,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8751541376113892,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8749735355377197,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8748952150344849,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8747104406356812,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8747089505195618,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8744323253631592,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8743576407432556,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8741256594657898,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel slow",
+      "expected_domain": "strudel",
+      "latency_ms": 25.700457976199687,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8619856238365173,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.861521303653717,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8614335656166077,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8607332706451416,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606547117233276,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606489300727844,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8603076934814453,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8602561950683594,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601917624473572,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601635694503784,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel read_beatsstack",
+      "expected_domain": "strudel",
+      "latency_ms": 78.1736250501126,
+      "precision@10": 0.2,
+      "keyword_hit_rate@10": 0.2,
+      "catalog_hit_rate@10": 0.2,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.886508584022522,
+          "source_type": "strudel",
+          "chunk_id": "55d50ee9f24ccd3d0f1edfd80845f73c",
+          "chunk_path": "data/processed/chunks/55d50ee9f24ccd3d0f1edfd80845f73c.json"
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8834834098815918,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8830844163894653,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8830417990684509,
+          "source_type": "strudel",
+          "chunk_id": "81874faa09965352fd9dec783f3805cc",
+          "chunk_path": "data/processed/chunks/81874faa09965352fd9dec783f3805cc.json"
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8829760551452637,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8829503059387207,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8828346729278564,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8828268647193909,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8826048374176025,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8823060989379883,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel stack",
+      "expected_domain": "strudel",
+      "latency_ms": 24.5031249942258,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8937399387359619,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.893695592880249,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.892352819442749,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8915026187896729,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8912668228149414,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8909255862236023,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8907963037490845,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.890668511390686,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8903050422668457,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8902719616889954,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    },
+    {
+      "query": "strudel slow",
+      "expected_domain": "strudel",
+      "latency_ms": 17.799707944504917,
+      "precision@10": 0.0,
+      "keyword_hit_rate@10": 0.0,
+      "catalog_hit_rate@10": 0.0,
+      "results": [
+        {
+          "faiss_id": null,
+          "score": 0.8619856238365173,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.861521303653717,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8614335656166077,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8607332706451416,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606547117233276,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8606489300727844,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8603076934814453,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8602561950683594,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601917624473572,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        },
+        {
+          "faiss_id": null,
+          "score": 0.8601635694503784,
+          "source_type": "unknown",
+          "chunk_id": null,
+          "chunk_path": null
+        }
+      ]
+    }
+  ]
+}

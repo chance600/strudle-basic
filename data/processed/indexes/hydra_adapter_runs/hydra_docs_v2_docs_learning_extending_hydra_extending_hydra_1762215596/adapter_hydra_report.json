@@ -1,0 +1,9 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "mode": "render",
+  "input_chars": 38288,
+  "snippet_chars": 0,
+  "snippet_present": false,
+  "success": false,
+  "stderr": "No hydra code snippet found in input file"
+}

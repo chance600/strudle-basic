@@ -1,0 +1,113 @@
+{
+  "chunk_id": "c8922162f30d8a257dde30cd40e29ff8",
+  "content": "\"default\", s.nextNodeID, 0, 1); â§â .sendBundle(time ... msgs) send an OSC-bundle to the server.Discussion: Since the network may have irregular performance, time allows for the bundle to be evaluated at a specified point in the future. Thus all messages are synchronous relative to each other, but delayed by a constant offset. If such a bundle arrives late, the server replies with a late message but still evaluates it.s.sendBundle(0.2, [\"/s_new\", \"default\", x = s.nextNodeID, 0, 1], [\"/n_set\", x, \"freq\", 500]); â§â .sendRaw(rawArray) .listSendMsg(msg) as sendMsg, but takes an array as argument..listSendBundle(time, msgs) as sendBundle, but takes an array as argument.Discussion: This allows you to collect messages in an array and then send them.s.listSendBundle(0.2, [[\"/s_new\", \"default\", x = s.nextNodeID, 0, 1], [\"/n_set\", x, \"freq\", 600]]); â§â .sendSynthDef(name, dir) send a synthDef to the server that was written in a local directory.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 871,
+        "end": 890,
+        "content": "SynthDef(name, dir)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthDef",
+      "type": "classe",
+      "signature": "synthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendBundle",
+      "type": "method",
+      "signature": ".sendBundle(time ... msgs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendRaw",
+      "type": "method",
+      "signature": ".sendRaw(rawArray)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "listSendMsg",
+      "type": "method",
+      "signature": ".listSendMsg(msg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "listSendBundle",
+      "type": "method",
+      "signature": ".listSendBundle(time, msgs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendSynthDef",
+      "type": "method",
+      "signature": ".sendSynthDef(name, dir)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.580188"
+}

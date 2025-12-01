@@ -1,0 +1,4 @@
+-- Sample tracks composed from samples_manifest.json (deterministic stubs)
+-- Uncomment after loading samples in SuperCollider: ~dirt.loadSamples("/absolute/path/to/docs/compositions/samples");
+
+-- No banks found in manifest. Add samples and regenerate the manifest.

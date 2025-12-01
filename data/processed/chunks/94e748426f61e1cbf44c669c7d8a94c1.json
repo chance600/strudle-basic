@@ -1,0 +1,30 @@
+{
+  "chunk_id": "94e748426f61e1cbf44c669c7d8a94c1",
+  "content": "{'url': 'https://tidalcycles.org/docs/reference/audio_effects/', 'timestamp': 1762228657, 'hash': '4346339f2be9289e', 'content_type': 'tidalcycles', 'identifier': 'reference_audio_effects', 'doc_type': 'tidalcycles_reference', 'path': 'reference/audio_effects/', 'suite': 'tidalcycles'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://tidalcycles.org/docs/reference/audio_effects/",
+      "timestamp": 1762228657,
+      "hash": "4346339f2be9289e",
+      "content_type": "tidalcycles",
+      "identifier": "reference_audio_effects",
+      "doc_type": "tidalcycles_reference",
+      "path": "reference/audio_effects/",
+      "suite": "tidalcycles"
+    },
+    "file_size": 286,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "tidal",
+    "audio"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.985115"
+}

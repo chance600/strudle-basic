@@ -1,0 +1,162 @@
+{
+  "chunk_id": "4f202ddc344a72c82db3edc801f590b3",
+  "content": "index] }; }; ^nil } getEvent { |name, index| var allEvents = this.at(name); var event; if(allEvents.isNil) { // first look up buffers, then synths event = if(SynthDescLib.at(name).notNil) { // use tidal's \"n\" as note, only for synths that have no event defined (instrument: name, hash: name.identityHash) } { if(defaultEvent.notNil) { (instrument: name, hash: name.identityHash).putAll(defaultEvent) } }; ^event } { // the index may be \\none (a Symbol), but this converts it to 0 event = allEvents.wrapAt(index.asInteger); }; if(doNotReadYet and: { event.notNil and: { event[\\notYetRead] ? false } }) { \"reading soundfile as needed: %:%\".format(name, index).postln; this.readFileIfNecessary(event); if(server.hasBooted.not) { ^nil }; // avoid a crash in the booting server's shared memory interface }; ^event } readFileIfNecessary { |event| var buffer = event[\\bufferObject]; if(buffer.notNil) { buffer.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "getEvent",
+      "type": "function",
+      "signature": "getEvent { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readFileIfNecessary",
+      "type": "function",
+      "signature": "readFileIfNecessary { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "putAll",
+      "type": "method",
+      "signature": ".putAll(defaultEvent)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wrapAt",
+      "type": "method",
+      "signature": ".wrapAt(index.asInteger)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(name, index)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readFileIfNecessary",
+      "type": "method",
+      "signature": ".readFileIfNecessary(event)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(allEvents.isNil)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "defined",
+      "type": "method",
+      "signature": "defined (instrument: name, hash: name.identityHash)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "none",
+      "type": "method",
+      "signature": "none (a Symbol)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 9,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:48.812576"
+}

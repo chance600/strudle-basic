@@ -1,0 +1,92 @@
+{
+  "chunk_id": "9a783bc38d0389091558716627e2d4bf",
+  "content": "extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.sc Plot the node/group tree in a graphical format, similar to -queryAllNodes. This creates a singleton window containing NodeTreeView.NOTE: To use multiple instances of NodeTreeView per Server instance or workspace, refer to the Examples in NodeTreeView Documentation. This method returns an instance of NodeTreeView, which can also be accessed via -nodeTreeView method. Before version 3.14, this method returned an instance of the Server itself.// start the SuperCollider server: s.boot; // Open a NodeTreeView window with a default refresh rate every 0.5 seconds: s.plotTree; // Close it: s.nodeTreeView.close; â§â s.plotTree; // Define and play a repeating pattern that generates a new synth every 0.4 seconds: x = Pn((dur: 0.4, midinote: 69, amp: 0.1)).play; /* The NodeTreeView window dynamically displays active synth nodes.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "splay",
+      "type": "classe",
+      "signature": "splay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pn",
+      "type": "method",
+      "signature": "Pn((dur: 0.4, midinote: 69, amp: 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 34,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.337957"
+}

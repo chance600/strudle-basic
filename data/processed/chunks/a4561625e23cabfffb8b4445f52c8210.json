@@ -1,0 +1,183 @@
+{
+  "chunk_id": "a4561625e23cabfffb8b4445f52c8210",
+  "content": "double filtering with an envelope on the secondvoice: controls the phase shift ratedecay (0): decay.accelerate (0): pitch glidesemitone (12): how far off in pitch the secondary oscillator is (need not be integer)resonance (0.2): filter resonancelfo (1): how much the LFO affects the filter frequencyrate (1): LFO ratepitch1 (1): filter frequency scaling multiplier, the frequency itself follows the pitch set by “n”superchip​Uses the Atari ST emulation UGen with 3 oscillators:slide (0): for a linear frequency gliderate (1): repeats the above glide “n” times (can be fractional or negative)accelerate (0): for an overall glidepitch2 (2): control the ratio of harmonicspitch3 (3): control the ratio of harmonicsvoice (0): causes variations in the levels of the 3 oscillatorssuperhoover​Hoover, adapted from Wouter Snoei’s implementation:slide (0): for the amount of initial pitch glide, positive slides up in pitch, negative slides downdecay (0): for a different envelope shapeaccelerate (0): for",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": ".accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ratedecay",
+      "type": "method",
+      "signature": "ratedecay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidesemitone",
+      "type": "method",
+      "signature": "glidesemitone (12)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "is",
+      "type": "method",
+      "signature": "is (need not be integer)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "resonance",
+      "type": "method",
+      "signature": "resonance (0.2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "resonancelfo",
+      "type": "method",
+      "signature": "resonancelfo (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencyrate",
+      "type": "method",
+      "signature": "frequencyrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ratepitch1",
+      "type": "method",
+      "signature": "ratepitch1 (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "slide",
+      "type": "method",
+      "signature": "slide (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "gliderate",
+      "type": "method",
+      "signature": "gliderate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "times",
+      "type": "method",
+      "signature": "times (can be fractional or negative)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidepitch2",
+      "type": "method",
+      "signature": "glidepitch2 (2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "harmonicspitch3",
+      "type": "method",
+      "signature": "harmonicspitch3 (3)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "harmonicsvoice",
+      "type": "method",
+      "signature": "harmonicsvoice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "downdecay",
+      "type": "method",
+      "signature": "downdecay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.521931"
+}

@@ -1,0 +1,85 @@
+{
+  "chunk_id": "c7e75206d9ed62e24c3e60df8aa4225a",
+  "content": "is the sampleRate.nextPowerOfTwo or the first power of two number of samples longer than one second. Must be called before prepareForRecord.Asynchronous Commands The server provides support for waiting on the completion of asynchronous OSC-commands such as reading or writing sound files. N.B. The following methods must be called from within a running Routine. Explicitly passing in a Condition allows multiple elements to depend on different conditions. The examples below should make clear how all this works..bootSync(condition) Boot the Server and wait until it has completed before resuming the thread.Arguments: condition an optional instance of Condition used for evaluating this..sendMsgSync(condition ... args) Send the following message to the server and wait until it has completed before resuming the thread.Arguments: condition an optional instance of Condition used for evaluating this.... args one or more valid OSC messages..",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bootSync",
+      "type": "method",
+      "signature": ".bootSync(condition)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsgSync",
+      "type": "method",
+      "signature": ".sendMsgSync(condition ... args)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 43,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.946072"
+}

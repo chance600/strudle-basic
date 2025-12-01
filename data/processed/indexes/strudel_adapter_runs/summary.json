@@ -1,0 +1,8 @@
+{
+  "count": 10,
+  "success_count": 10,
+  "playwright_found_count": 10,
+  "snippet_present_count": 10,
+  "avg_duration_ms": 870,
+  "avg_snippet_chars": 204
+}

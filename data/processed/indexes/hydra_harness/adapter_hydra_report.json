@@ -1,0 +1,14 @@
+{
+  "input_source": "/Users/alec/VS/music-projects/strudle-basic/data/raw/hydra_docs/docs/getting started_1762214830.html",
+  "mode": "render",
+  "input_chars": 45300,
+  "snippet_chars": 11,
+  "snippet_present": true,
+  "snippet_source": "originalCode",
+  "playwright_found": true,
+  "success": true,
+  "screenshot": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/hydra_harness/hydra_adapter_output.png",
+  "stderr": "",
+  "stdout": "",
+  "duration_ms": 3443
+}

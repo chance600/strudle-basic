@@ -1,0 +1,49 @@
+{
+  "count": 4,
+  "items": [
+    {
+      "name": "adapter_hydra",
+      "input_source": "data/raw/hydra_docs/docs/getting started_1762214830.html",
+      "snippet_present": true,
+      "snippet_source": "originalCode",
+      "snippet_chars": 11,
+      "duration_ms": 3799,
+      "harness": "data/processed/indexes/hydra_harness/adapter_hydra_static.html",
+      "screenshot": "data/processed/indexes/hydra_harness/adapter_hydra_output.png",
+      "report": "data/processed/indexes/hydra_harness/adapter_hydra_report.json"
+    },
+    {
+      "name": "quick_start",
+      "input_source": "data/raw/hydra_docs/docs/quick start_1762214829.html",
+      "snippet_present": true,
+      "snippet_source": "chain_out",
+      "snippet_chars": 41,
+      "duration_ms": 3368,
+      "harness": "data/processed/indexes/hydra_harness/quick_start_static.html",
+      "screenshot": "data/processed/indexes/hydra_harness/quick_start_output.png",
+      "report": "data/processed/indexes/hydra_harness/quick_start_report.json"
+    },
+    {
+      "name": "sources",
+      "input_source": "data/raw/hydra_docs/docs/sources_1762214832.html",
+      "snippet_present": true,
+      "snippet_source": "originalCode",
+      "snippet_chars": 68,
+      "duration_ms": 3316,
+      "harness": "data/processed/indexes/hydra_harness/sources_static.html",
+      "screenshot": "data/processed/indexes/hydra_harness/sources_output.png",
+      "report": "data/processed/indexes/hydra_harness/sources_report.json"
+    },
+    {
+      "name": "video_synth_basics",
+      "input_source": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "snippet_present": true,
+      "snippet_source": "originalCode",
+      "snippet_chars": 27,
+      "duration_ms": 3393,
+      "harness": "data/processed/indexes/hydra_harness/video_synth_basics_static.html",
+      "screenshot": "data/processed/indexes/hydra_harness/video_synth_basics_output.png",
+      "report": "data/processed/indexes/hydra_harness/video_synth_basics_report.json"
+    }
+  ]
+}

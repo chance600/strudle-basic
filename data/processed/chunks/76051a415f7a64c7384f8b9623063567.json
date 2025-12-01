@@ -1,0 +1,50 @@
+{
+  "chunk_id": "76051a415f7a64c7384f8b9623063567",
+  "content": "k duration relative to the overall timescale</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"super808\">super808<a class=\"hash-link\" href=\"#super808\" title=\"Direct link to heading\">​</a></h4><p>A vaguely 808-ish kick drum:</p><ul><li><code>n</code>: controls the chirp frequency</li><li><code>rate</code> (1): controls the filter sweep speed</li><li><code>voice</code> (0): sets the sinewave feedback</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"superhat\">superhat<a class=\"hash-link\" href=\"#superhat\" title=\"Direct link to heading\">​</a></h4><p>Hi-hat using <a href=\"http://blog.rumblesan.com/post/53271713518/drum-sounds-in-supercollider-part-1\" target=\"_blank\" rel=\"noopener noreferrer\">Rumble-San</a>’s implementation as a starting point:</p><ul><li><code>n</code>: provides some variation on the frequency in a weird way</li><li><code>accelerate</code> (0): sweeps the filter</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"supersnare\">supersnare<a",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 54,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.491027"
+}

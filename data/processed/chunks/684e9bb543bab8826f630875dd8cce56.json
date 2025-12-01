@@ -1,0 +1,99 @@
+{
+  "chunk_id": "684e9bb543bab8826f630875dd8cce56",
+  "content": "name Replies to sender with the corresponding /n_set command./s_getn Get ranges of control value(s). intsynth IDN * int or stringa control index or nameintnumber of sequential controls to get (M) Get contiguous ranges of controls. Replies to sender with the corresponding /n_setn command./s_noid Auto-reassign synth's ID to a reserved value. N * intsynth IDs This command is used when the client no longer needs to communicate with the synth and wants to have the freedom to reuse the ID. The server will reassign this synth to a reserved negative number. This command is purely for bookkeeping convenience of the client. No notification is sent when this occurs.Group Commands /g_new Create a new group. N * intnew group IDintadd action (0,1,2, 3 or 4 see below)intadd target ID Create a new group and add it to the tree of nodes.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": "get (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "action",
+      "type": "method",
+      "signature": "action (0,1,2, 3 or 4 see below)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 18,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.515695"
+}

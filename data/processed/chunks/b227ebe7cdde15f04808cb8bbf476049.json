@@ -1,0 +1,64 @@
+{
+  "chunk_id": "b227ebe7cdde15f04808cb8bbf476049",
+  "content": "= 60, cmd_n_mapan = 61, cmd_n_order = 62, cmd_p_new = 63, cmd_version = 64, cmd_rtMemoryStatus = 65, cmd_b_setSampleRate = 66, NUMBER_OF_COMMANDS = 67 }; â§â copyright Â© 2002 James McCartney - converted to ScDoc format 2011 by Jonatan Liljedahlhelpfile source: /usr/local/share/SuperCollider/HelpSource/Reference/Server-Command-Reference.schelplink::Reference/Server-Command-Reference:: ```strudel Main.scVersionMajor ``` ```strudel Main.scVersionMinor ``` ```strudel \".\" ++ Main.scVersionPatch ++ Main.scVersionTweak ``` ```strudel major_version ++ \".\" ++ minor_version ++ patch_version ``` ```strudel \"synthdefs/perc-*\" ```",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 40,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.394828"
+}

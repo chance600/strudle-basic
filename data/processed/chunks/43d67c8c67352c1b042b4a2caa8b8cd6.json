@@ -1,0 +1,99 @@
+{
+  "chunk_id": "43d67c8c67352c1b042b4a2caa8b8cd6",
+  "content": "cy, 440, \\amplitude, 1, ...]. Values that are arrays are sent using OSC array type-tags ($[ and $]). These values will be assigned to subsequent controls.target A target for this Synth. If target is not a Group or Synth, it will be converted as follows: If it is a Server, it will be converted to the Default Group of that server. If it is nil, to the default_group of the default Server. If it is an integer, it is created relative to a group with that id.addAction one of the following Symbols: \\addToHead(the default) add at the head of the group specified by target\\addToTailadd at the tail of the group specified by target\\addAfteradd immediately after target in its server's node order\\addBeforeadd immediately before target in its server's node order\\addReplacereplace target and take its place in its server's node order Note: A Synth is not a valid target for \\addToHead and \\addToTail.Discussion: s.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tags",
+      "type": "method",
+      "signature": "tags ($[ and $])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addToHead",
+      "type": "method",
+      "signature": "addToHead(the default)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.601598"
+}

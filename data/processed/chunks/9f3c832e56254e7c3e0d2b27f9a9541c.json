@@ -1,0 +1,141 @@
+{
+  "chunk_id": "9f3c832e56254e7c3e0d2b27f9a9541c",
+  "content": "yrate (1): controls the filter sweep speedvoice (0): sets the sinewave feedbacksuperhat​Hi-hat using Rumble-San’s implementation as a starting point:n: provides some variation on the frequency in a weird wayaccelerate (0): sweeps the filtersupersnare​Snare drum using Rumble-San’s implementation as a starting point:n for some variation on frequencydecay (1): for scaling noise duration relative to tonal partaccelerate (0): for tonal glidesuperclap​Hand clap using Rumble-San’s implementation as a starting point:n (?): changes how spread is calculateddelay (1): controls the echo delayrate (1): affects the decay timepitch1 (1): scales the bandpass frequencysoskick​Kick drum synth. Increase pitch1 and voice for interesting electronic percussion:midinote – controls the root note of the kick (the source comments mention this, but the function doesn’t have this parameter at all)pitch1 (0): controls modulation frequency in Hz (min: 0, max: SampleRate.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "yrate",
+      "type": "method",
+      "signature": "yrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "speedvoice",
+      "type": "method",
+      "signature": "speedvoice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wayaccelerate",
+      "type": "method",
+      "signature": "wayaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencydecay",
+      "type": "method",
+      "signature": "frequencydecay (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "partaccelerate",
+      "type": "method",
+      "signature": "partaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "calculateddelay",
+      "type": "method",
+      "signature": "calculateddelay (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "delayrate",
+      "type": "method",
+      "signature": "delayrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "timepitch1",
+      "type": "method",
+      "signature": "timepitch1 (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kick",
+      "type": "method",
+      "signature": "kick (the source comments mention this, but the function doesn’t have this parameter at all)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pitch1",
+      "type": "method",
+      "signature": "pitch1 (0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.515896"
+}

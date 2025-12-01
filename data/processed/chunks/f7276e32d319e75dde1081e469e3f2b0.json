@@ -1,0 +1,92 @@
+{
+  "chunk_id": "f7276e32d319e75dde1081e469e3f2b0",
+  "content": "s./rtMemoryStatus Queries the amount of currently free real-time memory (in bytes). /rtMemoryStatus.reply intAmount of free real-time memory (in bytes).intSize of largest continuous block (in bytes). Synth Definition Commands /d_recv Receive a synth definition file. bytesbuffer of data.bytesan OSC message to execute upon completion. (optional) Loads a file of synth definitions from a buffer in the message. Resident definitions with the same names are overwritten. Asynchronous.Replies to sender with /done when complete. /d_load Load synth definition. stringpathname of file. Can be a pattern like \"synthdefs/perc-*\"bytesan OSC message to execute upon completion. (optional) Loads a file of synth definitions. Resident definitions with the same names are overwritten. Asynchronous.Replies to sender with /done when complete. /d_loadDir Load a directory of synth definitions. stringpathname of directory.bytesan OSC message to execute upon completion.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "memory",
+      "type": "method",
+      "signature": "memory (in bytes)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "block",
+      "type": "method",
+      "signature": "block (in bytes)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.045692"
+}

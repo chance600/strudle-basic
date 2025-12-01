@@ -1,0 +1,202 @@
+{
+  "chunk_id": "e4fabc74fd6afa8d229844d8d0defdd1",
+  "content": "ass frequency (which tracks “n”)slide: works like accelerate on the bandpassresonance: is the filter resonancesupercomparator​voice (0.5): scales the comparator frequencies, higher values will sound “breathier”decay (0)accelerate (0): pitch glideresonance (0.5): filter resonancelfo (1): how much the LFO affects the filter frequencyrate (1): LFO ratepitch1 (1): filter frequency scaling multiplier, the frequency itself follows the pitch set by “n”Physical modelling​supermandolin​Physical modeling of a vibrating string, using a delay line (CombL) excited by an intial pulse (Impulse). To make it a bit richer, I’ve combined two slightly detuned delay lines:sustain (1): changes the envelope timescaleaccelerate (0): pitch-glidedetune (0.2): detune amountsuperpiano​Hooking into a nice synth piano already in SuperCollider:velocity: affects how hard the keys are pressedsustain: controls envelope and decay timedetune (0.1): detune amount.muffle (1)stereo (0.2): stereo amount.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 571,
+        "end": 586,
+        "content": "pulse (Impulse)"
+      },
+      {
+        "language": "supercollider",
+        "start": 537,
+        "end": 549,
+        "content": "line (CombL)"
+      },
+      {
+        "language": "supercollider",
+        "start": 665,
+        "end": 671,
+        "content": "in (1)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "muffle",
+      "type": "method",
+      "signature": ".muffle (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequency",
+      "type": "method",
+      "signature": "frequency (which tracks “n”)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "voice",
+      "type": "method",
+      "signature": "voice (0.5)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "method",
+      "signature": "decay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": "accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glideresonance",
+      "type": "method",
+      "signature": "glideresonance (0.5)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "resonancelfo",
+      "type": "method",
+      "signature": "resonancelfo (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencyrate",
+      "type": "method",
+      "signature": "frequencyrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ratepitch1",
+      "type": "method",
+      "signature": "ratepitch1 (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "method",
+      "signature": "line (CombL)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "method",
+      "signature": "pulse (Impulse)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sustain",
+      "type": "method",
+      "signature": "sustain (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "timescaleaccelerate",
+      "type": "method",
+      "signature": "timescaleaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidedetune",
+      "type": "method",
+      "signature": "glidedetune (0.2)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.305170"
+}

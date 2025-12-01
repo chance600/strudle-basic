@@ -1,0 +1,126 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Strudel REPL
+
+
+
+
+
+
+
+
+
+
+🌀
+strudel
+ 
+REPL
+play
+update
+ shuffle
+share
+learn
+9
+1
+2
+3
+4
+5
+6
+7
+8
+9
+›
+// made by using the patterns from https://github.com/lvm/tidal-drum-patterns
+// (licensed under GPL-3.0 license)
+// using the R script from this repository: https://github.com/urswilke/read_beats
+stack
+(
+ 
+"[bd ~ ~ ~] [~ ~ ~ bd] [bd ~ ~ ~] [~ ~ ~ ~] "
+,
+ 
+"[hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] [hh ~ hh ~] "
+,
+ 
+"[~ ~ ~ ~] [sd ~ ~ ~] [~ ~ ~ ~] [sd ~ ~ ~] "
+,
+)
+.
+s
+(
+)
+.
+slow
+(
+2
+)
+welcome
+samples
+console
+reference
+settings
+🌀
+ welcome
+You have found 
+strudel
+, a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started:
+1. hit play
+ - 
+2. change something
+ - 
+3. hit update
+If you don't like what you hear, try 
+shuffle
+!
+To learn more about what this all means, check out the 
+interactive tutorial
+. Also feel free to join the 
+tidalcycles discord channel
+ to ask any questions, give feedback or just say hello.
+about
+strudel is a JavaScript version of 
+tidalcycles
+, which is a popular live coding language for music, written in Haskell. You can find the source code at 
+github
+. Please consider to 
+support this project
+ to ensure ongoing development 💖
+
+
+
+
+
+CODE_BLOCKS:
+
+

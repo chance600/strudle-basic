@@ -1,0 +1,92 @@
+{
+  "chunk_id": "46de43154b2eb610123c22890f85b559",
+  "content": "hen the server is rebooted..defaultGroup Return the default group on this Server for this client ID. This will be the same object as server.defaultGroups[server.clientID]..defaultGroups Return an array mapping client IDs to their associated default groups as Group objects..volume .volume = newVolume Get an instance of Volume that runs after the default group, or sets the Volume of the Server's output to level. Level is in db..mute mute the server's output. This can also be toggled from the Server window with the 'm' key..unmute unmute the server. This can also be toggled from the Server window with the 'm' key..reorder(nodeList, target, addAction: 'addToHead') Move the nodes in nodeList to the location specified by target and addAction, placing them there in the order indicated by nodeList.Discussion: Any nodes which have already been freed will be skipped. Passing nil for target and addAction will result in the location being the head of the default group.g = Group.new; x = Array.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reorder",
+      "type": "method",
+      "signature": ".reorder(nodeList, target, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 19,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.270415"
+}

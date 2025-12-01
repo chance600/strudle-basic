@@ -1,0 +1,35 @@
+{
+  "chunk_id": "6d5b5d33bbbb0a9b59a920cca311ebaf",
+  "content": "hydra video synth portal | hydra video synth hydra video synth 日本語 English Portuguese | Português about 使い方 contribute grants hydra video synth portal WIP portal for hydra video synth. This will be a home for news and updates regarding hydra, as well as a hub for community resources and documentaiton. For the main hydra website, see the web editor. To contribute, please get in touch. April 6, 2023 このページを編集する",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/日本語_1762214828.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 411,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "video",
+    "april",
+    "portuguese",
+    "this"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:48.441920"
+}

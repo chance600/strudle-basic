@@ -1,0 +1,92 @@
+{
+  "chunk_id": "cfdcfc716656d8810abb663b3f0ee18a",
+  "content": "calhost and the port sclang is listening on.NetAddr.disconnectAll close all TCP connections.NetAddr.broadcastFlag NetAddr.broadcastFlag = flag: true Get or set the broadcast flag (whether or not broadcast messages can be sent).NetAddr.localIPs(family: 'all') Get all local IP addresses (NICs) on this computer.Arguments: family A Symbol that specifies the desired address family. allall addressesipv4only IPv4 addressesipv6only IPv6 addresses Returns: An Array containing all local IP addresses of the desired family.NetAddr.matchLangIP(ipstring) Test an IP address to see if it matches any local IP address. See also *localIPs.Arguments: ipstring A String to test containing an IP number in dot decimal notation (e.g. \"192.168.34.56\").Returns: A Boolean indicating whether a match was found.NetAddr.connections Returns: A copy of the IdentityDictionary with all open TCP connections.Inherited class methods Undocumented class methods NetAddr.useDoubles = flag: false Instance Methods .sendMsg( ...",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_NetAddr_1762228652.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 5138,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "localIPs",
+      "type": "method",
+      "signature": ".localIPs(family: 'all')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "matchLangIP",
+      "type": "method",
+      "signature": ".matchLangIP(ipstring)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "flag",
+      "type": "method",
+      "signature": "flag (whether or not broadcast messages can be sent)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addresses",
+      "type": "method",
+      "signature": "addresses (NICs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "notation",
+      "type": "method",
+      "signature": "notation (e.g. \"192.168.34.56\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "arguments",
+    "note",
+    "classes",
+    "typically",
+    "methods",
+    "group",
+    "array",
+    "boolean",
+    "example",
+    "this",
+    "source",
+    "class",
+    "supercollider",
+    "examples",
+    "symbol",
+    "bundlenetaddr",
+    "identitydictionary",
+    "instance",
+    "string",
+    "test"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.386351"
+}

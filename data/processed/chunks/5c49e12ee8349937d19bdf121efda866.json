@@ -1,0 +1,105 @@
+{
+  "chunk_id": "5c49e12ee8349937d19bdf121efda866",
+  "content": "plink::Classes/SynthDesc:: ```strudel aSynthDef.store ``` ```strudel aSynthDef.add ``` ```strudel d.metadata[\\specs] ``` ```strudel SynthDef().load(server) ``` ```strudel SynthDef().add ```",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 132,
+        "end": 142,
+        "content": "SynthDef()"
+      },
+      {
+        "language": "supercollider",
+        "start": 171,
+        "end": 181,
+        "content": "SynthDef()"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "load",
+      "type": "method",
+      "signature": ".load(server)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef()",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:48.522694"
+}

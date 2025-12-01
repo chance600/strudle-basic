@@ -1,0 +1,30 @@
+{
+  "chunk_id": "4a455eaf5384838f89a0efa231fe1e42",
+  "content": "{'url': 'https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtOrbit.sc', 'timestamp': 1762228647, 'hash': 'ea40ff1d3a0197c6', 'content_type': 'superdirt', 'identifier': 'classes_DirtOrbit', 'file_type': 'supercollider_class', 'file_path': 'classes/DirtOrbit.sc', 'suite': 'superdirt'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtOrbit.sc",
+      "timestamp": 1762228647,
+      "hash": "ea40ff1d3a0197c6",
+      "content_type": "superdirt",
+      "identifier": "classes_DirtOrbit",
+      "file_type": "supercollider_class",
+      "file_path": "classes/DirtOrbit.sc",
+      "suite": "superdirt"
+    },
+    "file_size": 301,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "dirtorbit",
+    "superdirt"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:35.000585"
+}

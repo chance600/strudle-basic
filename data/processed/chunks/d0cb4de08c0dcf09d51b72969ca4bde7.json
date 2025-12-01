@@ -1,0 +1,29 @@
+{
+  "chunk_id": "d0cb4de08c0dcf09d51b72969ca4bde7",
+  "content": "{'url': 'https://github.com/musikinformatik/SuperDirt/blob/develop/README.md', 'timestamp': 1762228647, 'hash': '46a40b2d730af2bd', 'content_type': 'superdirt', 'identifier': 'readme', 'file_type': 'readme', 'suite': 'superdirt'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/readme_1762228647.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://github.com/musikinformatik/SuperDirt/blob/develop/README.md",
+      "timestamp": 1762228647,
+      "hash": "46a40b2d730af2bd",
+      "content_type": "superdirt",
+      "identifier": "readme",
+      "file_type": "readme",
+      "suite": "superdirt"
+    },
+    "file_size": 229,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "readme",
+    "superdirt"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.999480"
+}

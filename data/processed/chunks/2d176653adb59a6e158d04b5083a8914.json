@@ -1,0 +1,113 @@
+{
+  "chunk_id": "2d176653adb59a6e158d04b5083a8914",
+  "content": "nning servers, according to the definition of -serverRunning.Server.allRunningServers â§â Server.allBootedServers Returns: a Set containing all booted servers, according to the definition of -hasBooted.Server.named Server.named = value Returns: An IdentityDictionary of all servers listed by their nameServer.named.at(\\default) â§â Server.quitAll(watchShutDown: true) quit all registered serversServer.killAll kill all the processes called \"scsynth\" and \"supernova\" in the systemServer.freeAll(evenRemote: false) free all nodes in all registered serversServer.hardFreeAll(evenRemote: false) try to free all nodes in all registered servers, even if the server seems not to be runningServer.sync_s Server.sync_s = value If kept true (default), when the default server is changed, also the interpreter variable s is changed.Server.default = Server(\\alice, NetAddr(\"127.0.0.1\", 57130)); s.postln; // see: it is alice. â§â Switching the server application Server.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "quitAll",
+      "type": "method",
+      "signature": ".quitAll(watchShutDown: true)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freeAll",
+      "type": "method",
+      "signature": ".freeAll(evenRemote: false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "hardFreeAll",
+      "type": "method",
+      "signature": ".hardFreeAll(evenRemote: false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "true",
+      "type": "method",
+      "signature": "true (default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "method",
+      "signature": "Server(\\alice, NetAddr(\"127.0.0.1\", 57130)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.309388"
+}

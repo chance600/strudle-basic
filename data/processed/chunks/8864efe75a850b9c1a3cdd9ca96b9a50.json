@@ -1,0 +1,218 @@
+{
+  "chunk_id": "8864efe75a850b9c1a3cdd9ca96b9a50",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 99 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 › // licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ // by Felix Roos const scale = cat ( 'C3 dorian' , 'Bb2 major' ) . slow ( 4 ) ; stack ( \"2*4\" . add ( 12 ) . scale ( scale ) . off ( 1 / 8 , scaleTranspose ( \"2\" ) ) . fast ( 2 ) . scaleTranspose ( \"<0 1 2 1>\" ) . hush ( ) , \"<0 1 2 3>(3,8,2)\" . scale ( scale ) . off ( 1 / 4 , scaleTranspose ( \"2,4\" ) ) , \"<0 4>(5,8,-1)\" . scale ( scale ) . transpose ( - 12 ) ) . velocity ( \".6 .7\" . fast ( 4 ) ) . legato ( \"2\" ) . scaleTranspose ( \"<0>\" . slow ( 4 ) ) . transpose ( 5 ) . note ( ) . piano ( ) . velocity ( .8 ) . slow ( 2 ) . pianoroll ( { maxMidi : 100 , minMidi : 20 } ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike.",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_14.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1550,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 677,
+        "end": 685,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 231,
+        "end": 264,
+        "content": "cat ( 'C3 dorian' , 'Bb2 major' )"
+      },
+      {
+        "language": "javascript",
+        "start": 267,
+        "end": 277,
+        "content": "slow ( 4 )"
+      },
+      {
+        "language": "javascript",
+        "start": 280,
+        "end": 306,
+        "content": "stack ( \"2*4\" . add ( 12 )"
+      },
+      {
+        "language": "javascript",
+        "start": 368,
+        "end": 378,
+        "content": "fast ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 587,
+        "end": 597,
+        "content": "fast ( 4 )"
+      },
+      {
+        "language": "javascript",
+        "start": 644,
+        "end": 654,
+        "content": "slow ( 4 )"
+      },
+      {
+        "language": "javascript",
+        "start": 718,
+        "end": 728,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 309,
+        "end": 324,
+        "content": "scale ( scale )"
+      },
+      {
+        "language": "javascript",
+        "start": 446,
+        "end": 461,
+        "content": "scale ( scale )"
+      },
+      {
+        "language": "javascript",
+        "start": 525,
+        "end": 540,
+        "content": "scale ( scale )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "cat",
+      "type": "function",
+      "signature": "cat ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "type": "function",
+      "signature": "stack ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "function",
+      "signature": "add ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": "scale ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "off",
+      "type": "function",
+      "signature": "off ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scaleTranspose",
+      "type": "function",
+      "signature": "scaleTranspose ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "function",
+      "signature": "fast ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "cat",
+      "type": "operator",
+      "signature": "cat",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "type": "operator",
+      "signature": "stack",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "operator",
+      "signature": "fast",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "stack",
+    "note",
+    "javascript",
+    "fast",
+    "sample",
+    "cat",
+    "felix",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.491728"
+}

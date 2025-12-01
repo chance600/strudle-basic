@@ -1,0 +1,183 @@
+{
+  "chunk_id": "2fdef74319760c9610e2b71cafa2d520",
+  "content": "p and uses In.ar. Thus if you add nodes after the recording synth their output will not be captured. To avoid this, either use Node objects (which use the default node as their target) or (when using messaging style) use a target nodeID of 1.s.sendMsg(\"/s_new\", \"default\", s.nextNodeID, 1, 1); ⧉✔ For more detail on this subject see Order of execution, Default Group, and Node Messaging. See SoundFile for information on the various sample and header formats. Not all sample and header formats are compatible. Note that the sampling rate of the output file will be the same as that of the server app. This can be set using the Server's ServerOptions. Example:s.boot; // start the server // something to record ( SynthDef(\"bubbles\", { |out| var f, sound; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)).midicps; // glissando function sound = CombN.ar(SinOsc.ar(f, 0, 0.04), 0.2, 0.2, 4); // echoing sine wave Out.ar(out, sound); }).add; ) x = Synth.new(\"bubbles\"); s.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 712,
+        "end": 808,
+        "content": "SynthDef(\"bubbles\", { |out| var f, sound; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 19
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\"/s_new\", \"default\", s.nextNodeID, 1, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(SinOsc.ar(f, 0, 0.04)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(\"bubbles\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "objects",
+      "type": "method",
+      "signature": "objects (which use the default node as their target)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "or",
+      "type": "method",
+      "signature": "or (when using messaging style)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "record",
+      "type": "method",
+      "signature": "record ( SynthDef(\"bubbles\", { |out| var f, sound; f = LFSaw.kr(0.4, 0, 24, LFSaw.kr([8, 7.23], 0, 3, 80)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 38,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.486524"
+}

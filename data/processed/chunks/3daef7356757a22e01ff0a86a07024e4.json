@@ -1,0 +1,85 @@
+{
+  "chunk_id": "3daef7356757a22e01ff0a86a07024e4",
+  "content": "f the remote machine and port the app is listening on.options an optional instance of ServerOptions. If nil, an instance of ServerOptions will be created, using the default values.NOTE: To enable remote connections you will need to change the option ServerOptions: -bindAddress as the default value only allows connections from the local machine. s.options.bindAddress = \"0.0.0.0\" will allow connections from any address.clientID an integer. In multi-client situations, every client can be given separate ranges for Nodes, Buffers, or Busses. In normal usage, the server will supply an ID automatically when a client registers for the notifications so you should not need to supply one here. N.B. In multi-client situations, you will need to set the ServerOptions: -maxLogins to at least the number of clients you wish to allow. This must be the same in the Server instances on every client.// example usage: // on machine running the server ( s.options.bindAddress = \"0.0.0.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.358054"
+}

@@ -1,0 +1,199 @@
+{
+  "chunk_id": "a13bd055a8e90e8a0618fce6eb744f1c",
+  "content": "s you to use many sources, blend modes, and modulation, all from within the same chain of functions.Trick: use ctrl + shift + f from the web editor to auto-format your codeModulating with the camera #We have now covered all of the basic types of functions within hydra: source, geometry, color, blending, and modulation! See what you can come up with by mixing these together.Have fun! #by Flor de Fuego and Olivia Jack April 12, 2024 Edit this pageGet to know the browser editorFirst line of codeAdding transformationsWhat is an error?What is a comment?Save your sketch on the internetUsing the webcamMultiple outputsBlending multiple visual sources togetherModulationMore blending and modulating ```strudel osc (). out () ``` ```strudel osc (). out () ``` ```strudel osc(10).out() ``` ```strudel color offset ``` ```strudel .pixelate() ``` ```strudel // Hello I’m a comment line. I’m a text that won’t change your code. You can write notations, your name or even a poem here.",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_getting_started_1762215595.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 9870,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 709,
+        "end": 715,
+        "content": "osc ()"
+      },
+      {
+        "language": "javascript",
+        "start": 739,
+        "end": 745,
+        "content": "osc ()"
+      },
+      {
+        "language": "javascript",
+        "start": 769,
+        "end": 776,
+        "content": "osc(10)"
+      },
+      {
+        "language": "javascript",
+        "start": 827,
+        "end": 837,
+        "content": "pixelate()"
+      },
+      {
+        "language": "javascript",
+        "start": 717,
+        "end": 723,
+        "content": "out ()"
+      },
+      {
+        "language": "javascript",
+        "start": 747,
+        "end": 753,
+        "content": "out ()"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "osc",
+      "type": "function",
+      "signature": "osc ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "function",
+      "signature": "pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "operator",
+      "signature": "pixelate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "blend",
+      "type": "operator",
+      "signature": "blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Add",
+      "type": "operator",
+      "signature": "Add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mult",
+      "type": "operator",
+      "signature": "Mult",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Blend",
+      "type": "operator",
+      "signature": "Blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mult",
+      "type": "operator",
+      "signature": "mult",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "method",
+      "signature": ".out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "method",
+      "signature": ".pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mod",
+      "type": "shader",
+      "signature": "Mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "canvas",
+    "modifies",
+    "gardeniteration",
+    "scroll",
+    "show",
+    "repeat",
+    "adding",
+    "this",
+    "olivia",
+    "hello",
+    "usually",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 12,
+  "processing_timestamp": "2025-11-09T17:54:49.408505"
+}

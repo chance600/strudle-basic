@@ -1,0 +1,71 @@
+{
+  "chunk_id": "cd225f1cf3ca47caa5dfd7002ec133a2",
+  "content": "intnumber of samples to fill (M)floatvalue Set contiguous ranges of sample indices to single values. For each range, the starting sample index is given followed by the number of samples to change, followed by the value to fill. This is only meant for setting a few samples, not whole buffers or large sections./b_gen Call a command to fill a buffer. intbuffer numberstringcommand name...command arguments Plug-ins can define commands that operate on buffers. The arguments after the command name are defined by the command. The currently defined buffer fill commands are listed below in a separate section. /b_gen does not accept a completion message as the final argument. Asynchronous.Replies to sender with /done /b_gen bufNum when complete. /b_close Close soundfile. intbuffer numberbytesan OSC message to execute upon completion. (optional) After using a buffer with DiskOut, close the soundfile and write header information. Asynchronous.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": "fill (M)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 29,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.497204"
+}

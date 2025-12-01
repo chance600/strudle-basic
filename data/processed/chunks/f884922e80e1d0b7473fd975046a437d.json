@@ -1,0 +1,155 @@
+{
+  "chunk_id": "f884922e80e1d0b7473fd975046a437d",
+  "content": "library:await loadScript(\"https://unpkg.com/tone\") synth = new Tone.Synth().toDestination(); synth.triggerAttackRelease(\"C4\", \"8n\"); Custom libraries #In the Hydra editor, you can load any external scripts, libraries or hydra-synth extensions using the following syntax at the top of your sketch:await loadScript(\"https://www.somewebsite.com/url/to/hydra-script.js\") You can also suffer from CORS policy problems if the script/package you’re loading doesn’t come from a CDN. If you want to load from a GitHub or GitLab repo, you can use special CDNs like statically.io.contributors: geikha, olivia November 20, 2023 Edit this pagep5.jsp5 + hydra examplebreakdown of p5.js functions in hydrap5.setup()p5.draw()LivecodingUsing Hydra’s render loopNote on using different frame ratesLoading external scriptsTHREE.jsTone.jsCustom libraries ```strudel // Initialize a new p5 instance It is only necessary to call this once p5 = new P5 () // {width: window.innerWidth, height:window.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "loadScript",
+      "type": "function",
+      "signature": "loadScript(\"https://unpkg.com/tone\")",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "function",
+      "signature": "Synth()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "toDestination",
+      "type": "function",
+      "signature": "toDestination()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "triggerAttackRelease",
+      "type": "function",
+      "signature": "triggerAttackRelease(\"C4\", \"8n\")",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "setup",
+      "type": "function",
+      "signature": "setup()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "draw",
+      "type": "function",
+      "signature": "draw()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "P5",
+      "type": "function",
+      "signature": "P5 ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "diff",
+      "type": "operator",
+      "signature": "diff",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "operator",
+      "signature": "render",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": ".Synth()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "toDestination",
+      "type": "method",
+      "signature": ".toDestination()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "triggerAttackRelease",
+      "type": "method",
+      "signature": ".triggerAttackRelease(\"C4\", \"8n\")",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "setup",
+      "type": "method",
+      "signature": ".setup()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "draw",
+      "type": "method",
+      "signature": ".draw()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "tan",
+      "type": "shader",
+      "signature": "tan",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.603489"
+}

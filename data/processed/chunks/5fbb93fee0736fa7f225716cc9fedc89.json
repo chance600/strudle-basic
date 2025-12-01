@@ -1,0 +1,113 @@
+{
+  "chunk_id": "5fbb93fee0736fa7f225716cc9fedc89",
+  "content": ": controls envelope and decay timedetune (0.1): detune amount.muffle (1)stereo (0.2): stereo amount.superfork​Tuning fork from Ben Gold’s experimentation and from “On the acoustics of tuning forks”, Rossing Russell and Brown:accelerate (0): pitch-glide amount.superhammond​Hammond B3 sim. Frequency adjustments courtesy of Tom Wiltshire:perc, percf and decay: an attempt at the percussion, no idea if it sounds at all reasonable. Vintage Hammonds had percf as 2 or 3 (switchable), two perc levels (maybe roughly 0.7 and 1.2?), and two decay options (roughly 0 and maybe 1ish?)vibrato, vrate, perc, percf: new parameters you’ll need to define in Tidal if you want to change them.Voices are drawbar presets:0. bass violin 16’1. tibia 8’2. bassoon 8’3. french trumpet 8’4. string ensemble5. Blues6. Jazz 17. Full Shout8. Bro’ Jack9.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "muffle",
+      "type": "method",
+      "signature": ".muffle (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "timedetune",
+      "type": "method",
+      "signature": "timedetune (0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "stereo",
+      "type": "method",
+      "signature": "stereo (0.2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": "accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "levels",
+      "type": "method",
+      "signature": "levels (maybe roughly 0.7 and 1.2?)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "options",
+      "type": "method",
+      "signature": "options (roughly 0 and maybe 1ish?)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.077715"
+}

@@ -1,0 +1,78 @@
+{
+  "chunk_id": "355d6118d982273f8790bc51b8d9411b",
+  "content": "ions when the server boots or fails to boot, it is recommended to use -waitForBoot or -doWhenBooted.Discussion: You cannot boot a server app on a remote machine, but you can initialize the allocators by calling this message..quit(onComplete, onFailure, watchShutDown: true) quit the server applicationNOTE: If the server is unresponsive at the time of calling this method, it will be forced to quit immediately.Arguments: onComplete A function that is called when quit has completed.onFailure A function that is called when quit has failed.watchShutDown a boolean to tell the server whether to watch status during shutdown..reboot(func, onFailure) quit and restart the server applicationArguments: func a function that is called between quit and (re-)boot.onFailure A function that is called when quit has failed..freeAll free all nodes in this server.status query the server status.notify .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "quit",
+      "type": "method",
+      "signature": ".quit(onComplete, onFailure, watchShutDown: true)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reboot",
+      "type": "method",
+      "signature": ".reboot(func, onFailure)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "and",
+      "type": "method",
+      "signature": "and (re-)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 17,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.470918"
+}

@@ -1,0 +1,57 @@
+{
+  "chunk_id": "b15ee8725580b60797dbe9e1552af944",
+  "content": "set by modes 0 or 1. Temporary error suppression may not affect asynchronous commands in every case./version Query the SuperCollider version. Replies to sender with the following message: /version.reply stringProgram name. May be \"scsynth\" or \"supernova\".intMajor version number. Equivalent to sclang's Main.scVersionMajor.intMinor version number. Equivalent to sclang's Main.scVersionMinor.stringPatch version name. Equivalent to the sclang code \".\" ++ Main.scVersionPatch ++ Main.scVersionTweak.stringGit branch or tag name.stringFirst seven hex digits of the commit hash. The standard human-readable version string can be constructed by concatenating major_version ++ \".\" ++ minor_version ++ patch_version. Since version information is easily accessible to sclang users via the methods described above, this command is mostly useful for alternate clients.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.169883"
+}

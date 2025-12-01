@@ -1,0 +1,148 @@
+{
+  "chunk_id": "88f8aa59902c1f95764e0302448f2866",
+  "content": "DefaultGroups .sendDefaultGroupsForClientIDs(clientIDs) .sendQuit .sendQuit = value .sendStatusMsg .serverMeter .setControlBusValue(busIndex, value) .setControlBusValues(busIndex, valueArray) .startAliveThread(delay: 0.0) .statusWatcher .stopAliveThread .syncTasks .syncThread .tree .tree = value .window helpfile source: /usr/local/share/SuperCollider/HelpSource/Classes/Server.schelplink::Classes/Server:: ```strudel \"Mismatched sample rates are not supported.\" ``` ```strudel s.options.bindAddress = \"0.0.0.0\" ``` ```strudel s.waitForBoot(onFailure: { ... custom action...; false }) ``` ```strudel s.doWhenBooted(onFailure: { ... custom action...; false }) ``` ```strudel defer { ... } ``` ```strudel theServer.aliveThreadPeriod = (seconds) ``` ```strudel server.defaultGroups[server.clientID] ``` ```strudel [0..(this.maxNumClients-1)] ``` ```strudel Server.local.options.numInputBusChannels ``` ```strudel Server.local.options.numOutputBusChannels ``` ```strudel thisProcess.platform.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "defer",
+      "type": "function",
+      "signature": "defer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendDefaultGroupsForClientIDs",
+      "type": "method",
+      "signature": ".sendDefaultGroupsForClientIDs(clientIDs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setControlBusValue",
+      "type": "method",
+      "signature": ".setControlBusValue(busIndex, value)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setControlBusValues",
+      "type": "method",
+      "signature": ".setControlBusValues(busIndex, valueArray)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "startAliveThread",
+      "type": "method",
+      "signature": ".startAliveThread(delay: 0.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "waitForBoot",
+      "type": "method",
+      "signature": ".waitForBoot(onFailure: { ... custom action...; false })",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "doWhenBooted",
+      "type": "method",
+      "signature": ".doWhenBooted(onFailure: { ... custom action...; false })",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 49,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.966694"
+}

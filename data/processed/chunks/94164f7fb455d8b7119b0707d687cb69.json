@@ -1,0 +1,220 @@
+{
+  "chunk_id": "94164f7fb455d8b7119b0707d687cb69",
+  "content": "ying it in the rates array. ( SynthDef(\\trigTest2, { |out, trig = 0, freq = 440| Out.ar(out, SinOsc.ar(freq+[0, 1], 0, Decay2.kr(trig, 0.005, 1.0))); }, [0, \\tr, 4] // lag the freq (lagtime: 4s), \\tr creates a TrigControl for trig ).add; ) // There is a different way of writing the same thing using NamedControls ( SynthDef(\\trigTest2, { |out| Out.ar(out, SinOsc.ar(\\freq.kr(440, 4) + [0, 1], 0, Decay2.kr(\\trig.tr, 0.005, 1.0))); }).add; ) // Using the second version, create a synth z = Synth(\\trigTest2); // Now trigger the decay envelope z.set(\\trig, 1); // you can do this multiple times z.set(\\trig, 1, \\freq, 220); // hear how the freq lags z.set(\\trig, 1, \\freq, 880); z.free; // free the synth // Use trig in Pbind and Pmono ( Pmono(\\trigTest2, *[ trig: Prand([0, 1], inf), // for random trigger, use trig, not t_trig freq: Pwhite(lo: 220, hi: 440, length: 10), dur: 1 ]).play; ) â§â Variants // create a def with some variants ( SynthDef(\\vartest, { |out, freq = 440, amp = 0.2, a = 0.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 30,
+        "end": 146,
+        "content": "SynthDef(\\trigTest2, { |out, trig = 0, freq = 440| Out.ar(out, SinOsc.ar(freq+[0, 1], 0, Decay2.kr(trig, 0.005, 1.0)"
+      },
+      {
+        "language": "supercollider",
+        "start": 316,
+        "end": 383,
+        "content": "SynthDef(\\trigTest2, { |out| Out.ar(out, SinOsc.ar(\\freq.kr(440, 4)"
+      },
+      {
+        "language": "supercollider",
+        "start": 490,
+        "end": 507,
+        "content": "Synth(\\trigTest2)"
+      },
+      {
+        "language": "supercollider",
+        "start": 545,
+        "end": 558,
+        "content": "set(\\trig, 1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 596,
+        "end": 621,
+        "content": "set(\\trig, 1, \\freq, 220)"
+      },
+      {
+        "language": "supercollider",
+        "start": 651,
+        "end": 676,
+        "content": "set(\\trig, 1, \\freq, 880)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pbind",
+      "type": "classe",
+      "signature": "Pbind",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Prand",
+      "type": "classe",
+      "signature": "Prand",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Decay",
+      "type": "classe",
+      "signature": "Decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, SinOsc.ar(freq+[0, 1], 0, Decay2.kr(trig, 0.005, 1.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(\\trig.tr, 0.005, 1.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\trig, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\\trigTest2, { |out, trig = 0, freq = 440| Out.ar(out, SinOsc.ar(freq+[0, 1], 0, Decay2.kr(trig, 0.005, 1.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freq",
+      "type": "method",
+      "signature": "freq (lagtime: 4s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "NamedControls",
+      "type": "method",
+      "signature": "NamedControls ( SynthDef(\\trigTest2, { |out| Out.ar(out, SinOsc.ar(\\freq.kr(440, 4)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\trigTest2)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Pmono",
+      "type": "method",
+      "signature": "Pmono ( Pmono(\\trigTest2, *[ trig: Prand([0, 1], inf)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 22,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:48.701792"
+}

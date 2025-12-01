@@ -1,0 +1,127 @@
+{
+  "chunk_id": "ec652f10f2078f0c2c6b99c0e865051c",
+  "content": "the number of channels to be scoped out. The default is this server's options' numOutputBusChannels.index the first channel to be output. The default is 0.bufsize the size of the buffer for the ScopeView. The default is 4096.zoom a zoom value for the scope's X-axis. Larger values show more. The default is 1.rate whether to display audio or control rate buses (either \\audio or \\control).freqscope From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/server-scope.sc Show frequency analyzer window..meter(numIns, numOuts, position) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/server-meter.sc Show input/output level meter by opening the singleton instance of ServerMeter.// Create a singleton ServerMeter, or bring the window to the front if it has already been created. s.meter // -> a ServerMeter // Query the current position of the ServerMeter window: s.meter.position // -> Point(5.0, 277.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "splay",
+      "type": "classe",
+      "signature": "splay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "meter",
+      "type": "method",
+      "signature": ".meter(numIns, numOuts, position)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buses",
+      "type": "method",
+      "signature": "buses (either \\audio or \\control)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 31,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.263911"
+}

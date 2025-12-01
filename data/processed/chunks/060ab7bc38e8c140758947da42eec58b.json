@@ -1,0 +1,104 @@
+{
+  "chunk_id": "060ab7bc38e8c140758947da42eec58b",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 9 1 2 3 4 5 6 7 8 9 › // adapted from a Barry Harris excercise \"0,2,[7 6]\" . add ( \"<0 1 2 3 4 5 7 8>\" ) . scale ( 'C bebop major' ) . transpose ( \"<0 1 2 1>/8\" ) . slow ( 2 ) . note ( ) . piano ( ) . color ( '#00B8D4' ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello. about strudel is a JavaScript version of tidalcycles , which is a popular live coding language for music, written in Haskell. You can find the source code at github .",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_146.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1053,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 238,
+        "end": 246,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 225,
+        "end": 235,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 167,
+        "end": 192,
+        "content": "scale ( 'C bebop major' )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": "scale ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "harris",
+    "note",
+    "javascript",
+    "sample",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "barry",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.887876"
+}

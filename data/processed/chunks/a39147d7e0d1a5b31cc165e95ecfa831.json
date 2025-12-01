@@ -1,0 +1,31 @@
+{
+  "chunk_id": "a39147d7e0d1a5b31cc165e95ecfa831",
+  "content": "{'url': 'https://doc.sccode.org/Reference/Server-Command-Reference.html', 'timestamp': 1762228656, 'hash': '6b9a14bd614791c4', 'content_type': 'supercollider', 'identifier': 'Reference_Server-Command-Reference', 'doc_type': 'supercollider_reference', 'path': 'Reference/Server-Command-Reference.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Reference/Server-Command-Reference.html",
+      "timestamp": 1762228656,
+      "hash": "6b9a14bd614791c4",
+      "content_type": "supercollider",
+      "identifier": "Reference_Server-Command-Reference",
+      "doc_type": "supercollider_reference",
+      "path": "Reference/Server-Command-Reference.html",
+      "suite": "supercollider"
+    },
+    "file_size": 327,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "reference",
+    "server",
+    "command"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.994881"
+}

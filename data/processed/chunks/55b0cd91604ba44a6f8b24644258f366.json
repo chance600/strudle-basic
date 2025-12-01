@@ -1,0 +1,307 @@
+{
+  "chunk_id": "55b0cd91604ba44a6f8b24644258f366",
+  "content": "Strudel REPL 🌀strudel REPLplayupdate shufflesharelearn991234567891011121314151617›// licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/// by Felix Roos\"[-7*3],0,2,6,[8 7]\".echoWith(4,1/4, (x,n)=>x .add(n*7) .velocity(1/(n+1)) .legato(1/(n+1))).velocity(perlin.range(.5,.9).slow(8)).stack(\"[22 25]*3\" .legato(sine.range(.5,2).slow(8)) .velocity(sine.range(.4,.8).slow(5)) .echo(4,1/12,.5)).scale(cat('D dorian','G mixolydian','C dorian','F mixolydian')).legato(1).slow(2).note().piano()//.pianoroll({maxMidi:160})welcomesamplesconsolereferencesettings🌀 welcomeYou have found strudel, a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started:1. hit play - 2. change something - 3. hit updateIf you don't like what you hear, try shuffle!To learn more about what this all means, check out the interactive tutorial.",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_41.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1285,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 501,
+        "end": 507,
+        "content": "note()"
+      },
+      {
+        "language": "javascript",
+        "start": 303,
+        "end": 310,
+        "content": "slow(8)"
+      },
+      {
+        "language": "javascript",
+        "start": 312,
+        "end": 354,
+        "content": "stack(\"[22 25]*3\" .legato(sine.range(.5,2)"
+      },
+      {
+        "language": "javascript",
+        "start": 355,
+        "end": 362,
+        "content": "slow(8)"
+      },
+      {
+        "language": "javascript",
+        "start": 392,
+        "end": 399,
+        "content": "slow(5)"
+      },
+      {
+        "language": "javascript",
+        "start": 425,
+        "end": 481,
+        "content": "cat('D dorian','G mixolydian','C dorian','F mixolydian')"
+      },
+      {
+        "language": "javascript",
+        "start": 493,
+        "end": 500,
+        "content": "slow(2)"
+      },
+      {
+        "language": "javascript",
+        "start": 419,
+        "end": 481,
+        "content": "scale(cat('D dorian','G mixolydian','C dorian','F mixolydian')"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "slow",
+      "signature": ".slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "signature": ".stack(\"[22 25]*3\" .legato(sine.range(.5,2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": ".scale(cat('D dorian','G mixolydian','C dorian','F mixolydian')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "legato",
+      "signature": ".legato(1)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": ".note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "piano",
+      "signature": ".piano()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "pianoroll",
+      "signature": ".pianoroll({maxMidi:160})",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "signature": "stack(\"[22 25]*3\" .legato(sine.range(.5,2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": "scale(cat('D dorian','G mixolydian','C dorian','F mixolydian')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "legato",
+      "signature": "legato(1)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "piano",
+      "signature": "piano()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    },
+    {
+      "name": "pianoroll",
+      "signature": "pianoroll({maxMidi:160})",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_41.html",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "stack",
+    "replplayupdate",
+    "note",
+    "javascript",
+    "sample",
+    "cat",
+    "felix",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:36.237466"
+}

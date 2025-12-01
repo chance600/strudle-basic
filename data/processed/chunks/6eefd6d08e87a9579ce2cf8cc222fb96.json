@@ -1,0 +1,183 @@
+{
+  "chunk_id": "6eefd6d08e87a9579ce2cf8cc222fb96",
+  "content": "nnels = n; bufferEvents = bufferEvents.collect { |list| list.do { |event| event[\\instrument] = this.instrumentForBuffer(event[\\buffer]); event[\\stretchInstrument] = this.stretchInstrumentForBuffer(event[\\buffer]); } } } /* info */ postSampleInfo { var keys = buffers.keys.asArray.sort; if(buffers.isEmpty) { \"\\nCurrently there are no samples read into memory.\".postln; } { if(doNotReadYet) { \"samples only registered, will read them on demand.\".postln; } { \"\\nCurrently there are % sample banks in memory (% MB):\" \"\\n\\nName (number of variants), range of durations (memory)\\n\" } .format(buffers.size, this.memoryFootprint div: 1e6).postln; }; keys.do { |name| var all = buffers[name]; \"% (%) % - % sec (% kB)\\n\".postf( name, buffers[name].size, all.minItem { |x| x.duration }.duration.round(0.01), all.maxItem { |x| x.duration }.duration.round(0.01), all.sum { |x| x.memoryFootprint } div: 1e3 ) } } memoryFootprint { ^buffers.sum { |array| array.sum { |buffer| buffer.memoryFootprint.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "collect",
+      "type": "function",
+      "signature": "collect { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postSampleInfo",
+      "type": "function",
+      "signature": "postSampleInfo { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "minItem",
+      "type": "function",
+      "signature": "minItem { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "maxItem",
+      "type": "function",
+      "signature": "maxItem { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sum",
+      "type": "function",
+      "signature": "sum { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "memoryFootprint",
+      "type": "function",
+      "signature": "memoryFootprint { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "instrumentForBuffer",
+      "type": "method",
+      "signature": ".instrumentForBuffer(event[\\buffer])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "stretchInstrumentForBuffer",
+      "type": "method",
+      "signature": ".stretchInstrumentForBuffer(event[\\buffer])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(buffers.size, this.memoryFootprint div: 1e6)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postf",
+      "type": "method",
+      "signature": ".postf( name, buffers[name].size, all.minItem { |x| x.duration }.duration.round(0.01)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "round",
+      "type": "method",
+      "signature": ".round(0.01)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(buffers.isEmpty)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "memory",
+      "type": "method",
+      "signature": "memory (% MB)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "nName",
+      "type": "method",
+      "signature": "nName (number of variants)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "durations",
+      "type": "method",
+      "signature": "durations (memory)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:48.565541"
+}

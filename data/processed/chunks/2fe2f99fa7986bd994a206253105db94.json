@@ -1,0 +1,30 @@
+{
+  "chunk_id": "2fe2f99fa7986bd994a206253105db94",
+  "content": "{'url': 'https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtSoundLibrary.sc', 'timestamp': 1762228649, 'hash': 'e1e9c8132a38a2a7', 'content_type': 'superdirt', 'identifier': 'classes_DirtSoundLibrary', 'file_type': 'supercollider_class', 'file_path': 'classes/DirtSoundLibrary.sc', 'suite': 'superdirt'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://github.com/musikinformatik/SuperDirt/blob/develop/classes/DirtSoundLibrary.sc",
+      "timestamp": 1762228649,
+      "hash": "e1e9c8132a38a2a7",
+      "content_type": "superdirt",
+      "identifier": "classes_DirtSoundLibrary",
+      "file_type": "supercollider_class",
+      "file_path": "classes/DirtSoundLibrary.sc",
+      "suite": "superdirt"
+    },
+    "file_size": 322,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "dirtsoundlibrary",
+    "superdirt"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.997617"
+}

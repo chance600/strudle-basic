@@ -1,0 +1,50 @@
+{
+  "chunk_id": "920647658af9d19f23ed31b6d8219aba",
+  "content": "<a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>. Accepts floats to control the width and placement of the scrambling in the spectrum:</p><ul><li><code>scram</code>: ???</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"crush\">Crush<a class=\"hash-link\" href=\"#crush\" title=\"Direct link to heading\">​</a></h4><p>A classic bitcrushing effect:</p><ul><li><code>crush</code>: 1 for a drastic reduction in bit-depth, 16 for barely no reduction</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"coarse\">Coarse<a class=\"hash-link\" href=\"#coarse\" title=\"Direct link to heading\">​</a></h4><p>Fake audio resampling:</p><ul><li><code>coarse</code>: 1 for original, 2 for half, 3 for a third and so on</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"waveloss\">Waveloss<a class=\"hash-link\" href=\"#waveloss\" title=\"Direct link to heading\">​</a></h4><p>Made by Calum Gunn.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 32,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.323065"
+}

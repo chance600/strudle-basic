@@ -1,0 +1,120 @@
+{
+  "chunk_id": "1959b21c773cbce4205e92f78e4f5460",
+  "content": "t a representation of this group's node subtree, i.e. all the groups and synths contained within it. Replies to the sender with a /g_queryTree.reply message listing all of the nodes contained within the group in the following format: intflag: if synth control values are included 1, else 0intnode ID of the requested groupintnumber of child nodes contained within the requested groupthen for each node in the subtree: intnode IDintnumber of child nodes contained within this node. If -1 this is a synth, if >=0 it's a groupthen, if this node is a synth:symbolthe SynthDef name for this node.then, if flag (see above) is true:intnumControls for this synth (M)M * symbol or intcontrol name or indexfloat or symbolvalue or control bus mapping symbol (e.g. 'c1') N.B. The order of nodes corresponds to their execution order on the server. Thus child nodes (those contained within a group) are listed immediately following their parent.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 649,
+        "end": 658,
+        "content": "synth (M)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "flag",
+      "type": "method",
+      "signature": "flag (see above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "method",
+      "signature": "synth (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "symbol",
+      "type": "method",
+      "signature": "symbol (e.g. 'c1')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "nodes",
+      "type": "method",
+      "signature": "nodes (those contained within a group)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 22,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.282800"
+}

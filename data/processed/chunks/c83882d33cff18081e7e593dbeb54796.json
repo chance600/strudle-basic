@@ -1,0 +1,106 @@
+{
+  "chunk_id": "c83882d33cff18081e7e593dbeb54796",
+  "content": "div: 1e3 ) } } memoryFootprint { ^buffers.sum { |array| array.sum { |buffer| buffer.memoryFootprint.asFloat } } // in bytes } /* private implementation */ prCopyEvents { bufferEvents = bufferEvents.copy; synthEvents = synthEvents.copy; } prPutMetaData { |name, index, metaData| if(metaDataEvents[name].isNil) { metaDataEvents[name] = Dictionary[]; }; metaDataEvents[name].put(index, metaData); } }",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "memoryFootprint",
+      "type": "function",
+      "signature": "memoryFootprint { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sum",
+      "type": "function",
+      "signature": "sum { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prCopyEvents",
+      "type": "function",
+      "signature": "prCopyEvents { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prPutMetaData",
+      "type": "function",
+      "signature": "prPutMetaData { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "put",
+      "type": "method",
+      "signature": ".put(index, metaData)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(metaDataEvents[name].isNil)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 13,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:49.179501"
+}

@@ -1,0 +1,89 @@
+{
+  "chunk_id": "116d353b1128fabaf46e1949c9bc3ae2",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 9 1 2 3 4 5 6 7 8 9 › // made by using the patterns from https://github.com/lvm/tidal-drum-patterns // (licensed under GPL-3.0 license) // using the R script from this repository: https://github.com/urswilke/read_beats stack ( \"[bd ~ bd ~] [~ ~ ~ ~] [bd ~ bd bd] [~ ~ ~ ~] \" , \"[hh ~ ~ ~] [hh ~ ~ ~] [hh ~ ~ ~] [hh ~ ~ ~] \" , \"[~ ~ ~ ~] [sd ~ ~ sd] [~ ~ ~ ~] [sd ~ ~ ~] \" , ) . s ( ) . slow ( 2 ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello.",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_181.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1229,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 279,
+        "end": 435,
+        "content": "stack ( \"[bd ~ bd ~] [~ ~ ~ ~] [bd ~ bd bd] [~ ~ ~ ~] \" , \"[hh ~ ~ ~] [hh ~ ~ ~] [hh ~ ~ ~] [hh ~ ~ ~] \" , \"[~ ~ ~ ~] [sd ~ ~ sd] [~ ~ ~ ~] [sd ~ ~ ~] \" , )"
+      },
+      {
+        "language": "javascript",
+        "start": 446,
+        "end": 456,
+        "content": "slow ( 2 )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "stack",
+      "type": "function",
+      "signature": "stack ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "type": "operator",
+      "signature": "stack",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "stack",
+    "javascript",
+    "sample",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle",
+    "pattern"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:49.451537"
+}

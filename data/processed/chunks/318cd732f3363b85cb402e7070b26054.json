@@ -1,0 +1,88 @@
+{
+  "chunk_id": "318cd732f3363b85cb402e7070b26054",
+  "content": "| hydra video synth hydra video synth Portuguese | Português English 日本語 Learning Começando Tópicos Adicionais contribute grants O que é Hydra? # Hydra é um sintetizador de vídeo para codificação ao vivo (livecoding) que funciona no navegador. É software livre e pode ser usado tanto por iniciantes como por profissionais. Você pode simplesmente abrir o hydra web editor em um laptop ou dispositivo móvel para começar. Hydra é escrito em JavaScript e compila para WebGL por trás das cortinas. Sua sintaxe foi inspirada em sistemas analógicos e modulares de síntese de vídeo, onde são gerados visuais através da interconexão de sinais com diversas transformações. Hydra pode ser usado para: # mesclar e adicionar efeitos a imagens de uma câmera, uma captura de tela, transmissões ao vivo ou vídeos criar visuais generativos e áudio reativos e compartilhar na internet com outras pessoas combinar com outras bibliotecas de JavaScript, como p5.js, Tone.js, THREE.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/Portuguese  Português_1762214828.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1717,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "vivo",
+      "type": "function",
+      "signature": "vivo (livecoding)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "cos",
+      "type": "shader",
+      "signature": "cos",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "tan",
+      "type": "shader",
+      "signature": "tan",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "video",
+    "three",
+    "para",
+    "november",
+    "tone",
+    "javascript",
+    "feedback",
+    "editar",
+    "adicionais",
+    "demais",
+    "render",
+    "webgl",
+    "learning",
+    "hydra",
+    "portuguese"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.300162"
+}

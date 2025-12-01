@@ -1,0 +1,78 @@
+{
+  "chunk_id": "e323c58b16a957b6433a187520a40d89",
+  "content": "ing ensemble</li><li><strong>5.</strong> Blues</li><li><strong>6.</strong> Jazz 1</li><li><strong>7.</strong> Full Shout</li><li><strong>8.</strong> Bro’ Jack</li><li><strong>9.</strong> Jazz 2</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"supervibe\">supervibe<a class=\"hash-link\" href=\"#supervibe\" title=\"Direct link to heading\">​</a></h4><p>Vibraphone simulation, adapted with some help from Kevin Larke’s thesis Real Time Vibraphone Pitch and Timbre Classification:</p><ul><li><code>decay</code> (0): use larger values to damp higher harmonics</li><li><code>velocity</code> (1): higher velocity will brighten the sound a bit</li><li><code>accelerate</code> (0): for a linear pitch bend</li><li><code>modamp</code> (1): amplitude of the tremolo (0-2 is OK)</li><li><code>modfreq</code> (7): frequency of the tremolo</li><li><code>detune</code> (0): adjusts a high harmonic to give the sound a different character</li></ul><h3 class=\"anchor anchorWithStickyNavbar_LWe7\"",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tremolo",
+      "type": "method",
+      "signature": "tremolo (0-2 is OK)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 34,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.344459"
+}

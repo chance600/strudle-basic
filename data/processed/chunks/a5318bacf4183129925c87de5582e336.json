@@ -1,0 +1,57 @@
+{
+  "chunk_id": "a5318bacf4183129925c87de5582e336",
+  "content": "ator values for 4 stages on one operatord1 $ n \"[0 11]/8\" # \"superfm\" #octave 4 # amp1 1 # ratio2 2.5 # mod12 4 # egrate11 0.3 # eglevel11 1 -- slow attack # egrate12 1 # eglevel12 0.1 -- fast decay to 1/2 amp # egrate13 0.5 # eglevel13 0.8 -- 2nd amp swell # egrate14 0.4 # eglevel14 0 -- decay of mod to 0d1 $ freq \"<200 300> <400 800>\" #s \"superfm\" # amp1 1 # amp3 1 # mod12 2 # ratio2 \"<8 4> 0.5 0.9 1.4 2.5\" # mod34 1 # ratio3 4superfm code examples (longer) d1 $ s \"superfm/2\" # octave 4 -- # n \"<0 5 11>\" # n (irand 40 -10) # amp1 1 # amp2 1 # amp3 0.8 # amp4 0 # amp5 0.8 # amp6 1 # ratio2 2 # ratio3 8 # ratio4 5 # ratio5 5 # ratio6 6.5 # detune5 1 # feedback 0.8 # mod11 1 # mod16 2.5 # mod23 3.5 # mod34 4.8 # mod45 3.5 # mod65 2 # egrate11 0.01 # egrate21 0.01 # egrate31 0.5 # egrate61 0.1 # egrate62 0.5 # egrate63 1 # eglevel62 0.13 # eglevel63 1.5 # lfofreq 0.2 # lfodepth 0.01 # room 0.8 # size 0.8 # dry 0.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "examples",
+      "type": "method",
+      "signature": "examples (longer)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.002120"
+}

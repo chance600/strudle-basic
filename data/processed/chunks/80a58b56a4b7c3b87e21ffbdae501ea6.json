@@ -1,0 +1,208 @@
+{
+  "chunk_id": "80a58b56a4b7c3b87e21ffbdae501ea6",
+  "content": "t second and third element x.free; â§â Inherited instance methods Undocumented instance methods .asGroup From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asGroup.sc .replace(defName, args, sameID) Examples s.boot; ( // send a synth def to server SynthDef(\"tpulse\", { |out = 0, freq = 700, sawFreq = 440.0| Out.ar(out, SyncSaw.ar(freq, sawFreq, 0.1)); }).add; ) // Here the defaults for *new will result in a Synth at the head of the default group // of the default Server. This will use the SynthDef's default arguments; y = Synth.new(\"tpulse\"); y.free; // The same done explicitly y = Synth.new(\"tpulse\", nil, s, \\addToHead); y.free; // With some arguments y = Synth.new(\"tpulse\", [\\freq, 350, \\sawFreq, 220]); y.free; // make a new synth y = Synth(\"tpulse\"); // pause y.run(false); y.run(true); // set a control by argument name y.set(\"freq\", 200); // or by index y.set(2, 100.0); // modulate out to bus number 1 (the right speaker) y.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 279,
+        "end": 381,
+        "content": "SynthDef(\"tpulse\", { |out = 0, freq = 700, sawFreq = 440.0| Out.ar(out, SyncSaw.ar(freq, sawFreq, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 777,
+        "end": 792,
+        "content": "Synth(\"tpulse\")"
+      },
+      {
+        "language": "supercollider",
+        "start": 866,
+        "end": 882,
+        "content": "set(\"freq\", 200)"
+      },
+      {
+        "language": "supercollider",
+        "start": 901,
+        "end": 914,
+        "content": "set(2, 100.0)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "saw",
+      "type": "classe",
+      "signature": "saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "replace",
+      "type": "method",
+      "signature": ".replace(defName, args, sameID)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, SyncSaw.ar(freq, sawFreq, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(\"tpulse\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "run",
+      "type": "method",
+      "signature": ".run(false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\"freq\", 200)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 14,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.084797"
+}

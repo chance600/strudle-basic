@@ -1,0 +1,99 @@
+{
+  "chunk_id": "7ad2f9743c4cfeb92c4c8140aa0e0601",
+  "content": ") After using a buffer with DiskOut, close the soundfile and write header information. Asynchronous.Replies to sender with /done /b_close bufNum when complete. /b_query Get buffer info. N * intbuffer number(s) Responds to the sender with a /b_info message. The arguments to /b_info are as follows: N * intbuffer numberintnumber of framesintnumber of channelsfloatsample rate /b_get Get sample value(s). intbuffer numberN * inta sample index Replies to sender with the corresponding /b_set command./b_getn Get ranges of sample value(s). intbuffer numberN * intstarting sample indexintnumber of sequential samples to get (M) Get contiguous ranges of samples. Replies to sender with the corresponding /b_setn command. This is only meant for getting a few samples, not whole buffers or large sections.Control Bus Commands /c_set Set bus value(s). N * inta bus indexfloat or inta control value Takes a list of pairs of bus indices and values and sets the buses to those values.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "number",
+      "type": "method",
+      "signature": "number(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": "get (M)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 30,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.661173"
+}

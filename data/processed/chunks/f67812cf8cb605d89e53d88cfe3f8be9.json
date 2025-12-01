@@ -1,0 +1,85 @@
+{
+  "chunk_id": "f67812cf8cb605d89e53d88cfe3f8be9",
+  "content": "valid input or if the server is running. Valid inputs are in the range [0..(this.maxNumClients-1)]..hasShmInterface Returns true if a ServerShmInterface is available. See also Bus: Synchronous Control Bus Methods. The shared memory interface is initialized after first server boot.WARNING: Currently, the shared memory interface treats server port as an unique identifier. In the rare case when there are multiple servers running on the same machine and listening on the same port, this leads to the shared memory interface of one of the servers being overwritten by the other..serverBooting true if the server is booting, false otherwise..hasBooted true if the server has booted. The server is not guaranteed to have a correct clientID, nor is it guaranteed that actions in ServerTree will have run yet..serverRunning true only if the server is fully ready. A server is fully ready once it has booted, received a reply to a /notify command, been given a client ID, and after the ServerTree has run..",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "IN",
+      "type": "classe",
+      "signature": "IN",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 23,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.300110"
+}

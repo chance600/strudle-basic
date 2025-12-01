@@ -1,0 +1,57 @@
+{
+  "chunk_id": "41919aedc37e86c678749b9004a710ed",
+  "content": "uments are only sent if the node is a group:intthe ID of the head node, -1 if there is no head node.intthe ID of the tail node, -1 if there is no tail node. /n_go A node was started. This command is sent to all registered clients when a node is created./n_end A node ended. This command is sent to all registered clients when a node ends and is deallocated./n_off A node was turned off. This command is sent to all registered clients when a node is turned off./n_on A node was turned on. This command is sent to all registered clients when a node is turned on./n_move A node was moved. This command is sent to all registered clients when a node is moved./n_info Reply to /n_query. This command is sent to all registered clients in response to an /n_query command.Trigger Notification These messages are sent as notification of some event to all clients who have registered via the /notify command./tr A trigger message.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 34,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.264411"
+}

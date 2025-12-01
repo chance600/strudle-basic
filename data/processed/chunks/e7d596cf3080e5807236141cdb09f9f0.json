@@ -1,0 +1,99 @@
+{
+  "chunk_id": "e7d596cf3080e5807236141cdb09f9f0",
+  "content": "ch as /n_map, then it refers to the most recently created node by /s_new (auto generated ID or not). This is how you can map the controls of a node with an auto generated ID. In a multi-client situation, the only way you can be sure what node -1 refers to is to put the messages in a bundle. This message now supports array type tags ($[ and $]) in the control/value component of the OSC message. Arrayed control values are applied in the manner of n_setn (i.e., sequentially starting at the indexed or named control). See the Node Messaging helpfile./s_get Get control value(s). intsynth IDN * int or stringa control index or name Replies to sender with the corresponding /n_set command./s_getn Get ranges of control value(s). intsynth IDN * int or stringa control index or nameintnumber of sequential controls to get (M) Get contiguous ranges of controls. Replies to sender with the corresponding /n_setn command./s_noid Auto-reassign synth's ID to a reserved value.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "s_new",
+      "type": "method",
+      "signature": "s_new (auto generated ID or not)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tags",
+      "type": "method",
+      "signature": "tags ($[ and $])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "n_setn",
+      "type": "method",
+      "signature": "n_setn (i.e., sequentially starting at the indexed or named control)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": "get (M)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 17,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.148178"
+}

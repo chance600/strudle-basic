@@ -1,0 +1,169 @@
+{
+  "chunk_id": "22ff497ccb87db51fd184728e1bb3de7",
+  "content": "ia 8’2. bassoon 8’3. french trumpet 8’4. string ensemble5. Blues6. Jazz 17. Full Shout8. Bro’ Jack9. Jazz 2supervibe​Vibraphone simulation, adapted with some help from Kevin Larke’s thesis Real Time Vibraphone Pitch and Timbre Classification:decay (0): use larger values to damp higher harmonicsvelocity (1): higher velocity will brighten the sound a bitaccelerate (0): for a linear pitch bendmodamp (1): amplitude of the tremolo (0-2 is OK)modfreq (7): frequency of the tremolodetune (0): adjusts a high harmonic to give the sound a different characterFM synthesis​superfm​6 operator FM synth (DX7-like). Works a bit different from the original DX7. Instead of algorithms, you set the amount of modulation every operator receives from other operators and itself (feedback), virtually providing an endless number of possible combinations (algorithms).Addition reference sources: superfm super-tutorial by Loopier (aka Roger Pibernat) who created superfm.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 588,
+        "end": 604,
+        "content": "synth (DX7-like)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "method",
+      "signature": "decay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "harmonicsvelocity",
+      "type": "method",
+      "signature": "harmonicsvelocity (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bitaccelerate",
+      "type": "method",
+      "signature": "bitaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bendmodamp",
+      "type": "method",
+      "signature": "bendmodamp (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tremolo",
+      "type": "method",
+      "signature": "tremolo (0-2 is OK)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "modfreq",
+      "type": "method",
+      "signature": "modfreq (7)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tremolodetune",
+      "type": "method",
+      "signature": "tremolodetune (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "method",
+      "signature": "synth (DX7-like)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "itself",
+      "type": "method",
+      "signature": "itself (feedback)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "combinations",
+      "type": "method",
+      "signature": "combinations (algorithms)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Loopier",
+      "type": "method",
+      "signature": "Loopier (aka Roger Pibernat)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.180962"
+}

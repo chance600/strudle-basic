@@ -1,0 +1,113 @@
+{
+  "chunk_id": "abaa5c369599ca52e122a522b7107c7b",
+  "content": "te63 1 # eglevel62 0.13 # eglevel63 1.5 # lfofreq 0.2 # lfodepth 0.01 # room 0.8 # size 0.8 # dry 0.2 --- from Club Tidal d1 $ s \"superfm\" # octave 4 # n 0 # amp1 1 # amp2 1 # amp3 0 # amp4 0 # amp5 0 # amp6 1 # ratio2 2 # ratio3 3 # ratio4 4 # ratio5 0.5 # ratio6 0.25 # feedback 1 # mod11 1 # mod16 1 # mod23 1 # mod34 1 # mod45 1 # mod66 1 # egrate61 1 # egrate62 10 # egrate63 1 # eglevel62 0.13 # eglevel63 1.5 # room 0.5Drum synthesis​superhex​Waveguide mesh, hexagonal drum-like membrane:rate (1): ??accelerate (0): pitch-glide amountsuperkick​Kick Drum using Rumble-San’s implementation as a starting point:n: controls the kick frequency in a nonstandard wayaccelerate (0): sweeps the click filter frequencypitch1 (1): affects the click frequencydecay (1): changes the click duration relative to the overall timescalesuper808​A vaguely 808-ish kick drum:n: controls the chirp frequencyrate (1): controls the filter sweep speedvoice (0): sets the sinewave feedbacksuperhat​Hi-hat using",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rate",
+      "type": "method",
+      "signature": "rate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "accelerate",
+      "type": "method",
+      "signature": "accelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wayaccelerate",
+      "type": "method",
+      "signature": "wayaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencypitch1",
+      "type": "method",
+      "signature": "frequencypitch1 (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencydecay",
+      "type": "method",
+      "signature": "frequencydecay (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequencyrate",
+      "type": "method",
+      "signature": "frequencyrate (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "speedvoice",
+      "type": "method",
+      "signature": "speedvoice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 11,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.273020"
+}

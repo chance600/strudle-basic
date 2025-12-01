@@ -1,0 +1,122 @@
+{
+  "chunk_id": "5f4beef2830a9ed530b49ad4704c3807",
+  "content": "h/sample and note/number splitName { var sound, note; if(~s.isNil) { #sound, note = ~sound.asString.split($:); } { sound = ~s; }; if(~bank.notNil) { sound = format(\"%_%\", ~bank, sound) }; ~s = sound.asSymbol; ~n = if(note.notNil) { note.asFloat } { ~n }; } mergeSoundEvent { var soundEvent = orbit.dirt.soundLibrary.getEvent(~s, ~n); if(soundEvent.isNil) { // only call ~notFound if no ~diversion is given that anyhow redirects control if(~diversion.isNil) { ~notFound.value } } { // the stored sound event becomes the environment's proto slot, which partly can override its parent currentEnvironment.proto = soundEvent } } orderTimeSpan { var temp; if(~speed < 0) { temp = ~end; ~end = ~begin; ~begin = temp }; ~length = absdif(~end, ~begin); } calcTimeSpan { var sustain, unitDuration, delta; var speed = ~speed.value; var loop = ~loop.value; var accelerate = ~accelerate.value; var avgSpeed, endSpeed; var useUnit; ~freq = ~freq.value; unitDuration = ~unitDuration.value; useUnit = unitDuration.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 5302,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "splitName",
+      "type": "function",
+      "signature": "splitName { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mergeSoundEvent",
+      "type": "function",
+      "signature": "mergeSoundEvent { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "orderTimeSpan",
+      "type": "function",
+      "signature": "orderTimeSpan { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "calcTimeSpan",
+      "type": "function",
+      "signature": "calcTimeSpan { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "split",
+      "type": "method",
+      "signature": ".split($:)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getEvent",
+      "type": "method",
+      "signature": ".getEvent(~s, ~n)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(~s.isNil)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": "format(\"%_%\", ~bank, sound)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "absdif",
+      "type": "method",
+      "signature": "absdif(~end, ~begin)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "flotsam",
+    "sample",
+    "dirtevent",
+    "group",
+    "error",
+    "synthdesclib",
+    "synth",
+    "osc",
+    "dsp"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.577721"
+}

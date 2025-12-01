@@ -1,0 +1,113 @@
+{
+  "chunk_id": "2ed51ec709d4602927336fbe93e3f3d5",
+  "content": "dumpTree and for remote g_queryTree. See Group and Server Command Reference for more info.s.boot; s.queryAllNodes; // note the root node (ID 0) and the default group (ID 1) s.quit; ⧉✔ .rtMemoryStatus(action) Queries the server for the amount of currently free real-time memoryArguments: action a Function that will be evaluated when the server responds, with the current amount of free RT memory and the size of largest continuous block (both in bytes) passed as arguments. The default action prints a message..peakCPU .avgCPU Get peak and average CPU usage..latency .latency = value The current latency of the server. See Scheduling and Server timing for details..sampleRate An integer representing the nominal sample rate of the server; in other words, the sample rate that was requested of the server when it was booted..actualSampleRate A floating-point number representing the current hardware sample rate, which may drift..numSynths Get number of running Synths..",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rtMemoryStatus",
+      "type": "method",
+      "signature": ".rtMemoryStatus(action)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "node",
+      "type": "method",
+      "signature": "node (ID 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "method",
+      "signature": "group (ID 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "block",
+      "type": "method",
+      "signature": "block (both in bytes)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 21,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.330213"
+}

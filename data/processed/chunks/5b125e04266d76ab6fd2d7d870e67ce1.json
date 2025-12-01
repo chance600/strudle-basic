@@ -1,0 +1,148 @@
+{
+  "chunk_id": "5b125e04266d76ab6fd2d7d870e67ce1",
+  "content": "imes to check for a successful boot.onFailure A function to evaluate after the server fails to boot. If onFailure is not given, an error message is posted. Providing a function suppresses the error message. If you want to supply a function and print the normal error message, make sure that your function returns \"false,\" e.g. s.doWhenBooted(onFailure: { ... custom action...; false }).clock The default Clock is AppClock. Use SystemClock or TempoClock if time accuracy is important.Discussion: To play with precise time control, the fourth argument clock should be set to a precise clock (see above), and then GUI classes should be wrapped in a defer { ... }.( t = TempoClock; t.tempo = 1; s.waitForBoot({ var win, routine; defer { win = Window(); win.background_(Color.grey(0, 0)).onClose_{ routine.stop }.front; }; routine = fork { 9.do { |i| 1.wait; { win.background_(Color.rand) }.defer; i = if (i % 4 == 0) { 93 } { 81 }; x = { SinOsc.ar(i.midicps) * Env.perc.ar(Done.freeSelf) * [0.1, -0.1] }.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "defer",
+      "type": "function",
+      "signature": "defer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "onClose_",
+      "type": "function",
+      "signature": "onClose_{ ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fork",
+      "type": "function",
+      "signature": "fork { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "doWhenBooted",
+      "type": "method",
+      "signature": ".doWhenBooted(onFailure: { ... custom action...; false })",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "waitForBoot",
+      "type": "method",
+      "signature": ".waitForBoot({ var win, routine; defer { win = Window()",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "background_",
+      "type": "method",
+      "signature": ".background_(Color.grey(0, 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(i.midicps)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "clock",
+      "type": "method",
+      "signature": "clock (see above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if (i % 4 == 0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 15,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.704543"
+}

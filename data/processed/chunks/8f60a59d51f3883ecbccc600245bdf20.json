@@ -1,0 +1,78 @@
+{
+  "chunk_id": "8f60a59d51f3883ecbccc600245bdf20",
+  "content": "ufferintleave file openN *N >= 0 intsource file channel index bytescompletion message As b_read, but reads individual channels in the order specified. The number of channels requested must match the number of channels in the buffer. Asynchronous.Replies to sender with /done /b_readChannel bufNum when complete. /b_write Write sound file data. intbuffer numberstringpath name of a sound file.stringheader format.stringsample format.intnumber of frames to write (optional. default = -1, see below)intstarting frame in buffer (optional. default = 0)intleave file open (optional. default = 0)bytesan OSC message to execute upon completion. (optional) Write a buffer as a sound file. Header format is one of:\"aiff\", \"next\", \"wav\", \"ircam\"\", \"raw\"Sample format is one of:\"int8\", \"int16\", \"int24\", \"int32\", \"float\", \"double\", \"mulaw\", \"alaw\" Not all combinations of header format and sample format are possible.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "write",
+      "type": "method",
+      "signature": "write (optional. default = -1, see below)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "method",
+      "signature": "buffer (optional. default = 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "open",
+      "type": "method",
+      "signature": "open (optional. default = 0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 26,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.132949"
+}

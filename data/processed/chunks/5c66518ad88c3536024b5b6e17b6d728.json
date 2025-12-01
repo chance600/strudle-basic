@@ -1,0 +1,209 @@
+{
+  "chunk_id": "5c66518ad88c3536024b5b6e17b6d728",
+  "content": "Strudel REPL 🌀strudel REPLplayupdate shufflesharelearn9123456789›// adapted from a Barry Harris excercise\"0,2,[7 6]\" .add(\"<0 1 2 3 4 5 7 8>\") .scale('C bebop major') .transpose(\"<0 1 2 1>/8\") .slow(2) .note().piano() .color('#00B8D4')welcomesamplesconsolereferencesettings🌀 welcomeYou have found strudel, a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started:1. hit play - 2. change something - 3. hit updateIf you don't like what you hear, try shuffle!To learn more about what this all means, check out the interactive tutorial. Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello.aboutstrudel is a JavaScript version of tidalcycles, which is a popular live coding language for music, written in Haskell. You can find the source code at github. Please consider to support this project to ensure ongoing development 💖",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_146.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 978,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 203,
+        "end": 209,
+        "content": "note()"
+      },
+      {
+        "language": "javascript",
+        "start": 194,
+        "end": 201,
+        "content": "slow(2)"
+      },
+      {
+        "language": "javascript",
+        "start": 144,
+        "end": 166,
+        "content": "scale('C bebop major')"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "add",
+      "signature": ".add(\"<0 1 2 3 4 5 7 8>\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": ".scale('C bebop major')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "transpose",
+      "signature": ".transpose(\"<0 1 2 1>/8\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": ".note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "piano",
+      "signature": ".piano()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "signature": ".color('#00B8D4')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "signature": "add(\"<0 1 2 3 4 5 7 8>\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": "scale('C bebop major')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "transpose",
+      "signature": "transpose(\"<0 1 2 1>/8\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "piano",
+      "signature": "piano()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "signature": "color('#00B8D4')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_146.html",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "harris",
+    "replplayupdate",
+    "note",
+    "javascript",
+    "sample",
+    "slow",
+    "also",
+    "repl",
+    "haskell",
+    "barry",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:35.443024"
+}

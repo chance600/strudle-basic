@@ -1,0 +1,57 @@
+{
+  "chunk_id": "089af53f9bad70d4d366d401dfda24f7",
+  "content": "ssages. A message is a request for an object, called the receiver, to perform one of its operations. The means by which the operation is performed is determined by the object's class. Objects of different classes may implement the same message in different ways, each appropriate to the class of the object. For example all objects understand the value message. Many objects simply return themselves in response to value, but other objects such as functions and streams first evaluate themselves and return the result of that evaluation. The ability for different objects to react differently to the same message is known as polymorphism and is perhaps the most important concept in object oriented programming since it allows the object's behaviour to be abstract from the point of view of the user of the object (the client). The set of messages to which an object responds to is known as its interface. A set of messages that implement a specific kind behaviour is known as a protocol.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Guides_Intro-to-Objects_1762228654_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4741,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "object",
+      "type": "method",
+      "signature": "object (the client)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "classes",
+    "terminology",
+    "methods",
+    "some",
+    "this",
+    "others",
+    "class",
+    "supercollider",
+    "many",
+    "instance",
+    "objects",
+    "summary",
+    "polymorphism",
+    "intro",
+    "variables",
+    "stream",
+    "object",
+    "messages",
+    "still",
+    "language"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.137319"
+}

@@ -1,0 +1,85 @@
+{
+  "chunk_id": "95fafb5e45f9a45304232514bc52c01d",
+  "content": "ition reference sources: superfm super-tutorial by Loopier (aka Roger Pibernat) who created superfm.Club Tidal superfm thread: discussion on various ways to load and use the parameter variables.GitHub source of superfm variables for TidaltipTo use superfm, you need to initialize all of the parameter variables you will use. Get the full list from the GitHub source (above) and execute this in your editor or add it to your BootTidal.hs. If you get \"Variable not in scope\" error messages, then you haven't loaded the variable definitions properly.General parameters: voice: preset number: 0 is user-defined; 1-5 are randomly generated presetslfofreq: overall pitch modulation frequencylfodepth: overall pitch modulation amplitudeEach operator (of 6) responds to:amp: operator volume - makes the operator a carrierratio: frequency ratio - multiple of the base frequency (default: 440)use whole numbers for harmonic, decimal values for inharmonic frequenciesdetune: in Hzeglevel: 1-4 (env stage),",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Loopier",
+      "type": "method",
+      "signature": "Loopier (aka Roger Pibernat)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "source",
+      "type": "method",
+      "signature": "source (above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "operator",
+      "type": "method",
+      "signature": "operator (of 6)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "frequency",
+      "type": "method",
+      "signature": "frequency (default: 440)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.043060"
+}

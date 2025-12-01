@@ -1,0 +1,34 @@
+{
+  "chunk_id": "5030309d926b0d529039e40f14a86b85",
+  "content": "ou hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial . Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello. about strudel is a JavaScript version of tidalcycles , which is a popular live coding language for music, written in Haskell. You can find the source code at github . Please consider to support this project to ensure ongoing development 💖 CODE_BLOCKS:",
+  "content_type": "text",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_26.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1300,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "roos",
+    "javascript",
+    "fast",
+    "sample",
+    "felix",
+    "slow",
+    "also",
+    "repl",
+    "gain",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:37.304746"
+}

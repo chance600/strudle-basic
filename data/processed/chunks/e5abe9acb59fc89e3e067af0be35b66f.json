@@ -1,0 +1,148 @@
+{
+  "chunk_id": "e5abe9acb59fc89e3e067af0be35b66f",
+  "content": "addAction will result in the location being the head of the default group.g = Group.new; x = Array.fill(5, { Synth(\\default) }); s.queryAllNodes; s.reorder(x, g, \\addToTail); s.queryAllNodes; ⧉✔ .inputBus Return a Bus object that represents the input audio bus..outputBus Return a Bus object that represents the output audio bus.Information and debugging .dumpOSC(code: 1) Arguments: code 0turn dumping OFF.1print the parsed contents of the message.2print the contents in hexadecimal.3print both the parsed and hexadecimal representations of the contents. NOTE: /status messages won't be posted, when dumping is enabled.queryAllNodes(queryControls: false) Post a representation of this Server's current node tree to the post window. See -plotTree for a graphical variant.Discussion: Very helpful for debugging. For local servers, this uses g_dumpTree and for remote g_queryTree. See Group and Server Command Reference for more info.s.boot; s.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 109,
+        "end": 124,
+        "content": "Synth(\\default)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": ".fill(5, { Synth(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reorder",
+      "type": "method",
+      "signature": ".reorder(x, g, \\addToTail)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "dumpOSC",
+      "type": "method",
+      "signature": ".dumpOSC(code: 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "queryAllNodes",
+      "type": "method",
+      "signature": ".queryAllNodes(queryControls: false)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 20,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.492257"
+}

@@ -1,0 +1,106 @@
+{
+  "chunk_id": "9c2d04f17a784fb415cbd23652232d89",
+  "content": "justed to the minimum values.// Create plotTree window at the default position with default size: s.plotTree; // Move plotTree window to the defined position with defined size: s.plotTree(2, Rect(200, 200, 100, 200)); // <- The size (width: 100; height: 200) is smaller than the minimum size, so the size will be adjusted. s.plotTree; // brings the plotTree window to the front without changing its position or size. ⧉✔ .nodeTreeView An Instance of NodeTreeView that is created by the -plotTree method..plotTreeView(interval: 0.5, parent, actionIfFail) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.sc Plot the node/group tree graphically on a given view.Arguments: interval Polling interval.parent Parent view.actionIfFail Function to be evaluated in case communication with the server cannot be established.Returns: An Instance of NodeTreeView.Recording Support The following methods are for convenience use.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "plotTree",
+      "type": "method",
+      "signature": ".plotTree(2, Rect(200, 200, 100, 200)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "plotTreeView",
+      "type": "method",
+      "signature": ".plotTreeView(interval: 0.5, parent, actionIfFail)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "size",
+      "type": "method",
+      "signature": "size (width: 100; height: 200)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 36,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.318763"
+}

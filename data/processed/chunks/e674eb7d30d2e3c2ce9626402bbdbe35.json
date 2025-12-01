@@ -1,0 +1,120 @@
+{
+  "chunk_id": "e674eb7d30d2e3c2ce9626402bbdbe35",
+  "content": ", addAction: 'addToHead') A convenience method which will create a synth node with an node ID of -1. Such a node cannot be messaged after creation. As such this method does not create an object, and returns nil. For details of its arguments see new above.Returns: nilConvenience methods for add actions The following convenience methods correspond to the add actions of Synth.new :Synth.after(aNode, defName, args) Create and return a Synth and add it immediately after aNode.Synth.before(aNode, defName, args) Create and return a Synth and add it immediately before aNode.Synth.head(aGroup, defName, args) Create and return a Synth. If aGroup is a Group add it at the head of that group. If it is a Server, add it at the head of the Default Group of that server. If it is nil, add it at the head of the default_group of the default server. If it is an integer, it is created relative to a group with that id.Synth.tail(aGroup, defName, args) Create and return a Synth.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "after",
+      "type": "method",
+      "signature": ".after(aNode, defName, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "before",
+      "type": "method",
+      "signature": ".before(aNode, defName, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "head",
+      "type": "method",
+      "signature": ".head(aGroup, defName, args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tail",
+      "type": "method",
+      "signature": ".tail(aGroup, defName, args)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.629013"
+}

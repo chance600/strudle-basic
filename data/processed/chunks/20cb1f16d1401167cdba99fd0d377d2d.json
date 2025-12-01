@@ -1,0 +1,190 @@
+{
+  "chunk_id": "20cb1f16d1401167cdba99fd0d377d2d",
+  "content": "obalDirtEffect(\\dirt_leslie, [\\leslie, \\lrate, \\lsize]), GlobalDirtEffect(\\dirt_rms, [\\rmsReplyRate, \\rmsPeakLag]).alwaysRun_(true).active_(false), GlobalDirtEffect(\\dirt_monitor, [\\limitertype]).alwaysRun_(true), ] } globalEffects_ { |array| globalEffects = array.collect { |x| x.numChannels = dirt.numChannels } } doOnServerTree { // on node tree init: this.initNodeTree } cmdPeriod { } initNodeTree { server.makeBundle(nil, { // make sure they are in order server.sendMsg(\"/g_new\", dirt.group, 0, 1); // make sure group exists server.sendMsg(\"/g_new\", group, 0, dirt.group); // make sure group exists globalEffects.reverseDo { |x| x.play(group, outBus, dryBus, globalEffectBus, orbitIndex) } }) } value { |event| DirtEvent(this, dirt.modules, event).play } valuePairs { |pairs| this.value((latency: server.latency).putPairs(pairs)); } outBus_ { |bus| outBus = bus; this.initNodeTree; } set { |...pairs| pairs.pairsDo { |key, val| defaultParentEvent.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 636,
+        "end": 692,
+        "content": "play(group, outBus, dryBus, globalEffectBus, orbitIndex)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "globalEffects_",
+      "type": "function",
+      "signature": "globalEffects_ { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "collect",
+      "type": "function",
+      "signature": "collect { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "doOnServerTree",
+      "type": "function",
+      "signature": "doOnServerTree { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "cmdPeriod",
+      "type": "function",
+      "signature": "cmdPeriod { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "initNodeTree",
+      "type": "function",
+      "signature": "initNodeTree { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reverseDo",
+      "type": "function",
+      "signature": "reverseDo { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "function",
+      "signature": "value { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "valuePairs",
+      "type": "function",
+      "signature": "valuePairs { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "outBus_",
+      "type": "function",
+      "signature": "outBus_ { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "function",
+      "signature": "set { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pairsDo",
+      "type": "function",
+      "signature": "pairsDo { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "alwaysRun_",
+      "type": "method",
+      "signature": ".alwaysRun_(true)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.325421"
+}

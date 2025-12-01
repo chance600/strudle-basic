@@ -1,0 +1,113 @@
+{
+  "chunk_id": "865f5ceda22965f4396a1f48f06643c9",
+  "content": "eter // Query the current position of the ServerMeter window: s.meter.position // -> Point(5.0, 277.0) // Query the current bounds of the ServerMeter window: s.meter.window.bounds // -> Rect(5.0, 277.0, 134.0, 230.0) // Move the open ServerMeter to the specified position: s.meter.position_(200@200) // -> a ServerMeter // Retrieve the new position of the ServerMeter window: s.meter.position // -> Point(200.0, 200.0) // Retrieve the current bounds of the ServerMeter window: s.meter.window.bounds // -> Rect(200.0, 200.0, 134.0, 230.0) ⧉✔ Arguments: numIns the number of input channels. The default is nil and the number of input channels defined by Server.local.options.numInputBusChannels is used when using a local server.numOuts the number of output channels. The default is nil and the number of output channels defined by Server.local.options.numOutputBusChannels is used when using a local server.position the position of the meter window, i.e. the singleton instance of ServerMeter.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "position_",
+      "type": "method",
+      "signature": ".position_(200@200)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Point",
+      "type": "method",
+      "signature": "Point(5.0, 277.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Rect",
+      "type": "method",
+      "signature": "Rect(5.0, 277.0, 134.0, 230.0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 32,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.340160"
+}

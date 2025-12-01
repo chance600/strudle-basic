@@ -1,0 +1,198 @@
+{
+  "chunk_id": "169f2d56c3be42f6a82c999a57425f45",
+  "content": "riants // create a def with some variants ( SynthDef(\\vartest, { |out, freq = 440, amp = 0.2, a = 0.01, r = 1| // the EnvGen with doneAction: Done.freeSelf frees the synth automatically when done Out.ar(out, SinOsc.ar(freq, 0, EnvGen.kr(Env.perc(a, r, amp), doneAction: Done.freeSelf))); }, variants: (alpha: [a: 0.5, r: 0.5], beta: [a: 3, r: 0.01], gamma: [a: 0.01, r: 4]) ).add; ) // now make some synths. First using the arg defaults Synth(\\vartest); // now the variant defaults Synth('vartest.alpha'); Synth('vartest.beta'); Synth('vartest.gamma'); // override a variant Synth('vartest.alpha', [\\release, 3, \\freq, 660]); â§â Array Arguments // freqs is defined as an arrayed control. This makes a multichannel Control of the same size. ( SynthDef(\\arrayarg, { |out, amp = 0.1, gate = 1| var env, sines; var freqs = NamedControl.kr(\\freqs, [300, 400, 500, 600]); env = Linen.kr(gate, 0.1, 1, 1, 2) * amp; sines = SinOsc.ar(freqs +.t [0, 0.5]).cubed.sum; // A mix of 4 oscillators Out.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 44,
+        "end": 256,
+        "content": "SynthDef(\\vartest, { |out, freq = 440, amp = 0.2, a = 0.01, r = 1| // the EnvGen with doneAction: Done.freeSelf frees the synth automatically when done Out.ar(out, SinOsc.ar(freq, 0, EnvGen.kr(Env.perc(a, r, amp)"
+      },
+      {
+        "language": "supercollider",
+        "start": 437,
+        "end": 452,
+        "content": "Synth(\\vartest)"
+      },
+      {
+        "language": "supercollider",
+        "start": 482,
+        "end": 504,
+        "content": "Synth('vartest.alpha')"
+      },
+      {
+        "language": "supercollider",
+        "start": 506,
+        "end": 527,
+        "content": "Synth('vartest.beta')"
+      },
+      {
+        "language": "supercollider",
+        "start": 529,
+        "end": 551,
+        "content": "Synth('vartest.gamma')"
+      },
+      {
+        "language": "supercollider",
+        "start": 575,
+        "end": 624,
+        "content": "Synth('vartest.alpha', [\\release, 3, \\freq, 660])"
+      },
+      {
+        "language": "supercollider",
+        "start": 746,
+        "end": 868,
+        "content": "SynthDef(\\arrayarg, { |out, amp = 0.1, gate = 1| var env, sines; var freqs = NamedControl.kr(\\freqs, [300, 400, 500, 600])"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Line",
+      "type": "classe",
+      "signature": "Line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mix",
+      "type": "classe",
+      "signature": "mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, SinOsc.ar(freq, 0, EnvGen.kr(Env.perc(a, r, amp)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(\\freqs, [300, 400, 500, 600])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "variants",
+      "type": "method",
+      "signature": "variants ( SynthDef(\\vartest, { |out, freq = 440, amp = 0.2, a = 0.01, r = 1| // the EnvGen with doneAction: Done.freeSelf frees the synth automatically when done Out.ar(out, SinOsc.ar(freq, 0, EnvGen.kr(Env.perc(a, r, amp)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\vartest)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\\arrayarg, { |out, amp = 0.1, gate = 1| var env, sines; var freqs = NamedControl.kr(\\freqs, [300, 400, 500, 600])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 23,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:49.452981"
+}

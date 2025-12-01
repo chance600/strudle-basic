@@ -1,0 +1,57 @@
+{
+  "chunk_id": "34fec33468191890bf4d47db9b1ec0db",
+  "content": "of the comb filterSpectral high pass filter​Made by Mads Kjeldgaard. * hbrick: floats from 0.0 to 1.0Spectral low pass filter​Made by Mads Kjeldgaard. * lbrick: floats from 0.0 to 1.0Distortion​Distort​Made by Ben Gold. A crunchy distortion with a lot of high harmonics.distort: distortion amountTriode​Made by Ben Gold. Triode-like distortion, uses only one parameter.triode: distortion amountShape​A type of amplifier:shape: values from 0 to 1cautionIt might get loudSquiz​Made by Calum Gunn. Reminiscent of some weird mixture of filter, ring-modulator and pitch-shifter. Try passing multiples of 2 to it - 2, 4, 8 etc. The SuperCollider manual defines Squiz as:A simplistic pitch-raising algorithm. It's not meant to sound natural; its sound is reminiscent of some weird mixture of filter, ring-modulator and pitch-shifter, depending on the input.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "mix",
+      "type": "classe",
+      "signature": "mix",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:49.353582"
+}

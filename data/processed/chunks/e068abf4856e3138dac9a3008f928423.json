@@ -1,0 +1,196 @@
+{
+  "chunk_id": "e068abf4856e3138dac9a3008f928423",
+  "content": "video synth basics | hydra video synth hydra video synth English 日本語 Portuguese | Português quick start learning getting started web editor video synth basics sources outputs transforms blending modulation settings & state external sources sequencing arrays arrow functions interactivity mouse audio midi extending extensions other libraries custom glsl developing & contributing editor developing hydra-synth backend server guides JavaScript for Hydra users Iteration & generative patches Updating frames & precise timing Textures [Hydra Book] Audio-reactivity explained Clicks & keys How to... Embed Hydra on your webpage Record Hydra's output Use Hydra without showing the code reference community blog contribute grants video synth basics Modularity Function glossary video synth basics # Modularity # Hydra is inspired by modular synthesis. Instead of connecting modules with cables you connect different kinds of JavaScript functions using dots and calls.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1810,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "source",
+      "signature": "source (such as osc()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "signature": "shape()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "noise",
+      "signature": "noise()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "signature": "color (such as .rotate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "kaleid",
+      "signature": "kaleid()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "signature": "pixelate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "signature": "out()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "signature": "rotate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "signature": "pixelate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "rotate",
+      "signature": ".rotate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "kaleid",
+      "signature": ".kaleid()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "signature": ".pixelate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "signature": ".out()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "signature": ".pixelate()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "record",
+    "oscillator",
+    "pixelate",
+    "clicks",
+    "book",
+    "embed",
+    "function",
+    "processor",
+    "diff",
+    "instead",
+    "image",
+    "noise",
+    "updating",
+    "output",
+    "june",
+    "javascript",
+    "modularity",
+    "iteration",
+    "kaleid"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:36.526202"
+}

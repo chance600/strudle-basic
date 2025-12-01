@@ -1,0 +1,571 @@
+{
+  "chunk_id": "8ff6b642109ebbc070cd177c3f5e5913",
+  "content": "'duration': 6.12}, {'text': 'generate different visuals I hope you', 'start': 307.59, 'duration': 5.05}, {'text': \"enjoyed the video and hopefully I'll see\", 'start': 310.63, 'duration': 3.57}, {'text': 'you at the next one where I explain a', 'start': 312.64, 'duration': 3.45}, {'text': 'little bit more about other sources you', 'start': 314.2, 'duration': 7.28}, {'text': 'can use and adjust alright see you later', 'start': 316.09, 'duration': 5.39}]}",
+  "content_type": "text",
+  "source_type": "youtube",
+  "source_file": "data/raw/youtube/FKBY6RctMPA_1762197699.json",
+  "metadata": {
+    "original_data": {
+      "video_id": "FKBY6RctMPA",
+      "url": "https://www.youtube.com/watch?v=FKBY6RctMPA",
+      "timestamp": 1762197699,
+      "language": "en",
+      "segments": [
+        {
+          "text": "[Music]",
+          "start": 0.0,
+          "duration": 6.0
+        },
+        {
+          "text": "hi guys welcome to sins and things and",
+          "start": 2.959,
+          "duration": 4.42
+        },
+        {
+          "text": "today we're going to talk about the",
+          "start": 6.0,
+          "duration": 3.929
+        },
+        {
+          "text": "Hydra editor the Hydra editor is a",
+          "start": 7.379,
+          "duration": 5.64
+        },
+        {
+          "text": "JavaScript based video synthesizer coded",
+          "start": 9.929,
+          "duration": 6.36
+        },
+        {
+          "text": "and designed by Olivia Jack is actually",
+          "start": 13.019,
+          "duration": 5.461
+        },
+        {
+          "text": "a really cool way to experiment with",
+          "start": 16.289,
+          "duration": 5.671
+        },
+        {
+          "text": "visual synthesizers this way and it's",
+          "start": 18.48,
+          "duration": 5.49
+        },
+        {
+          "text": "rather easy as well even though you have",
+          "start": 21.96,
+          "duration": 4.979
+        },
+        {
+          "text": "no experiencing code it would be great",
+          "start": 23.97,
+          "duration": 4.469
+        },
+        {
+          "text": "if you already have a certain knowledge",
+          "start": 26.939,
+          "duration": 4.981
+        },
+        {
+          "text": "of modular synthesis as it really has",
+          "start": 28.439,
+          "duration": 6.39
+        },
+        {
+          "text": "the same kind of approach to it but you",
+          "start": 31.92,
+          "duration": 5.61
+        },
+        {
+          "text": "can also just force your way through it",
+          "start": 34.829,
+          "duration": 4.771
+        },
+        {
+          "text": "and learn it the art way hardcore",
+          "start": 37.53,
+          "duration": 4.07
+        },
+        {
+          "text": "whatever floats your boat of course",
+          "start": 39.6,
+          "duration": 5.61
+        },
+        {
+          "text": "alright so let's just jump right in go",
+          "start": 41.6,
+          "duration": 6.76
+        },
+        {
+          "text": "to Hydra - editor dot clicked up me and",
+          "start": 45.21,
+          "duration": 7.2
+        },
+        {
+          "text": "you'll be welcomed by this webpage which",
+          "start": 48.36,
+          "duration": 5.76
+        },
+        {
+          "text": "immediately brings you to the video",
+          "start": 52.41,
+          "duration": 4.26
+        },
+        {
+          "text": "synthesizer you can welcome by this",
+          "start": 54.12,
+          "duration": 5.7
+        },
+        {
+          "text": "window about how the video synthesizer",
+          "start": 56.67,
+          "duration": 6.959
+        },
+        {
+          "text": "works and the features of it as you can",
+          "start": 59.82,
+          "duration": 5.97
+        },
+        {
+          "text": "see you can go to the documentation on",
+          "start": 63.629,
+          "duration": 6.181
+        },
+        {
+          "text": "get up and find all the specifics of",
+          "start": 65.79,
+          "duration": 7.649
+        },
+        {
+          "text": "features and such and also a special",
+          "start": 69.81,
+          "duration": 4.89
+        },
+        {
+          "text": "thanks to the community and all the",
+          "start": 73.439,
+          "duration": 4.051
+        },
+        {
+          "text": "contributors but let's not focus on that",
+          "start": 74.7,
+          "duration": 5.73
+        },
+        {
+          "text": "for now as you can see to get started",
+          "start": 77.49,
+          "duration": 5.43
+        },
+        {
+          "text": "close the window chase some numbers and",
+          "start": 80.43,
+          "duration": 5.24
+        },
+        {
+          "text": "type ctrl Shift + Enter",
+          "start": 82.92,
+          "duration": 5.97
+        },
+        {
+          "text": "so let's do that right way close the",
+          "start": 85.67,
+          "duration": 5.12
+        },
+        {
+          "text": "window",
+          "start": 88.89,
+          "duration": 4.81
+        },
+        {
+          "text": "and here is a bit of code which is",
+          "start": 90.79,
+          "duration": 5.88
+        },
+        {
+          "text": "written by Olivia Jack actually I read",
+          "start": 93.7,
+          "duration": 5.7
+        },
+        {
+          "text": "our minimal bit of code for very",
+          "start": 96.67,
+          "duration": 5.61
+        },
+        {
+          "text": "expressive bit of visuals alright so",
+          "start": 99.4,
+          "duration": 5.13
+        },
+        {
+          "text": "this just changed some numbers and see",
+          "start": 102.28,
+          "duration": 7.129
+        },
+        {
+          "text": "what happens so the",
+          "start": 104.53,
+          "duration": 8.119
+        },
+        {
+          "text": "there you go got rid of zero and the",
+          "start": 109.409,
+          "duration": 4.77
+        },
+        {
+          "text": "visuals changed quite a bit",
+          "start": 112.649,
+          "duration": 4.5
+        },
+        {
+          "text": "well obviously it stops at the point",
+          "start": 114.179,
+          "duration": 4.741
+        },
+        {
+          "text": "where you can't really add numbers",
+          "start": 117.149,
+          "duration": 4.021
+        },
+        {
+          "text": "anymore or the certain numbers you add",
+          "start": 118.92,
+          "duration": 5.1
+        },
+        {
+          "text": "or delete don't have any effect or you",
+          "start": 121.17,
+          "duration": 5.97
+        },
+        {
+          "text": "really want to make the visuals more",
+          "start": 124.02,
+          "duration": 5.909
+        },
+        {
+          "text": "different than you actually can do and",
+          "start": 127.14,
+          "duration": 6.54
+        },
+        {
+          "text": "that way you need to add code instead of",
+          "start": 129.929,
+          "duration": 6.06
+        },
+        {
+          "text": "editing the bit of code that's already",
+          "start": 133.68,
+          "duration": 4.83
+        },
+        {
+          "text": "here and that's what I want to explain a",
+          "start": 135.989,
+          "duration": 5.761
+        },
+        {
+          "text": "bit more about I want to emphasize I am",
+          "start": 138.51,
+          "duration": 6.119
+        },
+        {
+          "text": "NOT a coder but I did got quite the hang",
+          "start": 141.75,
+          "duration": 6.209
+        },
+        {
+          "text": "of it quite easily by reading the",
+          "start": 144.629,
+          "duration": 6.661
+        },
+        {
+          "text": "documentation the only downside of the",
+          "start": 147.959,
+          "duration": 5.431
+        },
+        {
+          "text": "documentation is it's rather minimal I",
+          "start": 151.29,
+          "duration": 4.41
+        },
+        {
+          "text": "thought it could use a little bit of",
+          "start": 153.39,
+          "duration": 6.09
+        },
+        {
+          "text": "extra context so you really understand",
+          "start": 155.7,
+          "duration": 6.899
+        },
+        {
+          "text": "of what you're doing and manipulating",
+          "start": 159.48,
+          "duration": 5.46
+        },
+        {
+          "text": "when you've done fooling around with the",
+          "start": 162.599,
+          "duration": 4.621
+        },
+        {
+          "text": "code of somebody else and ready to write",
+          "start": 164.94,
+          "duration": 3.12
+        },
+        {
+          "text": "your own stuff",
+          "start": 167.22,
+          "duration": 3.599
+        },
+        {
+          "text": "just press the waste bin icon and bam",
+          "start": 168.06,
+          "duration": 5.85
+        },
+        {
+          "text": "the clean Hydra editor well not",
+          "start": 170.819,
+          "duration": 5.25
+        },
+        {
+          "text": "completely clean as it shows you how to",
+          "start": 173.91,
+          "duration": 4.949
+        },
+        {
+          "text": "write a bit of code to create an",
+          "start": 176.069,
+          "duration": 6.091
+        },
+        {
+          "text": "oscillator so we'll just write out the",
+          "start": 178.859,
+          "duration": 5.541
+        },
+        {
+          "text": "code",
+          "start": 182.16,
+          "duration": 2.24
+        },
+        {
+          "text": "and press ctrl shift enter",
+          "start": 185.69,
+          "duration": 3.95
+        },
+        {
+          "text": "you've created your first oscillator",
+          "start": 190.45,
+          "duration": 4.04
+        },
+        {
+          "text": "so later has a couple of variables",
+          "start": 195.7,
+          "duration": 4.92
+        },
+        {
+          "text": "actually it has three parameters which",
+          "start": 197.98,
+          "duration": 5.97
+        },
+        {
+          "text": "you can change to change the oscillator",
+          "start": 200.62,
+          "duration": 6.42
+        },
+        {
+          "text": "itself the three parameters or variables",
+          "start": 203.95,
+          "duration": 7.19
+        },
+        {
+          "text": "you can change our actually frequency",
+          "start": 207.04,
+          "duration": 9.57
+        },
+        {
+          "text": "syncing and offset so basically our bit",
+          "start": 211.14,
+          "duration": 8.89
+        },
+        {
+          "text": "of codes looked like this if there's no",
+          "start": 216.61,
+          "duration": 7.14
+        },
+        {
+          "text": "value in between the brackets it will",
+          "start": 220.03,
+          "duration": 6.36
+        },
+        {
+          "text": "use its default values and the default",
+          "start": 223.75,
+          "duration": 7.23
+        },
+        {
+          "text": "values are actually 60 Earth's where the",
+          "start": 226.39,
+          "duration": 7.28
+        },
+        {
+          "text": "frequency",
+          "start": 230.98,
+          "duration": 2.69
+        },
+        {
+          "text": "0.14 sinking",
+          "start": 234.93,
+          "duration": 9.27
+        },
+        {
+          "text": "and 0.20 for the offset let's put a dash",
+          "start": 238.59,
+          "duration": 10.74
+        },
+        {
+          "text": "in there just for clarity alright so",
+          "start": 244.2,
+          "duration": 7.35
+        },
+        {
+          "text": "basically with this explanation you can",
+          "start": 249.33,
+          "duration": 4.92
+        },
+        {
+          "text": "already adjust the oscillator quite a",
+          "start": 251.55,
+          "duration": 5.49
+        },
+        {
+          "text": "bit so let's say instead of the default",
+          "start": 254.25,
+          "duration": 4.799
+        },
+        {
+          "text": "settings we want to change the frequency",
+          "start": 257.04,
+          "duration": 6.78
+        },
+        {
+          "text": "to let's say 30 now we press control",
+          "start": 259.049,
+          "duration": 7.461
+        },
+        {
+          "text": "shift enter and there you go by",
+          "start": 263.82,
+          "duration": 6.15
+        },
+        {
+          "text": "adjusting the value within the brackets",
+          "start": 266.51,
+          "duration": 5.77
+        },
+        {
+          "text": "the hydro editor will know you will try",
+          "start": 269.97,
+          "duration": 5.82
+        },
+        {
+          "text": "to adjust the frequency the difference",
+          "start": 272.28,
+          "duration": 5.609
+        },
+        {
+          "text": "between the parameters will dehydrate",
+          "start": 275.79,
+          "duration": 6.3
+        },
+        {
+          "text": "eterno due to the come us let's say we",
+          "start": 277.889,
+          "duration": 9.491
+        },
+        {
+          "text": "want to change the sink to a 0.5",
+          "start": 282.09,
+          "duration": 8.08
+        },
+        {
+          "text": "and there you go the sinking goes up now",
+          "start": 287.38,
+          "duration": 5.19
+        },
+        {
+          "text": "let's say we want to change the offset",
+          "start": 290.17,
+          "duration": 5.79
+        },
+        {
+          "text": "as well we use comma and put in a new",
+          "start": 292.57,
+          "duration": 5.27
+        },
+        {
+          "text": "value there you go",
+          "start": 295.96,
+          "duration": 4.14
+        },
+        {
+          "text": "alright so let's make that a little bit",
+          "start": 297.84,
+          "duration": 6.67
+        },
+        {
+          "text": "more extreme and this way you can keep",
+          "start": 300.1,
+          "duration": 7.49
+        },
+        {
+          "text": "on changing these three parameters to",
+          "start": 304.51,
+          "duration": 6.12
+        },
+        {
+          "text": "generate different visuals I hope you",
+          "start": 307.59,
+          "duration": 5.05
+        },
+        {
+          "text": "enjoyed the video and hopefully I'll see",
+          "start": 310.63,
+          "duration": 3.57
+        },
+        {
+          "text": "you at the next one where I explain a",
+          "start": 312.64,
+          "duration": 3.45
+        },
+        {
+          "text": "little bit more about other sources you",
+          "start": 314.2,
+          "duration": 7.28
+        },
+        {
+          "text": "can use and adjust alright see you later",
+          "start": 316.09,
+          "duration": 5.39
+        }
+      ]
+    },
+    "file_size": 9129,
+    "code_blocks": 0,
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "javascript",
+    "music",
+    "approach",
+    "explanation",
+    "hydra",
+    "olivia",
+    "jack",
+    "earth",
+    "enter",
+    "shift"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 11,
+  "processing_timestamp": "2025-11-03T23:16:33.386792"
+}

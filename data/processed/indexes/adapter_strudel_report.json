@@ -1,0 +1,11 @@
+{
+  "input_path": "/Users/alec/VS/music-projects/strudle-basic/data/raw/strudel_docs/doc_127.txt",
+  "input_chars": 1521,
+  "snippet_chars": 382,
+  "snippet_present": true,
+  "harness_path": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/strudel_adapter_harness.html",
+  "screenshot_path": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/strudel_adapter_output.png",
+  "playwright_found": true,
+  "success": true,
+  "duration_ms": 24681
+}

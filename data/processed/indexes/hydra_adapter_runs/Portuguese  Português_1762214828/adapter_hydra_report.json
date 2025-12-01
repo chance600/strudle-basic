@@ -1,0 +1,9 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/Portuguese  Portugu\u00eas_1762214828.html",
+  "mode": "render",
+  "input_chars": 10637,
+  "snippet_chars": 0,
+  "snippet_present": false,
+  "success": false,
+  "stderr": "No hydra code snippet found in input file"
+}

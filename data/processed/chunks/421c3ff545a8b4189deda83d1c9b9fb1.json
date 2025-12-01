@@ -1,0 +1,248 @@
+{
+  "chunk_id": "421c3ff545a8b4189deda83d1c9b9fb1",
+  "content": "hh*3>\" ) . color ( '#00B8D4' ) , \"<g4 c5 a4 [ab4 <eb5 f5>]>\" . scale ( scales ) . struct ( \"x*8\" ) . scaleTranspose ( \"0 [-5,-2] -7 [-9,-2]\" ) . legato ( .3 ) . slow ( 2 ) . note ( ) . s ( 'rhodes' ) . clip ( 1 ) . room ( .5 ) . delay ( .3 ) . delayfeedback ( .4 ) . delaytime ( 1 / 12 ) . gain ( .5 ) . color ( '#7ED321' ) , \"<c2 c3 f2 [[F2 C2] db2]>\" . legato ( \"<1@3 [.3 1]>\" ) . slow ( 2 ) . superimpose ( x => x . add ( .02 ) ) . note ( ) . gain ( .3 ) . s ( 'sawtooth' ) . cutoff ( 600 ) . color ( '#F8E71C' ) , ) . fast ( 3 / 2 ) //.pianoroll({fold:1}) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial .",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_139.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 2220,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 174,
+        "end": 182,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 185,
+        "end": 199,
+        "content": "s ( 'rhodes' )"
+      },
+      {
+        "language": "javascript",
+        "start": 229,
+        "end": 241,
+        "content": "delay ( .3 )"
+      },
+      {
+        "language": "javascript",
+        "start": 290,
+        "end": 301,
+        "content": "gain ( .5 )"
+      },
+      {
+        "language": "javascript",
+        "start": 435,
+        "end": 443,
+        "content": "note ( )"
+      },
+      {
+        "language": "javascript",
+        "start": 446,
+        "end": 457,
+        "content": "gain ( .3 )"
+      },
+      {
+        "language": "javascript",
+        "start": 460,
+        "end": 476,
+        "content": "s ( 'sawtooth' )"
+      },
+      {
+        "language": "javascript",
+        "start": 161,
+        "end": 171,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 383,
+        "end": 393,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 522,
+        "end": 536,
+        "content": "fast ( 3 / 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 63,
+        "end": 79,
+        "content": "scale ( scales )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "pianoroll",
+      "type": "function",
+      "signature": ".pianoroll({fold:1})",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": "scale ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scaleTranspose",
+      "type": "function",
+      "signature": "scaleTranspose ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "legato",
+      "type": "function",
+      "signature": "legato ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": "note ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "clip",
+      "type": "function",
+      "signature": "clip ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "room",
+      "type": "function",
+      "signature": "room ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "function",
+      "signature": "delay ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delayfeedback",
+      "type": "function",
+      "signature": "delayfeedback ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "type": "function",
+      "signature": "gain ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "superimpose",
+      "type": "function",
+      "signature": "superimpose ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "function",
+      "signature": "add ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "cutoff",
+      "type": "function",
+      "signature": "cutoff ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "color",
+      "type": "function",
+      "signature": "color ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "function",
+      "signature": "fast ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "type": "operator",
+      "signature": "delay",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "type": "operator",
+      "signature": "gain",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "operator",
+      "signature": "fast",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "scale",
+    "roos",
+    "stack",
+    "note",
+    "javascript",
+    "fast",
+    "sample",
+    "cat",
+    "felix",
+    "delay",
+    "slow",
+    "repl",
+    "gain",
+    "also",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:49.308267"
+}

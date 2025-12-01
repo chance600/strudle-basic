@@ -1,0 +1,212 @@
+{
+  "chunk_id": "92dbe9d580f7482aaff16a4ade2d22e7",
+  "content": "he SynthDef \"default\" x = Synth.new(\"default\"); s.queryAllNodes; // note the default group (ID 1) x.free; // Using an arrayed control // run this block first to make the SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1))); }).add; ) // then this a short while later x = Synth(\"help-synth\", [freq: [500, 501, 510]]); x = Synth(\"help-synth\", [freq: [500, 501, 510]]); x.set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1); x.set(\\freq, [3] * 400 + [1, 2, 3], \\out, 1); x.free; ⧉✔ Synth.newPaused(defName, args, target, addAction: 'addToHead') As new above, but creates a node which is paused. This can be started by calling run on it.s.boot; x = Synth.newPaused(\"default\"); s.queryAllNodes; // see I'm here x.run; // true is the default x.run(false); // pause me again x.free; ⧉✔ Synth.grain(defName, args, target, addAction: 'addToHead') A convenience method which will create a synth node with an node ID of -1.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 170,
+        "end": 280,
+        "content": "SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 331,
+        "end": 375,
+        "content": "Synth(\"help-synth\", [freq: [500, 501, 510]])"
+      },
+      {
+        "language": "supercollider",
+        "start": 381,
+        "end": 425,
+        "content": "Synth(\"help-synth\", [freq: [500, 501, 510]])"
+      },
+      {
+        "language": "supercollider",
+        "start": 253,
+        "end": 280,
+        "content": "Mix(SinOsc.ar(freq, 0, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 845,
+        "end": 894,
+        "content": "in(defName, args, target, addAction: 'addToHead')"
+      },
+      {
+        "language": "supercollider",
+        "start": 429,
+        "end": 477,
+        "content": "set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 481,
+        "end": 523,
+        "content": "set(\\freq, [3] * 400 + [1, 2, 3], \\out, 1)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Mix",
+      "type": "classe",
+      "signature": "Mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(\"default\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, Mix(SinOsc.ar(freq, 0, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newPaused",
+      "type": "method",
+      "signature": ".newPaused(defName, args, target, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "run",
+      "type": "method",
+      "signature": ".run(false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "grain",
+      "type": "method",
+      "signature": ".grain(defName, args, target, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "method",
+      "signature": "group (ID 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\"help-synth\", [freq: [500, 501, 510]])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.384168"
+}

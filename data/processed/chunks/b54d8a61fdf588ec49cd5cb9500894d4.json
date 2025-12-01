@@ -1,0 +1,162 @@
+{
+  "chunk_id": "b54d8a61fdf588ec49cd5cb9500894d4",
+  "content": "ce It is only necessary to call this once p5 = new P5() // {width: window.innerWidth, height:window.innerHeight, mode: 'P2D'} // draw a rectangle at point 300, 100 p5.rect(300, 100, 100, 100) // Note that P5 runs in instance mode, so all functions need to start with the variable where P5 was initialized (in this case p5) // reference for P5: https://P5js.org/reference/ // explanation of instance mode: https://github.com/processing/P5.js/wiki/Global-and-instance-mode // When live coding, the \"setup()\" function of P5.js has basically no use; anything that you would have called in setup you can just call outside of any function. p5.clear() for(var i = 0; i < 100; i++){ p5.fill(i*10, i%30, 255) p5.rect(i*20, 200, 10,200) } // To live code animations, you can redefine the draw function of P5 as follows: // (a rectangle that follows the mouse) p5.draw = () => { p5.fill(p5.mouseX/5, p5.mouseY/5, 255, 100) p5.rect(p5.mouseX, p5.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 17
+  },
+  "functions": [
+    {
+      "name": "draw",
+      "type": "function",
+      "signature": "draw = () =>",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "P5",
+      "type": "function",
+      "signature": "P5()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "function",
+      "signature": "rect(300, 100, 100, 100)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "initialized",
+      "type": "function",
+      "signature": "initialized (in this case p5)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "setup",
+      "type": "function",
+      "signature": "setup()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "clear",
+      "type": "function",
+      "signature": "clear()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "for",
+      "type": "function",
+      "signature": "for(var i = 0; i < 100; i++)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "function",
+      "signature": "fill(i*10, i%30, 255)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mouse",
+      "type": "operator",
+      "signature": "mouse",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "method",
+      "signature": ".rect(300, 100, 100, 100)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "clear",
+      "type": "method",
+      "signature": ".clear()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": ".fill(i*10, i%30, 255)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "tan",
+      "type": "shader",
+      "signature": "tan",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.205986"
+}

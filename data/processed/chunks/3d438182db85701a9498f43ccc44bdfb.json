@@ -1,0 +1,140 @@
+{
+  "chunk_id": "3d438182db85701a9498f43ccc44bdfb",
+  "content": "SynthDesc.mdPlugin will be preferred. The file extension identifies the format.Metadata Examples s.boot; d = SynthDef(\\mdDemo, { |out, freq, cutoff, volume, gate = 1| var sig = LPF.ar(Saw.ar(freq, volume), cutoff), env = EnvGen.kr(Env.adsr, gate, doneAction: Done.freeSelf); Out.ar(out, (sig * env) ! 2) }).add; SynthDescLib.global[\\mdDemo].makeWindow; // Note in the resulting window that Freq has a slider, but Cutoff and Volume do not. // This is because there are no global specs for the argument names 'cutoff' and 'volume'. // Same SynthDef, but adding metadata // \\freq and \\amp exist in the global ControlSpec collection -- Spec.specs // They are converted to real ControlSpecs using .asSpec d = SynthDef(\\mdDemo, { |out, freq, cutoff, volume, gate = 1| var sig = LPF.ar(Saw.ar(freq, volume), cutoff), env = EnvGen.kr(Env.adsr, gate, doneAction: Done.freeSelf); Out.ar(out, (sig * env) ! 2) }, metadata: (specs: (cutoff: \\freq, volume: \\amp))).add; SynthDescLib.global[\\mdDemo].",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 109,
+        "end": 204,
+        "content": "SynthDef(\\mdDemo, { |out, freq, cutoff, volume, gate = 1| var sig = LPF.ar(Saw.ar(freq, volume)"
+      },
+      {
+        "language": "supercollider",
+        "start": 704,
+        "end": 799,
+        "content": "SynthDef(\\mdDemo, { |out, freq, cutoff, volume, gate = 1| var sig = LPF.ar(Saw.ar(freq, volume)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Saw",
+      "type": "classe",
+      "signature": "Saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(Saw.ar(freq, volume)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(Env.adsr, gate, doneAction: Done.freeSelf)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\\mdDemo, { |out, freq, cutoff, volume, gate = 1| var sig = LPF.ar(Saw.ar(freq, volume)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 10,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:48.528067"
+}

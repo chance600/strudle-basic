@@ -1,0 +1,57 @@
+{
+  "chunk_id": "ff3a4af2ff6e2268d259d925a5c9c711",
+  "content": "gl🌍 Artur Cabral 🌍 Rangga Purnama Aji🌍 Jack Armitage💻 Guy John💻 Christopher Beacham💻 Sam Thursfield💻 Dmitriy Khvatov💻 Yancy Way💻 tpltnt💻 Andrew Kowalczyk💻 ethancrawford💻 Hamilton Ulmer💻 Josh Morrow💻 Nobel Yoo💻 Pablito Labarta💻 Paul W. Rankin💻 Timo Hoogland💻 Ramil Iksanov💻 J. Francisco Raposeiras💻 Lars Fabian Tuchel💻 oscons💻 Richard Nias💻 Luis Aguirre💻 Damián Silvani💻 m. interrupt💻 Ámbar Tenorio-Fornés💻 🤔 June 10, 2025 Edit this page",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/main_1762214828.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 3097,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "dmitriy",
+    "this",
+    "olivia",
+    "tone",
+    "labarta",
+    "iksanov",
+    "iteration",
+    "silvani",
+    "add",
+    "hydra",
+    "aguirre",
+    "artur",
+    "francisco",
+    "morrow",
+    "john",
+    "jack",
+    "webgl",
+    "lane",
+    "hieda",
+    "thursfield"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 4,
+  "processing_timestamp": "2025-11-09T17:54:48.421954"
+}

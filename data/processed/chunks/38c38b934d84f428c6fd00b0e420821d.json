@@ -1,0 +1,64 @@
+{
+  "chunk_id": "38c38b934d84f428c6fd00b0e420821d",
+  "content": ".g. 1.5) will cut the sound off laterFilters​DJ Filter​Made by Alex McLean. A fun classic DJ Filter. Low pass filter for the first half of the range, high pass for the rest:djf: 0 to 1Lowpass filter​cutoff / lpf: cutoff amount in hertzresonance / lpq: from 0 to 1cautionBe gentle with the resonance amountHighpass filter​hcutoff / hpf: cutoff amount in hertzhresonance / hpq: resonanceBandpass filter​bandf / bpf: center frequency in hertzbandq / bpq: resonanceVowel​Formant filter to make things sound like vowels. You can use a e i o u. Use a rest ~ or consonant p to override the effect:vowel: choose a vowel or a pattern of vowelsd1 $ s \"gtr*5\" #vowel \"a e i o u\"d1 $ s \"gtr*7\" #vowel \"p p a e i o ~\"Spectral comb filter​Made by Mads Kjeldgaard. Number of teeth and width of the comb are all controlled using one floating point number:comb: number of teeths and width of the comb filterSpectral high pass filter​Made by Mads Kjeldgaard. * hbrick: floats from 0.0 to 1.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "bpf",
+      "type": "classe",
+      "signature": "bpf",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Formant",
+      "type": "classe",
+      "signature": "Formant",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:48.272204"
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "54bd483a0cc4adb49c0dfe02fec49e05",
+  "content": "{'url': 'https://doc.sccode.org/Guides/Intro-to-Objects.html', 'timestamp': 1762228654, 'hash': 'd658d1eb61623c72', 'content_type': 'supercollider', 'identifier': 'Guides_Intro-to-Objects', 'doc_type': 'supercollider_reference', 'path': 'Guides/Intro-to-Objects.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Guides_Intro-to-Objects_1762228654.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Guides/Intro-to-Objects.html",
+      "timestamp": 1762228654,
+      "hash": "d658d1eb61623c72",
+      "content_type": "supercollider",
+      "identifier": "Guides_Intro-to-Objects",
+      "doc_type": "supercollider_reference",
+      "path": "Guides/Intro-to-Objects.html",
+      "suite": "supercollider"
+    },
+    "file_size": 294,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "objects",
+    "guides",
+    "intro"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.990248"
+}

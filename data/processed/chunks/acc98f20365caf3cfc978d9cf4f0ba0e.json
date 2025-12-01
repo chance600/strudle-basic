@@ -1,0 +1,106 @@
+{
+  "chunk_id": "acc98f20365caf3cfc978d9cf4f0ba0e",
+  "content": ": 'global', keepDef: true) .available .available = value .build(ugenGraphFunc, rates, prependArgs) .buildControls .buildForProxy From extension in /usr/local/share/SuperCollider/SCClassLibrary/JITLib/ProxySpace/wrapForNodeProxy.sc .buildUgenGraph(func, rates, prependArgs) .canFreeSynth From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Audio/canFreeSynth.sc .canReleaseSynth From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Audio/canFreeSynth.sc .children .children = value .cleanupTopoSort .collectConstants .constantSet .constantSet = value .constants .constants = value .controlIndex .controlIndex = value .controlNames .controlNames = value .controls .controls = value .desc .desc = value .doSend(server, completionMsg) .dumpUGens .findSpecFor(controlName) .finishBuild .hasGateControl From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Audio/canFreeSynth.sc .indexUGens .initBuild .initTopoSort .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "pDef",
+      "type": "classe",
+      "signature": "pDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "build",
+      "type": "method",
+      "signature": ".build(ugenGraphFunc, rates, prependArgs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buildUgenGraph",
+      "type": "method",
+      "signature": ".buildUgenGraph(func, rates, prependArgs)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "doSend",
+      "type": "method",
+      "signature": ".doSend(server, completionMsg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "findSpecFor",
+      "type": "method",
+      "signature": ".findSpecFor(controlName)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 18,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.241980"
+}

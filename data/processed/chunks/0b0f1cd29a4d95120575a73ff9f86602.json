@@ -1,0 +1,176 @@
+{
+  "chunk_id": "0b0f1cd29a4d95120575a73ff9f86602",
+  "content": "addAction: 'addToHead') A convenience method which compiles the def and sends it to target's server. When this asynchronous command is completed, it creates one synth from this definition, using the argument values specified in the Array args. For a list of valid addActions see Synth. The default is \\addToHead.Returns: a corresponding Synth object.Inherited instance methods Undocumented instance methods .addAr(name, values) .addConstant(value) .addControlName(cn) .addControlsFromArgsOfFunc(func, rates, skipArgs: 0) .addCopiesIfNeeded .addIr(name, values) .addKr(name, values, lags) .addNonControl(name, values) .addTr(name, values) .addUGen(ugen) .asBytes .asDefName From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asDefName.sc .asSynthDef From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asDefName.sc .asSynthDesc(libname: 'global', keepDef: true) .available .available = value .build(ugenGraphFunc, rates, prependArgs) .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 19
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pDef",
+      "type": "classe",
+      "signature": "pDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addAr",
+      "type": "method",
+      "signature": ".addAr(name, values)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addConstant",
+      "type": "method",
+      "signature": ".addConstant(value)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addControlName",
+      "type": "method",
+      "signature": ".addControlName(cn)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addControlsFromArgsOfFunc",
+      "type": "method",
+      "signature": ".addControlsFromArgsOfFunc(func, rates, skipArgs: 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addIr",
+      "type": "method",
+      "signature": ".addIr(name, values)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addKr",
+      "type": "method",
+      "signature": ".addKr(name, values, lags)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addNonControl",
+      "type": "method",
+      "signature": ".addNonControl(name, values)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addTr",
+      "type": "method",
+      "signature": ".addTr(name, values)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addUGen",
+      "type": "method",
+      "signature": ".addUGen(ugen)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "asSynthDesc",
+      "type": "method",
+      "signature": ".asSynthDesc(libname: 'global', keepDef: true)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "build",
+      "type": "method",
+      "signature": ".build(ugenGraphFunc, rates, prependArgs)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 17,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:48.979951"
+}

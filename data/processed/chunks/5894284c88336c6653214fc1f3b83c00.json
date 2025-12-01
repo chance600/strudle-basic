@@ -1,0 +1,119 @@
+{
+  "chunk_id": "5894284c88336c6653214fc1f3b83c00",
+  "content": "web editor | hydra video synth hydra video synth English 日本語 Portuguese | Português quick start learning getting started web editor video synth basics sources outputs transforms blending modulation settings & state external sources sequencing arrays arrow functions interactivity mouse audio midi extending extensions other libraries custom glsl developing & contributing editor developing hydra-synth backend server guides JavaScript for Hydra users Iteration & generative patches Updating frames & precise timing Textures [Hydra Book] Audio-reactivity explained Clicks & keys How to... Embed Hydra on your webpage Record Hydra's output Use Hydra without showing the code reference community blog contribute grants web editor Keyboard shortcuts Toolbar Save your sketches As a link On the internet Share hiding code by default What is an error? What is a comment? web editor # Basic usage of the browser editor at hydra.ojack.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 3870,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "Mastodon",
+      "signature": "Mastodon (not available right now, but you can still store sketches)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "page",
+      "signature": "page (same as typing *ctrl+shift+enter)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "signature": "osc(10, 0.1, 1.2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "modulateScale",
+      "signature": "modulateScale(noise(3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "signature": "out()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "modulateScale",
+      "signature": ".modulateScale(noise(3)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "signature": ".out()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "hydra",
+      "source_type": "hydra",
+      "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "something",
+    "modulate",
+    "record",
+    "note",
+    "fuego",
+    "clicks",
+    "book",
+    "embed",
+    "shares",
+    "example",
+    "loads",
+    "this",
+    "prettier",
+    "scale",
+    "noise",
+    "updating",
+    "output",
+    "ctrl",
+    "hello"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 5,
+  "processing_timestamp": "2025-11-09T17:54:37.376513"
+}

@@ -1,0 +1,148 @@
+{
+  "chunk_id": "9fd04b97ffad6bf0466563680a944753",
+  "content": "file (```File>Open startup file```) and add: ```load(\"... path to your tidal startup file ...\")```. This path you can get by dropping the file onto the text editor. ## Options on startup - `numChannels` can be set to anything your soundcard supports - for server options, see `ServerOptions` helpfile: http://doc.sccode.org/Classes/ServerOptions.html ## Options on-the-fly - add sound files. `~dirt.loadSoundFiles(\"path/to/my/samples/*\")` You can drag and drop folders into the editor and add a wildcard (*) after˘ it. - you can pass the udp port on which superdirt is listenting and the output channel offsets: `~dirt.start(port, channels)` - new orbits can be created on the fly (e.g. `~dirt.makeBusses([0, 0, 0])`). - add or edit SynthDef files to add your own synthesis methods to be called from tidal: https://github.com/musikinformatik/SuperDirt/blob/master/synths/default-synths.scd - you can live rewrite the core synths (but take care not to break them ...): https://github.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/readme_1762228647_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4496,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFiles",
+      "type": "method",
+      "signature": ".loadSoundFiles(\"path/to/my/samples/*\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "start",
+      "type": "method",
+      "signature": ".start(port, channels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeBusses",
+      "type": "method",
+      "signature": ".makeBusses([0, 0, 0])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "file",
+      "type": "method",
+      "signature": "file (```File>Open startup file```)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "load",
+      "type": "method",
+      "signature": "load(\"... path to your tidal startup file ...\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wildcard",
+      "type": "method",
+      "signature": "wildcard (*)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fly",
+      "type": "method",
+      "signature": "fly (e.g. `~dirt.makeBusses([0, 0, 0])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synths",
+      "type": "method",
+      "signature": "synths (but take care not to break them ...)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "simple",
+    "purpose",
+    "automatic",
+    "note",
+    "sound",
+    "classes",
+    "free",
+    "extensions",
+    "synthdef",
+    "synth",
+    "requirements",
+    "dirtsamples",
+    "this",
+    "superdirt",
+    "supercollider",
+    "fitness",
+    "alex",
+    "foundation",
+    "public",
+    "warranty"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.231604"
+}

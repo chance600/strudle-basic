@@ -1,0 +1,50 @@
+{
+  "chunk_id": "632de1e7aeb02c3ab737910eeb25b984",
+  "content": "0\" viewBox=\"0 0 40 40\" class=\"iconEdit_Z9Sw\" aria-hidden=\"true\"><g><path d=\"m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z\"></path></g></svg>Edit this page</a></div><div class=\"col lastUpdated_vwxv\"><span class=\"theme-last-updated\">Last updated<!-- --> on <b><time datetime=\"2025-10-25T00:46:23.000Z\">Oct 25, 2025</time></b></span></div></div></footer></article><nav class=\"pagination-nav docusaurus-mt-lg\" aria-label=\"Docs pages navigation\"><a class=\"pagination-nav__link pagination-nav__link--prev\" href=\"/docs/reference/oscillators\"><div class=\"pagination-nav__sublabel\">Previous</div><div class=\"pagination-nav__label\">Oscillators</div></a><a class=\"pagination-nav__link pagination-nav__link--next\" href=\"/docs/reference/audio_effects\"><div class=\"pagination-nav__sublabel\">Next</div><div class=\"pagination-nav__label\">Audio effects</div></a></nav></div></div><div class=\"col col--3\"><div",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 62,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.119597"
+}

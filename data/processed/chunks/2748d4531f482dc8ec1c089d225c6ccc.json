@@ -1,0 +1,85 @@
+{
+  "chunk_id": "2748d4531f482dc8ec1c089d225c6ccc",
+  "content": "Server Command Reference | SuperCollider 3.14.0 Help Server Command Reference: Filter: Top-Level Commands /quit /notify /status /cmd /dumpOSC /sync /clearSched /error /version /rtMemoryStatus Synth Definition Commands /d_recv /d_load /d_loadDir /d_free Node Commands /n_free /n_run /n_set /n_setn /n_fill /n_map /n_mapn /n_mapa /n_mapan /n_before /n_after /n_query /n_trace /n_order Synth Commands /s_new /s_get /s_getn /s_noid Group Commands /g_new /p_new /g_head /g_tail /g_freeAll /g_deepFree /g_dumpTree /g_queryTree Unit Generator Commands /u_cmd Buffer Commands /b_alloc /b_allocRead /b_allocReadChannel /b_read /b_readChannel /b_write /b_free /b_zero /b_set /b_setn /b_setSampleRate /b_fill /b_gen /b_close /b_query /b_get /b_getn Control Bus Commands /c_set /c_setn /c_fill /c_get /c_getn Non Real Time Mode Commands /nrt_end Replies to Commands /done /fail /late Node Notifications from Server /n_go /n_end /n_off /n_on /n_move /n_info Trigger Notification /tr Buffer Fill Commands Wave",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.571104"
+}

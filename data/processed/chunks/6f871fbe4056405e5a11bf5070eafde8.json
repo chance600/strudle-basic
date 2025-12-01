@@ -1,0 +1,173 @@
+{
+  "chunk_id": "6f871fbe4056405e5a11bf5070eafde8",
+  "content": "are/SuperCollider/SCClassLibrary/Common/Audio/canFreeSynth.sc .indexUGens .initBuild .initTopoSort .loadReconstructed(server, completionMsg) .maxLocalBufs .maxLocalBufs = value .metadata .metadata = value .numChannels From extension in /usr/local/share/SuperCollider/SCClassLibrary/JITLib/ProxySpace/wrapForNodeProxy.sc .optimizeGraph .rate From extension in /usr/local/share/SuperCollider/SCClassLibrary/JITLib/ProxySpace/wrapForNodeProxy.sc .removeUGen(ugen) .replaceUGen(a, b) .setControlNames(controlUGens, cn) .storeOnce(libname: 'global', dir, completionMsg, mdPlugin) .topologicalSort .widthFirstUGens .widthFirstUGens = value .writeConstants(file) .writeDef(file) .writeOnce(dir, mdPlugin) Examples Basic // Note that constructions like SynthDef(...) and Synth(...) are short for SynthDef.new(...), etc. // With SynthDef it is common to chain this with calls on the resulting instance, // e.g. SynthDef(...).add or SynthDef(...).play // make a simple def and send it to the server s.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 745,
+        "end": 758,
+        "content": "SynthDef(...)"
+      },
+      {
+        "language": "supercollider",
+        "start": 763,
+        "end": 773,
+        "content": "Synth(...)"
+      },
+      {
+        "language": "supercollider",
+        "start": 902,
+        "end": 915,
+        "content": "SynthDef(...)"
+      },
+      {
+        "language": "supercollider",
+        "start": 923,
+        "end": 936,
+        "content": "SynthDef(...)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadReconstructed",
+      "type": "method",
+      "signature": ".loadReconstructed(server, completionMsg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "removeUGen",
+      "type": "method",
+      "signature": ".removeUGen(ugen)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "replaceUGen",
+      "type": "method",
+      "signature": ".replaceUGen(a, b)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setControlNames",
+      "type": "method",
+      "signature": ".setControlNames(controlUGens, cn)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "storeOnce",
+      "type": "method",
+      "signature": ".storeOnce(libname: 'global', dir, completionMsg, mdPlugin)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "writeConstants",
+      "type": "method",
+      "signature": ".writeConstants(file)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "writeDef",
+      "type": "method",
+      "signature": ".writeDef(file)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "writeOnce",
+      "type": "method",
+      "signature": ".writeOnce(dir, mdPlugin)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(...)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(...)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(...)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 19,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:48.324123"
+}

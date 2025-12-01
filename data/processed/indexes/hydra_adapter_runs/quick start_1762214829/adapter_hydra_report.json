@@ -1,0 +1,13 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/quick start_1762214829.html",
+  "mode": "render",
+  "input_chars": 18158,
+  "snippet_chars": 41,
+  "snippet_present": true,
+  "playwright_found": true,
+  "success": true,
+  "screenshot": "data/processed/indexes/hydra_adapter_runs/quick start_1762214829/hydra_adapter_output.png",
+  "stderr": "",
+  "stdout": "",
+  "duration_ms": 3382
+}

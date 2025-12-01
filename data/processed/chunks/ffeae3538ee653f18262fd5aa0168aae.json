@@ -1,0 +1,220 @@
+{
+  "chunk_id": "ffeae3538ee653f18262fd5aa0168aae",
+  "content": "}) src ( s0 ). repeat (). out () ``` ```strudel await loadScript ( \"https://threejs.org/build/three.js\" ) scene = new THREE . Scene () camera = new THREE . PerspectiveCamera ( 75 , window. innerWidth / window. innerHeight , 0.1 , 1000 ) renderer = new THREE . WebGLRenderer () renderer . setSize ( width , height ) geometry = new THREE . BoxGeometry () material = new THREE . MeshBasicMaterial ({ color : 0x00ff00 }) cube = new THREE . Mesh ( geometry , material ); scene . add ( cube ) camera . position . z = 1.5 // 'update' is a reserved function that will be run every time the main hydra rendering context is updated update = () => { cube . rotation . x += 0.01 ; cube . rotation . y += 0.01 ; renderer . render ( scene , camera ); } s0 . init ({ src : renderer . domElement }) src ( s0 ). repeat (). out () ``` ```strudel await loadScript ( \"https://unpkg.com/tone\" ) synth = new Tone . Synth (). toDestination (); synth .",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 474,
+        "end": 486,
+        "content": "add ( cube )"
+      },
+      {
+        "language": "javascript",
+        "start": 3,
+        "end": 13,
+        "content": "src ( s0 )"
+      },
+      {
+        "language": "javascript",
+        "start": 26,
+        "end": 32,
+        "content": "out ()"
+      },
+      {
+        "language": "javascript",
+        "start": 710,
+        "end": 735,
+        "content": "render ( scene , camera )"
+      },
+      {
+        "language": "javascript",
+        "start": 783,
+        "end": 793,
+        "content": "src ( s0 )"
+      },
+      {
+        "language": "javascript",
+        "start": 806,
+        "end": 812,
+        "content": "out ()"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 20
+  },
+  "functions": [
+    {
+      "name": "update",
+      "type": "function",
+      "signature": "update = () =>",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "function",
+      "signature": "src ( s0 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "repeat",
+      "type": "function",
+      "signature": "repeat ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "loadScript",
+      "type": "function",
+      "signature": "loadScript ( \"https://threejs.org/build/three.js\" )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Scene",
+      "type": "function",
+      "signature": "Scene ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "PerspectiveCamera",
+      "type": "function",
+      "signature": "PerspectiveCamera ( 75 , window. innerWidth / window. innerHeight , 0.1 , 1000 )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "WebGLRenderer",
+      "type": "function",
+      "signature": "WebGLRenderer ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "setSize",
+      "type": "function",
+      "signature": "setSize ( width , height )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "BoxGeometry",
+      "type": "function",
+      "signature": "BoxGeometry ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "MeshBasicMaterial",
+      "type": "function",
+      "signature": "MeshBasicMaterial ({ color : 0x00ff00 })",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mesh",
+      "type": "function",
+      "signature": "Mesh ( geometry , material )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "function",
+      "signature": "add ( cube )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "function",
+      "signature": "render ( scene , camera )",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "init",
+      "type": "function",
+      "signature": "init ({ src : renderer . domElement })",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "function",
+      "signature": "Synth ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "toDestination",
+      "type": "function",
+      "signature": "toDestination ()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "src",
+      "type": "operator",
+      "signature": "src",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 14,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.589407"
+}

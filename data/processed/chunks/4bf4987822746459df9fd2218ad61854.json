@@ -1,0 +1,119 @@
+{
+  "chunk_id": "4bf4987822746459df9fd2218ad61854",
+  "content": "riteArchive(path). This is the default. Metadata are written only if the SynthDef contains metadata. Other plug-ins may be written at a later date, to support sharing metadata with applications in other languages using formats like JSON (JavaScript Object Notation) or XML. You may specify a global default metadata plug-in as follows:SynthDesc.mdPlugin = ... plug-in class name ...; â§â Metadata are not written when using SynthDef().load(server). This is because SynthDesc exists to describe a SynthDef to the client, whereas SynthDef is really just an abstraction to create a UGen graph for the server. Metadata are also not written for SynthDef().add, because in the normal case, nothing is persisted to disk. (If the SynthDef is very large and a disk file is required, then the metadata will persist along with the .scsyndef file.)Automatic population You may write a function to populate entries into the metadata automatically, based on the SynthDesc object.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 427,
+        "end": 437,
+        "content": "SynthDef()"
+      },
+      {
+        "language": "supercollider",
+        "start": 643,
+        "end": 653,
+        "content": "SynthDef()"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "load",
+      "type": "method",
+      "signature": ".load(server)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "riteArchive",
+      "type": "method",
+      "signature": "riteArchive(path)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "JSON",
+      "type": "method",
+      "signature": "JSON (JavaScript Object Notation)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef()",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:48.405398"
+}

@@ -1,0 +1,120 @@
+{
+  "chunk_id": "0f22ca0e8690167bf308bed071b47cbe",
+  "content": "nd added to a bundle, which is sent to the server, using the server default latency.Discussion: ( s.bind { a = { |freq = 100| SinOsc.ar(freq, LFTri.ar(freq)) * 0.2 }.play; s.sync; a.set(\\freq, 400); } ) â§â Shared Controls The internal server has a number of shared control buses. Their values can be set or polled using the methods below..getSharedControl(num) get the current value of a shared control bus. num is the index of the bus to poll. This command is synchronous and only works with the internal server..setSharedControl(num, value) set the current value of a shared control bus to value. num is the index of the bus to set. This command is synchronous and only works with the internal server..allocSharedControls(numControls: 1024) set the number of shared control buses. Must be done before the internal server is booted. The default is 1024.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 182,
+        "end": 197,
+        "content": "set(\\freq, 400)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "bind",
+      "type": "function",
+      "signature": "bind { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(freq, LFTri.ar(freq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\freq, 400)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getSharedControl",
+      "type": "method",
+      "signature": ".getSharedControl(num)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "setSharedControl",
+      "type": "method",
+      "signature": ".setSharedControl(num, value)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "allocSharedControls",
+      "type": "method",
+      "signature": ".allocSharedControls(numControls: 1024)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 28,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.986057"
+}

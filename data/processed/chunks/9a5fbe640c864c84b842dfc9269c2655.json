@@ -1,0 +1,71 @@
+{
+  "chunk_id": "9a5fbe640c864c84b842dfc9269c2655",
+  "content": "What is an error? What is a comment? web editor # Basic usage of the browser editor at hydra.ojack.xyz Keyboard shortcuts # CTRL-Enter: run a line of code CTRL-Shift-Enter: run all code on screen ALT-Enter: run a block CTRL-Shift-H: hide or show code CTRL-Shift-F: format code using Prettier CTRL-Shift-S: Save screenshot and download as local file. CTRL-Shift-G: Shares to Mastodon (not available right now, but you can still store sketches). Toolbar # At the right up corner you will find a toolbar with these buttons: run all code Runs all code on the page (same as typing *ctrl+shift+enter) upload to gallery upload a sketch to Hydra’s gallery and create a shorter URL clear all resets the environment and clears text from the editor show random sketch. Loads random sketch examples. Always it is a good way to learn Hydra by studying someone elses code. make random change dices modify values automatically. Try it with some of the sketch examples.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 3870,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "Mastodon",
+      "type": "function",
+      "signature": "Mastodon (not available right now, but you can still store sketches)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "page",
+      "type": "function",
+      "signature": "page (same as typing *ctrl+shift+enter)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "something",
+    "modulate",
+    "record",
+    "note",
+    "fuego",
+    "clicks",
+    "book",
+    "embed",
+    "shares",
+    "example",
+    "loads",
+    "this",
+    "prettier",
+    "scale",
+    "noise",
+    "updating",
+    "output",
+    "ctrl",
+    "hello"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 5,
+  "processing_timestamp": "2025-11-09T17:54:48.434807"
+}

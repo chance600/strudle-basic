@@ -1,0 +1,31 @@
+{
+  "chunk_id": "9ebbf50a388512ec568387ad46f5e641",
+  "content": "{'url': 'https://doc.sccode.org/Classes/OSCdef.html', 'timestamp': 1762228652, 'hash': 'ff818dce1fcbfcef', 'content_type': 'supercollider', 'identifier': 'Classes_OSCdef', 'doc_type': 'supercollider_reference', 'path': 'Classes/OSCdef.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_OSCdef_1762228652.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Classes/OSCdef.html",
+      "timestamp": 1762228652,
+      "hash": "ff818dce1fcbfcef",
+      "content_type": "supercollider",
+      "identifier": "Classes_OSCdef",
+      "doc_type": "supercollider_reference",
+      "path": "Classes/OSCdef.html",
+      "suite": "supercollider"
+    },
+    "file_size": 267,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "classes",
+    "oscdef",
+    "osc"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.996269"
+}

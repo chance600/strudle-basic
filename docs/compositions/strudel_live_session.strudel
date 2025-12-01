@@ -1,0 +1,112 @@
+/* Strudel Live Session Scaffold (User D minor) */
+/* Paste blocks one at a time into Strudel. Evaluate a single block to perform a section. */
+
+/* Globals */
+let hall = 0.35;
+let shine = 0.25;
+
+/* ===== Intro: space + simple pulse ===== */
+/* Evaluate this block to start */
+let introBd = s("bd ~ bd ~").gain(0.9).room(hall).roomsize(3).lpf(2000);
+let introSd = s("~ sd").gain(0.8).room(hall).delay(0.25).crush(2);
+let introHh = s("hh(5,16)").gain(0.7).hpf(5000).shape(shine).pan(sine.slow(8));
+stack(introBd, introSd, introHh);
+
+/* ===== Groove A: foundation drums + minor motif ===== */
+/* Stop previous sound in your Strudel UI, then evaluate this block */
+let aBd = s("bd(3,8)").lpf(600).gain(1.0);
+let aSd = s("sd(5,8)").room(hall).roomsize(3).gain(0.85);
+let aHh = s("hh(11,16)").hpf(4500).shape(0.3).gain(0.75);
+let motif = n("0 2 3 5 7 5 3 2").scale("D:minor").note()
+  .s("sine")
+  .lpf(sine.slow(4).range(800, 2400))
+  .room(hall).roomsize(3)
+  .gain(0.85);
+stack(aBd, aSd, aHh, motif);
+
+/* ===== Groove B: trap-adjacent swing + pad ===== */
+/* Evaluate to transition; adjust swing via fast(swing) */
+let swing = 1.125;
+let bBd = s("bd(3,8,2) bd(1,8)").gain(1.0).shape(0.2);
+let bSd = s("sd(3,8) ~ sd(2,8)").room(hall + 0.15).roomsize(3).gain(0.9);
+let bHh = s("hh(9,16)").hpf(6000).shape(0.35).fast(swing);
+let pad = n("0 3 5 7").scale("D:minor").note()
+  .s("sine")
+  .decay(0.75)
+  .room(hall + 0.2).roomsize(3.2)
+  .gain(0.8);
+stack(bBd, bSd, bHh, pad);
+
+/* ===== Break: reduce, widen space ===== */
+let brSd = s("sd(1,8)").room(0.6).roomsize(3.5).slow(2).gain(0.7);
+let brPad = n("0 ~ 5 ~ 7 ~ 5 ~").scale("D:minor").note()
+  .s("sine")
+  .room(0.6).roomsize(3.5)
+  .gain(0.75);
+stack(brSd, brPad);
+
+/* ===== Finale: energy + variation ===== */
+let fBd = s("bd(5,16,2) bd(3,16)").gain(1.0).shape(0.25);
+let fSd = s("sd(5,16)").room(hall).roomsize(3).gain(0.9);
+let fHats = stack(
+  s("hh(13,16)").hpf(5500).shape(0.35),
+  s("oh(3,8)").fast(2).gain(0.65).room(0.2)
+);
+let finaleLead = n("0 2 3 5 7 5 3 2").scale("D:minor").note()
+  .s("sine")
+  .lpf(sine.fast(2).range(900, 2800))
+  .room(0.4).roomsize(2.8)
+  .gain(0.9);
+stack(fBd, fSd, fHats, finaleLead);
+
+/* Utilities: adjust live */
+/* - gain/room/roomsize/lpf per layer
+   - swing via fast(swing)
+   - halftime: fast(0.5) on drums or slow(2) on motifs */
+
+/* ===== Performance Macros & Scene Presets ===== */
+/* Macros operate on a single layer (pattern). Use scene presets to apply across stacks. */
+let rampKit   = x => x.fast(1.1).gain(0.95);
+let relaxKit  = x => x.fast(0.9).gain(0.85);
+let tightenBd = x => x.shape(0.3).lpf(800);
+let softenBd  = x => x.shape(0.2).lpf(600);
+let rampLead  = x => x.lpf(sine.slow(5).range(2000, 5200)).gain(0.8);
+let relaxLead = x => x.lpf(sine.slow(5).range(1200, 3600)).gain(0.7);
+let widenPad  = x => x.room(0.5).roomsize(3.5).pan(tri.slow(8));
+
+/* Scene presets: pass layers directly */
+/* Example usage:
+   stack(sceneRamp(aBd), sceneRamp(aSd), sceneRamp(aHh), rampLead(motif))
+*/
+let sceneRamp   = x => x.fast(1.1).gain(0.95);
+let sceneRelax  = x => x.fast(0.9).gain(0.85);
+let sceneHalf   = x => x.fast(0.5);
+
+/* ===== Generative Fills & Accents (swap for 1–2 bars) ===== */
+/* Fill hats: denser Euclidean burst */
+let hatsFillA = s("hh(15,16) hh(7,16)").hpf(6500).gain(0.7).shape(0.35);
+/* Tom run: offset accents for polyrhythmic feel */
+let tomsFillB = s("mt(5,16) lt(7,16)").fast(1.3).gain(0.6).pan(saw.slow(9));
+/* Finale accent: end-of-phrase uplift */
+let finaleAccent = s("oh(3,8)").fast(2).gain(0.7).room(0.25);
+/* Usage examples:
+   // Replace hats for a bar
+   stack(fBd, fSd, hatsFillA, finaleLead)
+   // Add toms burst
+   stack(bBd, bSd, bHh, tomsFillB, pad)
+   // Add accent in Finale
+   stack(fBd, fSd, fHats, finaleAccent, finaleLead)
+*/
+
+/* ===== Harmonic Pivot Moments (modal interchange) ===== */
+/* Brief pivots to Bb or F to deepen narrative; return to D minor */
+let pivotBbLead = n("0 2 4 7 4 2 0").scale("Bb:maj").note()
+  .s("sine").lpf(sine.slow(6).range(1600, 4200)).gain(0.75).pan(tri.slow(7));
+let pivotFLead  = n("0 2 3 5 7 5 3 2").scale("F:maj").note()
+  .s("sine").lpf(sine.slow(6).range(1600, 4200)).gain(0.75).pan(sine.slow(10));
+/* Usage examples:
+   // Drop Bb pivot over Groove A
+   stack(aBd, aSd, aHh, pivotBbLead)
+   // Drop F pivot over Groove B
+   stack(bBd, bSd, bHh, pivotFLead)
+*/

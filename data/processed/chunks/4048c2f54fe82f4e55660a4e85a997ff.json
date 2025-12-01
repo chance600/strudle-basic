@@ -1,0 +1,57 @@
+{
+  "chunk_id": "4048c2f54fe82f4e55660a4e85a997ff",
+  "content": "code. make random change dices modify values automatically. Try it with some of the sketch examples. show info window show overlay window with help text and links Save your sketches # As a link # When you evaluate the entire code with the run button or with shift + ctrl + enter, Hydra automatically generates a URL that contains the last changes of your sketch. You can copy and paste the url from the URL bar to save it or share it with other people. You can also use the browser back and forward arrows to navigate to earlier versions of your sketch. On the internet # You can use the upload button on the editor to upload your sketch to the hydra database. This is useful for sketches with longer code. Sketches and their screenshots are shared publicly on Mastodon. (NOTE: the Mastodon account isn’t working right now, so sketches aren’t shared). Share hiding code by default # The showCode=false URL flag makes it possible to share a sketch with the code hidden.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/web editor_1762214831.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 3870,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "something",
+    "modulate",
+    "record",
+    "note",
+    "fuego",
+    "clicks",
+    "book",
+    "embed",
+    "shares",
+    "example",
+    "loads",
+    "this",
+    "prettier",
+    "scale",
+    "noise",
+    "updating",
+    "output",
+    "ctrl",
+    "hello"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 5,
+  "processing_timestamp": "2025-11-09T17:54:49.413027"
+}

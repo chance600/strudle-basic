@@ -1,0 +1,78 @@
+{
+  "chunk_id": "c772587b11983d4c4b2921d94d73192e",
+  "content": "ingUsing Hydra’s render loopNote on using different frame ratesLoading external scriptsTHREE.jsTone.jsCustom librariesUsing hydra with other javascript libraries #Hydra is written in javascript, and compatible with many other javascript libraries. The hydra web editor executes javascript directly in the browser, so it is possible to load many other libraries and scripts directly in the browser.p5.js #p5.js is a JavaScript library for creative coding, with a focus on making coding accessible and inclusive for artists, designers, educators, beginners, and anyone else! p5.js is pre-loaded on the Hydra editor with a wrapper that makes it easier to use inside the website. The wrapper is a class called P5 (notice the upper-case P). A p5.js sketch can be used as a source within a hydra sketch, and vice versa.p5 + hydra example #// Initialize a new p5 instance It is only necessary to call this once p5 = new P5() // {width: window.innerWidth, height:window.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 6939,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "P5",
+      "type": "function",
+      "signature": "P5 (notice the upper-case P)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "diff",
+      "type": "operator",
+      "signature": "diff",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "render",
+      "type": "operator",
+      "signature": "render",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "tan",
+      "type": "shader",
+      "signature": "tan",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 8,
+  "processing_timestamp": "2025-11-09T17:54:48.620602"
+}

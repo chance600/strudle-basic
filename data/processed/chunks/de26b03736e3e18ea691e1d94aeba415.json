@@ -1,0 +1,99 @@
+{
+  "chunk_id": "de26b03736e3e18ea691e1d94aeba415",
+  "content": "SynthDesc | SuperCollider 3.14.0 Help SynthDesc: Filter: Description Creation Class methods read Inherited class methods Undocumented class methods defNameFromBytes mdPlugin newFrom populateMetadataFunc readFile Instance methods name controls controlDict controlNames outputs inputs specs hasGate canFreeSynth outputData msgFunc Inherited instance methods Undocumented instance methods constants def hasArrayArgs hasVariants makeGui makeMsgFunc makeWindow metadata msgFuncKeepGate readSynthDef readSynthDef2 readUGenSpec readUGenSpec2 send specs writeMetadata SynthDescs and SynthDef metadata Creation and access Persistence and metadata plug-ins Automatic population Synchronization Reading Metadata Examples Classes | Server > Nodes SynthDesc : Object Description of a synth definition Source: SynthDesc.scSee also: SynthDef, Synth Description Contains a description of a SynthDef, including its name, control names and default values.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:48.823939"
+}

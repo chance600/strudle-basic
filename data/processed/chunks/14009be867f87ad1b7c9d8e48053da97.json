@@ -1,0 +1,40 @@
+{
+  "chunk_id": "14009be867f87ad1b7c9d8e48053da97",
+  "content": "to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started:1. hit play - 2. change something - 3. hit updateIf you don't like what you hear, try shuffle!To learn more about what this all means, check out the interactive tutorial. Also feel free to join the tidalcycles discord channel to ask any questions, give feedback or just say hello.aboutstrudel is a JavaScript version of tidalcycles, which is a popular live coding language for music, written in Haskell. You can find the source code at github. Please consider to support this project to ensure ongoing development 💖",
+  "content_type": "text",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_149.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1544,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "note",
+    "sound",
+    "strudel",
+    "scale",
+    "stack",
+    "javascript",
+    "slow",
+    "gain",
+    "please",
+    "cycle",
+    "felix",
+    "also",
+    "repl",
+    "haskell",
+    "replplayupdate",
+    "roossamples",
+    "sample",
+    "delay",
+    "sometimes"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:35.973476"
+}

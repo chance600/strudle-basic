@@ -1,0 +1,64 @@
+{
+  "chunk_id": "e28d4229821613d875c0db045dd21458",
+  "content": "ut in an appropriate proportion.)mode: ???waveloss: ???Krush​Made by Ben Gold from Sonic Pi's krush.krush: dry-wet (0 for dry)kcutoff: cutoff of the krush filterOther​Magnitude smearing​Made by Mads Kjeldgaard. Accepts floats to determine the amount of smearing:smear: amount of smearingSpectral conformer​Made by Mads Kjeldgaard. SuperCollider description:Applies the conformal mapping z → (z - a) / (1 - za*) to the phase vocoder bins z with a given by the real and imag inputs to the UGen. Makes a transformation of the complex plane so the output is full of phase vocoder artifacts but may be musically fun. Usually keep |a| < 1 but you can of course try bigger values to make it really noisy. a = 0 should give back the input mostly unperturbed.You can also check this link.real: ???imag: ???Spectral enhance​Made by Mads Kjeldgaard.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wet",
+      "type": "method",
+      "signature": "wet (0 for dry)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:48.993835"
+}

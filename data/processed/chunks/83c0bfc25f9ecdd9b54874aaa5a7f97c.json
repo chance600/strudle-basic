@@ -1,0 +1,120 @@
+{
+  "chunk_id": "83c0bfc25f9ecdd9b54874aaa5a7f97c",
+  "content": "olbar with these buttons: run all code Runs all code on the page (same as typing *ctrl+shift+enter). upload to gallery Upload a sketch to Hydra’s gallery and create a shorter URL. clear all Resets the environment and clears text from the editor. show random sketch Loads random sketch examples. Always it is a good way to learn Hydra by studying someone else’s code. make random change dices Modifies a single value automatically. Try it with some of the sketch examples. show info window Show overlay window with help text and links. First line of code # Use the clear all button to erase the previous sketch. Then, type or paste the following in the editor: osc().out() Press the run button to run this code and update the visuals on the screen. You should see some scrolling stripes appear in the background. This creates a visual oscillator. Try modifying the parameters of the oscillator by putting a number inside the parentheses of osc(), for example osc(10).out().",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/getting started_1762214830.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 9478,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 958,
+        "end": 965,
+        "content": "osc(10)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "page",
+      "type": "function",
+      "signature": "page (same as typing *ctrl+shift+enter)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "function",
+      "signature": "osc()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "function",
+      "signature": "out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "osc",
+      "type": "operator",
+      "signature": "osc",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "scroll",
+      "type": "operator",
+      "signature": "scroll",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "operator",
+      "signature": "out",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "method",
+      "signature": ".out()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "Mod",
+      "type": "shader",
+      "signature": "Mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "something",
+    "modifies",
+    "scroll",
+    "show",
+    "repeat",
+    "this",
+    "olivia",
+    "hello",
+    "mastodon",
+    "usually",
+    "iteration",
+    "kaleid",
+    "add",
+    "shape",
+    "hydra",
+    "code",
+    "flor",
+    "unexpected",
+    "then",
+    "webcam"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 12,
+  "processing_timestamp": "2025-11-09T17:54:48.570491"
+}

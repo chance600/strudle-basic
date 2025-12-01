@@ -1,0 +1,92 @@
+{
+  "chunk_id": "2c14f607fe4ca29453db2f032c43be8a",
+  "content": "umbers for harmonic, decimal values for inharmonic frequenciesdetune: in Hzeglevel: 1-4 (env stage), envelope generator levels (env generators have 4 stages ADSR)egrate : 1-4 (env stage), envelope generator ratesThe syntax for operator arguments is <argumentName + opIndex>[modulatorIndex | egIndex]. For example:# amp1 1 : op1 as carrier with full volume# ratio2 2.3 : op2 frequency ratio of 2.3# mod12 0.78 : op1 modulation amount by op2# mod11 0.5 # feedback 1 : op1 feedback (self modulate), need to specify feedback level# detune1 0.2 : op1 detune# egrate11 0.01 : op1 EG stage 1 rate (stage 1 is the attack)# eglevel11 1 : op1 EG stage 1 level# egrate12 5 : op1 EG stage 2 rate (stage )infoHigher env generator (egrate) values go faster!superfm examples d1 $ s \"superfm\" # n 0 #octave \"<4 5 6>\" #amp1 1 #amp3 1 #mod11 1 #feedback 2 #mod12 \"0 1 2\" #ratio2 3 #eglevel22 0.1-- env generator values for 4 stages on one operatord1 $ n \"[0 11]/8\" # \"superfm\" #octave 4 # amp1 1 # ratio2 2.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "levels",
+      "type": "method",
+      "signature": "levels (env generators have 4 stages ADSR)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "feedback",
+      "type": "method",
+      "signature": "feedback (self modulate)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "rate",
+      "type": "method",
+      "signature": "rate (stage 1 is the attack)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "generator",
+      "type": "method",
+      "signature": "generator (egrate)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 9,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.379596"
+}

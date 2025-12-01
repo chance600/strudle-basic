@@ -1,0 +1,71 @@
+{
+  "chunk_id": "34a3f171851d4bc74b2a693302d2fa81",
+  "content": "ding\">​</a></h4><p>Hammond B3 sim. Frequency adjustments courtesy of <a href=\"https://electricdruid.net/\" target=\"_blank\" rel=\"noopener noreferrer\">Tom Wiltshire</a>:</p><ul><li><code>perc</code>, <code>percf</code> and <code>decay</code>: an attempt at the percussion, no idea if it sounds at all reasonable. Vintage Hammonds had <code>percf</code> as 2 or 3 (switchable), two perc levels (maybe roughly 0.7 and 1.2?), and two decay options (roughly 0 and maybe 1ish?)</li><li><code>vibrato</code>, <code>vrate</code>, <code>perc</code>, <code>percf</code>: new parameters you’ll need to define in Tidal if you want to change them.</li></ul><p>Voices are drawbar presets:</p><ul><li><strong>0.</strong> bass violin 16’</li><li><strong>1.</strong> tibia 8’</li><li><strong>2.</strong> bassoon 8’</li><li><strong>3.</strong> french trumpet 8’</li><li><strong>4.</strong> string ensemble</li><li><strong>5.</strong> Blues</li><li><strong>6.</strong> Jazz 1</li><li><strong>7.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "levels",
+      "type": "method",
+      "signature": "levels (maybe roughly 0.7 and 1.2?)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "options",
+      "type": "method",
+      "signature": "options (roughly 0 and maybe 1ish?)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 33,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.329100"
+}

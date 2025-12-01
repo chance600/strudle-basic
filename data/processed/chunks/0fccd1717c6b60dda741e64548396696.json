@@ -1,0 +1,71 @@
+{
+  "chunk_id": "0fccd1717c6b60dda741e64548396696",
+  "content": "NetAddr | SuperCollider 3.14.0 Help NetAddr: Filter: Class methods new fromIP langPort localIP localEndPoint localAddr disconnectAll broadcastFlag localIPs matchLangIP connections Inherited class methods Undocumented class methods useDoubles Instance methods sendMsg sendBundle sendRaw connect disconnect ip isLocal Inherited instance methods Undocumented instance methods == addr hasBundle hash hostname isConnected makeSyncResponder matches port sendClumpedBundles sendStatusMsg socket sync tryConnectTCP tryDisconnectTCP Examples Classes | Control | External Control > OSC NetAddr : Object network address Source: NetAddr.scSubclasses: BundleNetAddr See also: OSCFunc Class Methods NetAddr.new(hostname, port) create new net address.NOTE: To send messages internally, loopback IP is used: \"127.0.0.1\"Arguments: hostname a String, either an IP number (e.g. \"192.168.34.56\") or a hostname such as \"otherHost.local\".port a port number, like 57110.NetAddr.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_NetAddr_1762228652.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 5138,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(hostname, port)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "number",
+      "type": "method",
+      "signature": "number (e.g. \"192.168.34.56\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "arguments",
+    "note",
+    "classes",
+    "typically",
+    "methods",
+    "group",
+    "array",
+    "boolean",
+    "example",
+    "this",
+    "source",
+    "class",
+    "supercollider",
+    "examples",
+    "symbol",
+    "bundlenetaddr",
+    "identitydictionary",
+    "instance",
+    "string",
+    "test"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.959916"
+}

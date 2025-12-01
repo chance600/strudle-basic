@@ -1,0 +1,57 @@
+{
+  "chunk_id": "234d16caedefda3aa496b17f2ccbd496",
+  "content": "und file is smaller than requested. Reads sound file data from the given starting frame in the file. If the number of frames argument is less than or equal to zero, the entire file is read. Asynchronous.Replies to sender with /done /b_allocRead bufNum when complete. /b_allocReadChannel Allocate buffer space and read channels from a sound file. intbuffer numberstringpath name of a sound fileintstarting frame in fileintnumber of frames to readN *N >= 0 intsource file channel index bytesan OSC message to execute upon completion. (optional) As b_allocRead, but reads individual channels into the allocated buffer in the order specified. If the channels argument is absent or empty all channels are read in the order they appear in the file. Asynchronous.Replies to sender with /done /b_allocReadChannel bufNum when complete. /b_read Read sound file data into an existing buffer. intbuffer numberstringpath name of a sound file.intstarting frame in file (optional.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 24,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.344426"
+}

@@ -1,0 +1,257 @@
+{
+  "chunk_id": "5e033982237d0ad22d261fdfcb3546a3",
+  "content": "DirtEvent { var <orbit, <modules, <event; var server; *new { |orbit, modules, event| ^super.newCopyArgs(orbit, modules, event) } play { event.parent = orbit.defaultParentEvent; event.use { this.splitName; // unless orbit wide diversion returns something, we proceed ~diversion.(this) ?? { if(~s != \\) { // backslash stands for do nothing this.mergeSoundEvent; server = ~server.value; // as server is used a lot, make lookup more efficient this.orderTimeSpan; this.calcTimeSpan; // ~sustain is calculated here if(~sustain >= orbit.minSustain.value or: { ~play.notNil }) { this.finaliseParameters; // unless event diversion returns something, we proceed ~play.(this) ?? { this.playSynths }; } // otherwise drop the event. } } } } bind { |func| // synchronise function call with latency given in the current environment orbit.server.makeBundle(~latency, func) } // s and n stand for synth/sample and note/number splitName { var sound, note; if(~s.isNil) { #sound, note = ~sound.asString.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 5302,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "DirtEvent",
+      "signature": "DirtEvent { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "signature": "new { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "play",
+      "signature": "play { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "use",
+      "signature": "use { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "bind",
+      "signature": "bind { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "splitName",
+      "signature": "splitName { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "mergeSoundEvent",
+      "signature": "mergeSoundEvent { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "orderTimeSpan",
+      "signature": "orderTimeSpan { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "calcTimeSpan",
+      "signature": "calcTimeSpan { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "finaliseParameters",
+      "signature": "finaliseParameters { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "getMsgFunc",
+      "signature": "getMsgFunc { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "sendSynth",
+      "signature": "sendSynth { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "signature": "do { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "sendGateSynth",
+      "signature": "sendGateSynth { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "prepareSynthGroup",
+      "signature": "prepareSynthGroup { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "addFlotsam",
+      "signature": "addFlotsam { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "cutAllCuts",
+      "signature": "cutAllCuts { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "signature": "do { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "playSynths",
+      "signature": "playSynths { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "signature": "do { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "flotsam",
+    "sample",
+    "dirtevent",
+    "group",
+    "error",
+    "synthdesclib",
+    "synth",
+    "osc",
+    "dsp"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:37.619510"
+}

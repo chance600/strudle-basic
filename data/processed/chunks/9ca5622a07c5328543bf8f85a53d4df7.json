@@ -1,0 +1,64 @@
+{
+  "chunk_id": "9ca5622a07c5328543bf8f85a53d4df7",
+  "content": "Audio effects | Tidal Cycles Skip to main contentTidal CyclesDocumentationReferenceBlogCommunityEnglishEnglishSource CodeSearchBasicsCyclesPatternsPattern StructureMini NotationOscillatorsSynthesizersAudio effectsControlsTempoTransitionsState ValuesReferenceBasicsAudio effectsOn this pageAudio effectsBasic effects​Pitch​Octer​Made by Ben Gold. Sonic Pi's octaver.octer: octave harmonicsoctersub: half-frequency harmonicsoctersubsub: quarter-frequency harmonicsFrequency Shifter​Made by Ben Gold. Simple frequency shifter. Description taken from the SuperCollider FreqShift object documentation:FreqShift implements single sideband amplitude modulation, also known as frequency shifting, but not to be confused with pitch shifting. Frequency shifting moves all the components of a signal by a fixed amount but does not preserve the original harmonic relationships.)fshift: shiftfshiftnote:fshiftphase: phase of the shifted frequencytipThe total shift (in hertz) is fshift * fshiftnote.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7109,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "shift",
+      "type": "method",
+      "signature": "shift (in hertz)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "creative",
+    "parameters",
+    "sharealikecopyright",
+    "james",
+    "divides",
+    "codecreative",
+    "ring",
+    "octer",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "usually",
+    "ugen",
+    "reverb",
+    "crush",
+    "valuesreferencebasicsaudio",
+    "stream",
+    "applies"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 9,
+  "processing_timestamp": "2025-11-09T17:54:49.520036"
+}

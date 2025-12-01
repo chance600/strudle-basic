@@ -1,0 +1,99 @@
+{
+  "chunk_id": "8d890ff1d2fcbe8edf96c88c267ba96d",
+  "content": "the remote directory.loadDirectory(dir, completionMsg) load all the SynthDefs in the directory dir.Arguments: dir a String which is a valid path.completionMsg.nextNodeID get a unique nodeID..nextPermNodeID get a permanent node ID. This node ID is in a reserved range and will be held until you explicitly free it..freePermNodeID(id) free a permanent node ID for later reuse..wait(responseName) this can be used within a Routine to wait for a server reply.waitForBoot(onComplete, limit: 100, onFailure, clock) Evaluate \"onComplete\" as soon as the server has booted. This method will boot the server for you if it is not already running or booting. If the server is already running, \"onComplete\" is executed immediately.Arguments: onComplete A function to evaluate after the server has booted successfully.limit The number of times to check for a successful boot. (5 times/sec)onFailure A function to evaluate after the server fails to boot. If onFailure is not given, an error message is posted.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadDirectory",
+      "type": "method",
+      "signature": ".loadDirectory(dir, completionMsg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "freePermNodeID",
+      "type": "method",
+      "signature": ".freePermNodeID(id)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "wait",
+      "type": "method",
+      "signature": ".wait(responseName)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "waitForBoot",
+      "type": "method",
+      "signature": ".waitForBoot(onComplete, limit: 100, onFailure, clock)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 13,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.306276"
+}

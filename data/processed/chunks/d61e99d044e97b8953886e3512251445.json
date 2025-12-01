@@ -1,0 +1,196 @@
+{
+  "chunk_id": "d61e99d044e97b8953886e3512251445",
+  "content": "Server | SuperCollider 3.14.0 Help Server: Filter: Description Class methods new remote local internal default Accessing all servers all allRunningServers allBootedServers named quitAll killAll freeAll hardFreeAll sync_s Switching the server application supernova scsynth Inherited class methods Undocumented class methods bufferAllocClass busAllocClass defaultOptionsClass fromName nodeAllocClass program resumeThreads set Instance methods sendMsg sendBundle sendRaw listSendMsg listSendBundle sendSynthDef loadSynthDef loadDirectory nextNodeID nextPermNodeID freePermNodeID wait waitForBoot doWhenBooted boot quit reboot freeAll status notify ping options defaultGroup defaultGroups volume mute unmute reorder inputBus outputBus Information and debugging dumpOSC queryAllNodes rtMemoryStatus peakCPU avgCPU latency sampleRate actualSampleRate numSynths numGroups numUGens numSynthDefs pid addr maxNumClients clientID hasShmInterface serverBooting hasBooted serverRunning unresponsive isLocal",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "server",
+      "signature": "server {",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "defer",
+      "signature": "defer { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "defer",
+      "signature": "defer { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "onClose_",
+      "signature": "onClose_{ ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "fork",
+      "signature": "fork { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "signature": "do { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "defer",
+      "signature": "defer { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "try",
+      "signature": "try { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "bind",
+      "signature": "bind { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "waitForBoot",
+      "signature": "waitForBoot { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "run",
+      "signature": "run { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "run",
+      "signature": "run { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "tpulse",
+      "signature": "SynthDef(\"tpulse\"",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    },
+    {
+      "name": "bubbles",
+      "signature": "SynthDef(\"bubbles\"",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:37.554033"
+}

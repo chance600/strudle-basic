@@ -1,0 +1,71 @@
+{
+  "chunk_id": "789c648ed4934be46a139f5d79149336",
+  "content": "emands OSC compliant addresses. If the path does not begin with a / one will be added automatically.srcID An optional instance of NetAddr indicating the IP address of the sender. If set this object will only respond to messages from that source.recvPort An optional Integer indicating the port on which messages will be received. If set this object will only respond to message received on that port. This method calls Main: -openUDPPort to ensure that the port is opened.argTemplate An optional Array composed of instances of Integer or Function (or objects which respond to the method Methods: matchItem) used to match the arguments of an incoming OSC message. If a Function, it will be evaluated with the corresponding message arg as an argument, and should return a Boolean indicating whether the argument matches and this OSCdef should respond (providing all other arguments match). Template values of nil will match any incoming argument value.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_OSCdef_1762228652_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 7794,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Function",
+      "type": "method",
+      "signature": "Function (or objects which respond to the method Methods: matchItem)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "respond",
+      "type": "method",
+      "signature": "respond (providing all other arguments match)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "abstractresponderfunc",
+    "generally",
+    "thus",
+    "arguments",
+    "note",
+    "classes",
+    "template",
+    "methods",
+    "array",
+    "boolean",
+    "main",
+    "function",
+    "changed",
+    "synth",
+    "while",
+    "this",
+    "abstractdispatcher",
+    "source",
+    "class",
+    "supercollider"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 10,
+  "processing_timestamp": "2025-11-09T17:54:48.380156"
+}

@@ -1,0 +1,57 @@
+{
+  "chunk_id": "fa6a977d30c79de4c5fbf8f7d8a89b8c",
+  "content": "d be unique.ugenGraphFunc An instance of Function specifying how the def's UGens are interconnected. See the discussion above for information on how the Function's arguments are specified.rates An optional Array of specifications for the ugenGraphFunc's arguments. The order corresponds to the order of arguments. See the examples below to see how these are used. A specification can be: nil/zeroA standard control rate Control is created.\\arAn audio rate AudioControl is created.a floatthe Control will have a lag of the specified time. This can be used to create smooth transitions between different values. t_ and i_ args cannot be lagged.\\irThe Control can be set only at creation ('initial rate'). See discussion above.\\trThe Control is used as a trigger. See discussion above. prependArgs An optional Array of objects which will be passed as the first arguments to the ugenGraphFunc when it is evaluated. Arguments which receive values in this way will not be converted to instances of Control.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "creation",
+      "type": "method",
+      "signature": "creation ('initial rate')",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 8,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:48.327851"
+}

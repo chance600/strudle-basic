@@ -1,0 +1,85 @@
+{
+  "chunk_id": "bdab6cf31991e78c1458dee7626eb8b8",
+  "content": ".g. \"192.168.34.56\") or a hostname such as \"otherHost.local\".port a port number, like 57110.NetAddr.fromIP(addr, port) create new net address using an integer IP number.NetAddr.langPort Get the port sclang is currently listening on (may change after a recompile).NetAddr.localIP(network) Get the local IP address as a String.Arguments: network An optional IP string to select a particular network. This might be necessary if your machine is connected to multiple networks. Typically, you would use the IP address of the router, but it can really be any address within the network.NetAddr.localEndPoint(port, network) Get a NetAddr with the local IP address and a user provided port number.Arguments: port The port number. If omitted, the sclang port is used.network An optional IP string to select a particular network. See also *localIP.NetAddr.localAddr Get a NetAddr which corresponds to localhost and the port sclang is listening on.NetAddr.disconnectAll close all TCP connections.NetAddr.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_NetAddr_1762228652.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 5138,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fromIP",
+      "type": "method",
+      "signature": ".fromIP(addr, port)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "localIP",
+      "type": "method",
+      "signature": ".localIP(network)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "localEndPoint",
+      "type": "method",
+      "signature": ".localEndPoint(port, network)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "on",
+      "type": "method",
+      "signature": "on (may change after a recompile)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "arguments",
+    "note",
+    "classes",
+    "typically",
+    "methods",
+    "group",
+    "array",
+    "boolean",
+    "example",
+    "this",
+    "source",
+    "class",
+    "supercollider",
+    "examples",
+    "symbol",
+    "bundlenetaddr",
+    "identitydictionary",
+    "instance",
+    "string",
+    "test"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.511221"
+}

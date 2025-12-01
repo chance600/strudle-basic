@@ -1,0 +1,148 @@
+{
+  "chunk_id": "9212fe494cc7b0151361eb1762b1cdc4",
+  "content": "ts = value .def .def = value .hasArrayArgs .hasArrayArgs = value .hasVariants .hasVariants = value .makeGui From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/SynthDescPlusGUI.sc .makeMsgFunc .makeWindow From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/SynthDescPlusGUI.sc .metadata .metadata = value .msgFuncKeepGate .msgFuncKeepGate = bool: false .readSynthDef(stream, keepDef: false) .readSynthDef2(stream, keepDef: false) .readUGenSpec(stream) .readUGenSpec2(stream) .send(server, completionMsg) .specs .writeMetadata(path, mdPlugin) SynthDescs and SynthDef metadata Metadata associated with a SynthDef consists of an Event (a syntactically shorter form of an identity dictionary) containing information about the SynthDef that is useful to the client, and which cannot be inferred from the binary .scsyndef stream.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 10200,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 436,
+        "end": 468,
+        "content": "SynthDef(stream, keepDef: false)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pDef",
+      "type": "classe",
+      "signature": "pDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSynthDef",
+      "type": "method",
+      "signature": ".readSynthDef(stream, keepDef: false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSynthDef2",
+      "type": "method",
+      "signature": ".readSynthDef2(stream, keepDef: false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readUGenSpec",
+      "type": "method",
+      "signature": ".readUGenSpec(stream)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readUGenSpec2",
+      "type": "method",
+      "signature": ".readUGenSpec2(stream)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "send",
+      "type": "method",
+      "signature": ".send(server, completionMsg)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "writeMetadata",
+      "type": "method",
+      "signature": ".writeMetadata(path, mdPlugin)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Event",
+      "type": "method",
+      "signature": "Event (a syntactically shorter form of an identity dictionary)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 12,
+  "processing_timestamp": "2025-11-09T17:54:49.513891"
+}

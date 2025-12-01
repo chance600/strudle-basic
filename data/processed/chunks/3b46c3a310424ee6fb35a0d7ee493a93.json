@@ -1,0 +1,57 @@
+{
+  "chunk_id": "3b46c3a310424ee6fb35a0d7ee493a93",
+  "content": "lass=\"token plain\"> # ratio5 5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # ratio6 6.5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # detune5 1</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # feedback 0.8</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # mod11 1</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # mod16 2.5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # mod23 3.5</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # mod34 4.8</span><br></span><span class=\"token-line\" style=\"color:#bfc7d5\"><span class=\"token plain\"> # mod45 3.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "line",
+      "type": "classe",
+      "signature": "line",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 46,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.294979"
+}

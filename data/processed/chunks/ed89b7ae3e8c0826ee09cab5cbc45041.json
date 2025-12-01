@@ -1,0 +1,155 @@
+{
+  "chunk_id": "ed89b7ae3e8c0826ee09cab5cbc45041",
+  "content": "oups .freeMyDefaultGroup .getControlBusValue(busIndex) .getControlBusValues(busIndex, busChannels) .ifNotRunning(func) .ifRunning(func, failFunc) .inProcess .isRecording .makeDefaultGroups .name .name = argName .newAllocators .newBufferAllocators .newBusAllocators .newNodeAllocators .newScopeBufferAllocators .nextBufferNumber(n) .nodeAllocator .notified .onBootAdd(object) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/extSystemActions.sc .onBootRemove(object) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/extSystemActions.sc .onQuitAdd(object) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/extSystemActions.sc .onQuitRemove(object) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/extSystemActions.sc .openBundle(bundle) .quitInProcess .recordNode From extension in /usr/local/share/SuperCollider/SCClassLibrary/deprecated/3.10/deprecated-3.10.sc .recorder .remove .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getControlBusValue",
+      "type": "method",
+      "signature": ".getControlBusValue(busIndex)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getControlBusValues",
+      "type": "method",
+      "signature": ".getControlBusValues(busIndex, busChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ifNotRunning",
+      "type": "method",
+      "signature": ".ifNotRunning(func)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ifRunning",
+      "type": "method",
+      "signature": ".ifRunning(func, failFunc)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "nextBufferNumber",
+      "type": "method",
+      "signature": ".nextBufferNumber(n)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "onBootAdd",
+      "type": "method",
+      "signature": ".onBootAdd(object)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "onBootRemove",
+      "type": "method",
+      "signature": ".onBootRemove(object)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "onQuitAdd",
+      "type": "method",
+      "signature": ".onQuitAdd(object)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "onQuitRemove",
+      "type": "method",
+      "signature": ".onQuitRemove(object)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "openBundle",
+      "type": "method",
+      "signature": ".openBundle(bundle)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 47,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.277960"
+}

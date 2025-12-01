@@ -1,0 +1,78 @@
+{
+  "chunk_id": "05639bc79f139fa1e01648092a1baad2",
+  "content": "nd will end non real time mode and close the sound file. Replies to sender with /done when complete.Replies to Commands These messages are sent by the server in response to some commands./done An asynchronous message has completed. stringthe name of the commandother(optional) some commands provide other information, for example a buffer index. Sent in response to all asynchronous commands. Sent only to the sender of the original message./fail An error occurred. stringthe name of the commandstringthe error message.other(optional) some commands provide other information, for example a buffer index. There was a problem. Sent only to the sender of the original message./late A command was received too late. not yet implemented intthe high 32 bits of the original time stamp.intthe low 32 bits of the original time stamp.intthe high 32 bits of the time it was executed.intthe low 32 bits of the time it was executed. The command was received too late to be executed on time.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "other",
+      "type": "method",
+      "signature": ".other(optional)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "commandother",
+      "type": "method",
+      "signature": "commandother(optional)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 33,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.453807"
+}

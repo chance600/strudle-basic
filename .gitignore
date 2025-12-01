@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific: Large Model Files
+data/models/base/
+data/models/strudel_lora/
+data/models/xet/
+
+# Project-specific: Training artifacts
+wandb/
+*.ckpt
+
+# Project-specific: Local tools
+.qodo/
+.trae/
+
+# Keep datasets and indexes (small)
+!data/models/datasets/
+!data/processed/

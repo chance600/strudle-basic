@@ -1,0 +1,78 @@
+{
+  "chunk_id": "8dd1fb8361e3deff2ab3058c8d46156d",
+  "content": "ment is supplied in this command. maxLogins is not supported by supernova. /status Query the status. Replies to sender with the following message: /status.reply int1. unused.intnumber of unit generators.intnumber of synths.intnumber of groups.intnumber of loaded synth definitions.floataverage percent CPU usage for signal processingfloatpeak percent CPU usage for signal processingdoublenominal sample ratedoubleactual sample rate NOTE: /status messages won't be posted, if the server is in /dumpOSC mode /cmd Plug-in defined command. stringcommand name...any arguments Commands are defined by plug-ins./dumpOSC Display incoming OSC messages. intcode Turns on and off printing of the contents of incoming Open Sound Control messages. This is useful when debugging your command stream. The values for the code are as follows: 0turn dumping OFF.1print the parsed contents of the message.2print the contents in hexadecimal.3print both the parsed and hexadecimal representations of the contents.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "splay",
+      "type": "classe",
+      "signature": "splay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.636463"
+}

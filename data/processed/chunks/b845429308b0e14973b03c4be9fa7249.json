@@ -1,0 +1,134 @@
+{
+  "chunk_id": "b845429308b0e14973b03c4be9fa7249",
+  "content": "ted groupthen for each node in the subtree: intnode IDintnumber of child nodes contained within this node. If -1 this is a synth, if >=0 it's a groupthen, if this node is a synth:symbolthe SynthDef name for this node.then, if flag (see above) is true:intnumControls for this synth (M)M * symbol or intcontrol name or indexfloat or symbolvalue or control bus mapping symbol (e.g. 'c1') N.B. The order of nodes corresponds to their execution order on the server. Thus child nodes (those contained within a group) are listed immediately following their parent. See the method Server:queryAllNodes for an example of how to process this reply.Unit Generator Commands /u_cmd Send a command to a unit generator. intnode IDintunit generator indexstringcommand name...any arguments Sends all arguments following the command name to the unit generator to be performed. Commands are defined by unit generator plug ins.Buffer Commands Buffers are stored in a global array, indexed by integers starting at zero.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 275,
+        "end": 284,
+        "content": "synth (M)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "flag",
+      "type": "method",
+      "signature": "flag (see above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "method",
+      "signature": "synth (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "symbol",
+      "type": "method",
+      "signature": "symbol (e.g. 'c1')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "nodes",
+      "type": "method",
+      "signature": "nodes (those contained within a group)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 22,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.442747"
+}

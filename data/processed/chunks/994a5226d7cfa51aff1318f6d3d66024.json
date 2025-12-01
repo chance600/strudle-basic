@@ -1,0 +1,50 @@
+{
+  "chunk_id": "994a5226d7cfa51aff1318f6d3d66024",
+  "content": "urse try bigger values to make it really noisy. a = 0 should give back the input mostly unperturbed.</p></blockquote><p>You can also check <a href=\"http://mathworld.wolfram.com/ConformalMapping.html\" target=\"_blank\" rel=\"noopener noreferrer\">this link</a>.</p><ul><li><code>real</code>: ???</li><li><code>imag</code>: ???</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"spectral-enhance\">Spectral enhance<a class=\"hash-link\" href=\"#spectral-enhance\" title=\"Direct link to heading\">​</a></h4><p>Made by <a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>.</p><ul><li><code>enhance</code>: ???</li></ul></div><footer class=\"theme-doc-footer docusaurus-mt-lg\"><div class=\"theme-doc-footer-edit-meta-row row\"><div class=\"col\"><a href=\"https://github.com/tidalcycles/tidal-doc/tree/main/docs/reference/effects.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 36,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.897715"
+}

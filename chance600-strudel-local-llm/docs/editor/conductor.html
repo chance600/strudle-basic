@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conductor</title>
+<style>
+:root{--bg:#0b0d10;--fg:#dfe3e7;--muted:#6b7480;--accent:#0a7;--accent2:#07a;--border:#1b1f24;--panel:#12161b}
+body{font-family:System-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;height:100vh;display:flex;background:var(--bg);color:var(--fg)}
+#left{width:50%;border-right:1px solid var(--border);display:flex;flex-direction:column}
+#right{width:50%;display:flex;flex-direction:column}
+#topbar{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid var(--border);background:var(--panel)}
+#title{font-weight:600;letter-spacing:.2px}
+#barcontrols{display:flex;gap:10px;align-items:center}
+select,button{background:transparent;color:var(--fg);border:1px solid var(--border);border-radius:10px;padding:6px 10px}
+button:hover{border-color:var(--muted)}
+#bpm{min-width:64px;text-align:center;border:1px solid var(--border);border-radius:10px;padding:6px 10px}
+#tabs{display:flex;gap:8px;padding:8px;border-bottom:1px solid var(--border);overflow:auto}
+.tab{padding:6px 12px;border:1px solid var(--border);border-radius:12px;cursor:pointer;background:var(--panel)}
+.tab.active{background:var(--fg);color:#000;border-color:var(--fg)}
+#editor{flex:1;display:flex;padding:8px;gap:8px}
+textarea{flex:1;border:1px solid var(--border);border-radius:12px;padding:10px;background:#0e1217;color:var(--fg);font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace}
+#controls{width:360px;display:flex;flex-direction:column;gap:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.section{border:1px solid var(--border);border-radius:12px;padding:10px;background:var(--panel)}
+.section h3{margin:0 0 8px 0;font-size:13px;color:var(--muted)}
+.row{display:flex;align-items:center;gap:8px}
+input[type=range]{appearance:none;width:180px;height:4px;background:var(--border);border-radius:4px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:14px;background:var(--fg);border-radius:50%}
+button{cursor:pointer}
+#apply{border-color:var(--accent);background:var(--accent);color:#fff}
+#insert{border-color:var(--accent2);background:var(--accent2);color:#fff}
+#copy,#download{border-color:var(--muted)}
+#status{padding:8px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);background:var(--panel)}
+#status .bad{color:#ff5252;font-weight:600}
+#visuals{flex:1;border-top:1px solid var(--border)}
+#visuals iframe{border:0;width:100%;height:100%;filter:saturate(1)}
+.light{--bg:#f7f8fa;--fg:#0b0d10;--muted:#44505f;--accent:#0a7;--accent2:#07a;--border:#d7dbe0;--panel:#ffffff}
+</style>
+</head>
+<body>
+<div id="left">
+  <div id="topbar">
+    <div id="title">Conductor</div>
+    <div id="barcontrols">
+      <button id="tap">Tap</button>
+      <div id="bpm">-- BPM</div>
+      <select id="theme">
+        <option value="dark">Dark</option>
+        <option value="light">Light</option>
+      </select>
+      <select id="visualPreset">
+        <option value="none">Visual: None</option>
+        <option value="hue">Visual: Hue</option>
+        <option value="scale">Visual: Scale</option>
+        <option value="rotate">Visual: Rotate</option>
+        <option value="contrast">Visual: Contrast</option>
+        <option value="luma">Visual: Luma</option>
+        <option value="saturate">Visual: Saturate</option>
+        <option value="blur">Visual: Blur</option>
+        <option value="scene">Visual: Scene (Bands)</option>
+      </select>
+      <select id="sceneMode">
+        <option value="auto">Scene: Auto</option>
+        <option value="intro">Scene: Intro</option>
+        <option value="groove">Scene: Groove</option>
+        <option value="break">Scene: Break</option>
+        <option value="finale">Scene: Finale</option>
+      </select>
+      <select id="sceneStability">
+        <option value="5">Stability: 5f</option>
+        <option value="10">Stability: 10f</option>
+        <option value="20" selected>Stability: 20f</option>
+        <option value="30">Stability: 30f</option>
+        <option value="40">Stability: 40f</option>
+      </select>
+      <label style="display:flex;align-items:center;gap:6px"><input id="transitions" type="checkbox">Transitions</label>
+      <select id="controllerPreset">
+        <option value="launchpad">Controller: Launchpad</option>
+        <option value="keyboard">Controller: Keyboard</option>
+        <option value="custom">Controller: Custom</option>
+      </select>
+    </div>
+  </div>
+  <div id="tabs"></div>
+  <div id="editor">
+    <textarea id="code"></textarea>
+    <div id="controls">
+      <div class="section">
+        <h3>Effects</h3>
+        <div class="grid">
+          <div class="row"><label>Gain</label><input id="gain" type="range" min="0" max="2" step="0.01"><span id="gainv"></span></div>
+          <div class="row"><label>Speed</label><input id="speed" type="range" min="0.25" max="2" step="0.01"><span id="speedv"></span></div>
+          <div class="row"><label>Shape</label><input id="shape" type="range" min="0" max="1" step="0.01"><span id="shapev"></span></div>
+          <div class="row"><label>LPF</label><input id="lpf" type="range" min="100" max="10000" step="10"><span id="lpfv"></span></div>
+          <div class="row"><label>HPF</label><input id="hpf" type="range" min="20" max="5000" step="10"><span id="hpfv"></span></div>
+        </div>
+        <div class="row"><button id="macro_hush">Hush</button><button id="macro_xfade">Xfade</button><button id="macro_halftime">Halftime</button><button id="macro_ramp">Ramp</button><button id="macro_relax">Relax</button></div>
+        <div class="row"><button id="apply">Apply</button><button id="copy">Copy</button><button id="download">Download .strudel</button><button id="openStrudel">Open Strudel</button></div>
+      </div>
+      <div class="section">
+        <h3>Compose</h3>
+        <div class="grid">
+          <div class="row"><label>Key</label><select id="comp_key"><option value="c">C</option><option value="d">D</option><option value="e">E</option><option value="f">F</option><option value="g">G</option><option value="a">A</option><option value="b">B</option></select></div>
+          <div class="row"><label>Scale</label><select id="comp_scale"><option value="minor">minor</option><option value="major">major</option><option value="dorian">dorian</option><option value="mixolydian">mixolydian</option><option value="chromatic">chromatic</option></select></div>
+          <div class="row"><label>Style</label><select id="comp_style"><option value="melody">melody</option><option value="chords">chords</option><option value="drums">drums</option></select></div>
+          <div class="row"><label>Bars</label><input id="comp_bars" type="number" min="1" max="64" value="8"></div>
+          <div class="row"><label>Density</label><input id="comp_density" type="range" min="1" max="8" value="4"><span id="comp_densityv">4</span></div>
+        </div>
+        <div class="grid">
+          <div class="row" style="grid-column:1/3"><label>Prompt</label><textarea id="comp_prompt" rows="3" style="width:100%"></textarea></div>
+          <div class="row"><label>Seed</label><input id="comp_seed" type="number" min="0" max="999999" value="0"></div>
+          <label style="display:flex;align-items:center;gap:6px"><input id="comp_match" type="checkbox">Match Scene</label>
+          <div class="row"><label>Model</label><select id="comp_model"><option value="deterministic" selected>deterministic</option><option value="local-llm">local-llm</option></select></div>
+          <div class="row"><label>Model Name</label><input id="comp_model_name" type="text" value="llama3"></div>
+          <div class="row"><label>Max Tokens</label><input id="comp_max_tokens" type="number" min="64" max="2048" value="256"></div>
+          <div class="row"><button id="testModel">Test Model</button></div>
+        </div>
+        <div class="row"><button id="generate">Generate</button><button id="insertExample">Insert Example</button><button id="startCue">Start Cue</button><button id="stopCue">Stop Cue</button></div>
+      </div>
+      <div class="row"><button id="saveMap">Save Mapping</button><button id="exportAudit">Export Audit</button></div>
+    </div>
+  </div>
+  <div id="status">Unknown functions: <span id="unknown" class="bad">none</span> • Preflight: <span id="preflight">—</span> • Cue: <span id="cue">—</span> • Scene: <span id="sceneStatus">—</span> • FPS: <span id="fps">—</span> • Stability: <span id="stability">20f</span> • Model: <span id="modelStatus">deterministic</span></div>
+</div>
+<div id="right">
+  <div id="visuals"></div>
+</div>
+<script src="assets/conductor.js"></script>
+</body>
+</html>

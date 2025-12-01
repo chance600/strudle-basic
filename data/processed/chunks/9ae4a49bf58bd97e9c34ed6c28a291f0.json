@@ -1,0 +1,99 @@
+{
+  "chunk_id": "9ae4a49bf58bd97e9c34ed6c28a291f0",
+  "content": "§â .controlDict .controlDict = value An IdentityDictionary of the ControlName's, indexed by name. This can be used for fast lookup of control index by name, for example to set a specific element of a multichannel control..controlNames .controlNames = value Returns: an array of Strings with the names of controls.outputs .outputs = value Returns: an array of IODesc that describes the available outputs..inputs .inputs = value Returns: an array of IODesc that describes the available inputs..specs A Dictionary of ControlSpecs for a SynthDef. Equivalent to: d.metadata[\\specs].hasGate .hasGate = value is true if the Synthdef has a gate input.canFreeSynth .canFreeSynth = value is true if the Synth can free itself (via some means, usually a doneAction)Discussion: This can be used to decide if to remove a Synth directly via free-message.SynthDescLib.global.at(\\default).canFreeSynth; â§â .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDesc_1762228654.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 10407,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synthdef",
+      "type": "classe",
+      "signature": "Synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDesc",
+      "type": "classe",
+      "signature": "SynthDesc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "at",
+      "type": "method",
+      "signature": ".at(\\default)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "itself",
+      "type": "method",
+      "signature": "itself (via some means, usually a doneAction)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "load",
+    "classes",
+    "equivalent",
+    "synthdescplusgui",
+    "synthdef",
+    "this",
+    "reading",
+    "synthdesc",
+    "contains",
+    "ugen",
+    "stream",
+    "thereafter",
+    "object",
+    "controlspec",
+    "xout",
+    "osc",
+    "undocumented",
+    "textarchivemdplugin",
+    "nodes"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 13,
+  "processing_timestamp": "2025-11-09T17:54:49.055889"
+}

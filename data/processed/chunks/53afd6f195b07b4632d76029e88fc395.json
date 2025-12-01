@@ -1,0 +1,127 @@
+{
+  "chunk_id": "53afd6f195b07b4632d76029e88fc395",
+  "content": "re controlled through its instance of ServerOptions. See the ServerOptions helpfile for more detail. A server also holds an instance of a Recorder (for recording output into a file) and a Volume (main output level).NOTE: By default, there is always one default server, which is stored in the interpreter variable 's'. E.g. you can boot the default server by calling s.boots.boot; { SinOsc.ar * 0.1 }.play(s); // play a synth on the server ⧉✔ The server application may be in three different states: running, not running, or unresponsive (for example while loading large files from disk).s.serverRunning // returns true if it is true ⧉✔ NOTE: If you get the message \"Mismatched sample rates are not supported.\" it may be helpful to follow these steps:1. set your device to the sample rate you want 2. check the device name in the boot posting of the server 3. set both sample rate and device (s.options.sampleRate = …; s.options.device = \"…\") 4. reboot the server: \"s.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 400,
+        "end": 407,
+        "content": "play(s)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "play",
+      "type": "method",
+      "signature": ".play(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Recorder",
+      "type": "method",
+      "signature": "Recorder (for recording output into a file)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Volume",
+      "type": "method",
+      "signature": "Volume (main output level)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "unresponsive",
+      "type": "method",
+      "signature": "unresponsive (for example while loading large files from disk)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "device",
+      "type": "method",
+      "signature": "device (s.options.sampleRate = …; s.options.device = \"…\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.798798"
+}

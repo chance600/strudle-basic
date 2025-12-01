@@ -1,0 +1,206 @@
+{
+  "chunk_id": "e6d6dec50e767fe6008eb0d836326b4d",
+  "content": "server's node order Note: A Synth is not a valid target for \\addToHead and \\addToTail.Discussion: s.boot; // create a Synth at the head of the default Server's default group // based on the SynthDef \"default\" x = Synth.new(\"default\"); s.queryAllNodes; // note the default group (ID 1) x.free; // Using an arrayed control // run this block first to make the SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1))); }).add; ) // then this a short while later x = Synth(\"help-synth\", [freq: [500, 501, 510]]); x = Synth(\"help-synth\", [freq: [500, 501, 510]]); x.set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1); x.set(\\freq, [3] * 400 + [1, 2, 3], \\out, 1); x.free; â§â Synth.newPaused(defName, args, target, addAction: 'addToHead') As new above, but creates a node which is paused. This can be started by calling run on it.s.boot; x = Synth.newPaused(\"default\"); s.queryAllNodes; // see I'm here x.run; // true is the default x.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 15094,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 357,
+        "end": 467,
+        "content": "SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 518,
+        "end": 562,
+        "content": "Synth(\"help-synth\", [freq: [500, 501, 510]])"
+      },
+      {
+        "language": "supercollider",
+        "start": 568,
+        "end": 612,
+        "content": "Synth(\"help-synth\", [freq: [500, 501, 510]])"
+      },
+      {
+        "language": "supercollider",
+        "start": 440,
+        "end": 467,
+        "content": "Mix(SinOsc.ar(freq, 0, 0.1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 616,
+        "end": 664,
+        "content": "set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1)"
+      },
+      {
+        "language": "supercollider",
+        "start": 668,
+        "end": 710,
+        "content": "set(\\freq, [3] * 400 + [1, 2, 3], \\out, 1)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Mix",
+      "type": "classe",
+      "signature": "Mix",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(\"default\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, Mix(SinOsc.ar(freq, 0, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\freq, [1, 2, 3] * 400 + [1, 2, 3], \\out, 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newPaused",
+      "type": "method",
+      "signature": ".newPaused(defName, args, target, addAction: 'addToHead')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "method",
+      "signature": "group (ID 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef ( SynthDef(\"help-synth\", { |freq = #[440, 450, 460], out = 0| Out.ar(out, Mix(SinOsc.ar(freq, 0, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\"help-synth\", [freq: [500, 501, 510]])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:49.502377"
+}

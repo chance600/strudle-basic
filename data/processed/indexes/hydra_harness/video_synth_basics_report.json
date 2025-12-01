@@ -1,0 +1,14 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+  "mode": "render",
+  "input_chars": 19145,
+  "snippet_chars": 27,
+  "snippet_present": true,
+  "snippet_source": "originalCode",
+  "playwright_found": true,
+  "success": true,
+  "screenshot": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/hydra_harness/video_synth_basics_output.png",
+  "stderr": "",
+  "stdout": "",
+  "duration_ms": 3393
+}

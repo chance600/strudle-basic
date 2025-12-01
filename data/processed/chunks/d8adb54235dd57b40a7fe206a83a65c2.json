@@ -1,0 +1,138 @@
+{
+  "chunk_id": "d8adb54235dd57b40a7fe206a83a65c2",
+  "content": "Strudel REPL 🌀strudel REPLplayupdate shufflesharelearn99123456789101112131415161718192021222324252627282930313233›// licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/// by Felix Roosawait loadCsound`instr CoolSynth iduration = p3 ifreq = p4 igain = p5 ioct = octcps(ifreq) kpwm = oscili(.05, 8) asig = vco2(igain, ifreq, 4, .5 + kpwm) asig += vco2(igain, ifreq * 2) idepth = 2 acut = transegr:a(0, .005, 0, idepth, .06, -4.2, 0.001, .01, -4.2, 0) ; filter envelope asig = zdf_2pole(asig, cpsoct(ioct + acut + 2), 0.5) iattack = .01 isustain = .5 idecay = .1 irelease = .1 asig *= linsegr:a(0, iattack, 1, idecay, isustain, iduration, isustain, irelease, 0) out(asig, asig)endin`\"<0 2 [4 6](3,4,2) 3*2>\".off(1/4, add(2)).off(1/2, add(6)).scale('D minor').note()//.pianoroll().",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_60.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1568,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 295,
+        "end": 303,
+        "content": "s(ifreq)"
+      },
+      {
+        "language": "javascript",
+        "start": 785,
+        "end": 791,
+        "content": "note()"
+      },
+      {
+        "language": "javascript",
+        "start": 768,
+        "end": 784,
+        "content": "scale('D minor')"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "scale",
+      "type": "function",
+      "signature": ".scale('D minor')",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "type": "function",
+      "signature": ".note()",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "octcps",
+      "type": "function",
+      "signature": "octcps",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "oscili",
+      "type": "function",
+      "signature": "oscili",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "sound",
+      "type": "operator",
+      "signature": "sound",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "freq",
+      "type": "operator",
+      "signature": "freq",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "type": "operator",
+      "signature": "gain",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "filter",
+      "type": "operator",
+      "signature": "filter",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "saw",
+      "type": "operator",
+      "signature": "saw",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "type": "operator",
+      "signature": "scale",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "note",
+    "sound",
+    "synth",
+    "strudel",
+    "scale",
+    "javascript",
+    "gain",
+    "please",
+    "cycle",
+    "felix",
+    "also",
+    "repl",
+    "coolsynth",
+    "haskell",
+    "replplayupdate",
+    "filter",
+    "sample",
+    "envelope",
+    "roosawait"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.494650"
+}

@@ -1,0 +1,50 @@
+{
+  "chunk_id": "2719e791743b3648944600d555b6ef6c",
+  "content": "a class=\"hash-link\" href=\"#basic-effects\" title=\"Direct link to heading\">​</a></h2><h3 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"pitch\">Pitch<a class=\"hash-link\" href=\"#pitch\" title=\"Direct link to heading\">​</a></h3><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"octer\">Octer<a class=\"hash-link\" href=\"#octer\" title=\"Direct link to heading\">​</a></h4><p>Made by Ben Gold. <a href=\"https://sonic-pi.net/\" target=\"_blank\" rel=\"noopener noreferrer\">Sonic Pi</a>'s octaver.</p><ul><li><code>octer</code>: octave harmonics</li><li><code>octersub</code>: half-frequency harmonics</li><li><code>octersubsub</code>: quarter-frequency harmonics</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"frequency-shifter\">Frequency Shifter<a class=\"hash-link\" href=\"#frequency-shifter\" title=\"Direct link to heading\">​</a></h4><p>Made by Ben Gold. Simple frequency shifter.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 14,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.091517"
+}

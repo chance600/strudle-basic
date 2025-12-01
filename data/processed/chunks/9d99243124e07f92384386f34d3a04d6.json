@@ -1,0 +1,57 @@
+{
+  "chunk_id": "9d99243124e07f92384386f34d3a04d6",
+  "content": "Defs for Tidal threads on the Tidal Club forum.\"><link data-rh=\"true\" rel=\"icon\" href=\"/img/favicon.ico\"><link data-rh=\"true\" rel=\"canonical\" href=\"https://tidalcycles.org/docs/reference/synthesizers\"><link data-rh=\"true\" rel=\"alternate\" href=\"https://tidalcycles.org/docs/reference/synthesizers\" hreflang=\"en\"><link data-rh=\"true\" rel=\"alternate\" href=\"https://tidalcycles.org/docs/reference/synthesizers\" hreflang=\"x-default\"><link data-rh=\"true\" rel=\"preconnect\" href=\"https://J249KQ0XHA-dsn.algolia.net\" crossorigin=\"anonymous\"><link rel=\"alternate\" type=\"application/rss+xml\" href=\"/blog/rss.xml\" title=\"Tidal Cycles RSS Feed\"> <link rel=\"alternate\" type=\"application/atom+xml\" href=\"/blog/atom.xml\" title=\"Tidal Cycles Atom Feed\"> <link rel=\"search\" type=\"application/opensearchdescription+xml\" title=\"Tidal Cycles\" href=\"/opensearch.xml\"><link rel=\"stylesheet\" href=\"/assets/css/styles.c31ea3b4.css\"> <link rel=\"preload\" href=\"/assets/js/runtime~main.16d46d55.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 2
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.466192"
+}

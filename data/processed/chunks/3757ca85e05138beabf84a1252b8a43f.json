@@ -1,0 +1,134 @@
+{
+  "chunk_id": "3757ca85e05138beabf84a1252b8a43f",
+  "content": "where it’s not, freq and its default value for that synth are mentioned in its parameter list below.cautionSome undocumented parameters are included without descriptions.Additive synthesis​supergong​An example of additive synthesis, building up a gong-like noise from a sum of sine-wave harmonics. Notice how the envelope timescale and amplitude can be scaled as a function of the harmonic frequency.voice (0): provides something like a tone knobdecay (1): adjusts how the harmonics decayaccelerate (0): for pitch glided1 $ n (slow 2 $ fmap (*7) $ run 8) # s \"supergong\" # decay \"[1 0.2]/4\" # voice \"[0.5 0]/8\"Substractive synthesis​supersquare​A moog-inspired square-wave synth; variable-width pulses with filter frequency modulated by an LFO:voice: controls the pulse width (exactly zero or one will make no sound)decay (0): the decayaccelerate (0): pitch glidesemitone (12): how far off in pitch the secondary oscillator is (need not be integer)resonance (0.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "voice",
+      "type": "method",
+      "signature": ".voice (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "knobdecay",
+      "type": "method",
+      "signature": "knobdecay (1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decayaccelerate",
+      "type": "method",
+      "signature": "decayaccelerate (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "width",
+      "type": "method",
+      "signature": "width (exactly zero or one will make no sound)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "method",
+      "signature": "decay (0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "glidesemitone",
+      "type": "method",
+      "signature": "glidesemitone (12)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "is",
+      "type": "method",
+      "signature": "is (need not be integer)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:48.392303"
+}

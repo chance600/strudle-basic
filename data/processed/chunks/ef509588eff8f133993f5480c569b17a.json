@@ -1,0 +1,71 @@
+{
+  "chunk_id": "ef509588eff8f133993f5480c569b17a",
+  "content": "rity Function glossary ```strudel .pixelate() ```",
+  "content_type": "mixed",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/video synth basics_1762214831.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1810,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 35,
+        "end": 45,
+        "content": "pixelate()"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 3
+  },
+  "functions": [
+    {
+      "name": "pixelate",
+      "type": "function",
+      "signature": "pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "operator",
+      "signature": "pixelate",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pixelate",
+      "type": "method",
+      "signature": ".pixelate()",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "record",
+    "oscillator",
+    "pixelate",
+    "clicks",
+    "book",
+    "embed",
+    "function",
+    "processor",
+    "diff",
+    "instead",
+    "image",
+    "noise",
+    "updating",
+    "output",
+    "june",
+    "javascript",
+    "modularity",
+    "iteration",
+    "kaleid"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:48.362456"
+}

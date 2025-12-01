@@ -1,0 +1,155 @@
+{
+  "chunk_id": "a3f001fb911090b4dc48116efafe52f2",
+  "content": "annels: 1) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asBus.sc .asGroup From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asGroup.sc .asNodeID From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asTarget.sc .asTarget From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/Control/asTarget.sc .audioBusAllocator .bootInProcess .bootInit(recover: false) .bootServerApp(onComplete) .bufferAllocator .cachedBufferAt(bufnum) .cachedBuffersDo(func) .calculateViewBounds From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.sc .closeBundle(time) .cmdPeriod .connectSharedMemory .connectToServerAddr(onComplete, maxAttempts: 10) .controlBusAllocator .defaultGroupID .disconnectSharedMemory .dumpMode .emacsbuf .freeAllBuffers .freeDefaultGroups .freeMyDefaultGroup .getControlBusValue(busIndex) .getControlBusValues(busIndex, busChannels) .",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bootInit",
+      "type": "method",
+      "signature": ".bootInit(recover: false)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bootServerApp",
+      "type": "method",
+      "signature": ".bootServerApp(onComplete)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "cachedBufferAt",
+      "type": "method",
+      "signature": ".cachedBufferAt(bufnum)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "cachedBuffersDo",
+      "type": "method",
+      "signature": ".cachedBuffersDo(func)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "closeBundle",
+      "type": "method",
+      "signature": ".closeBundle(time)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "connectToServerAddr",
+      "type": "method",
+      "signature": ".connectToServerAddr(onComplete, maxAttempts: 10)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getControlBusValue",
+      "type": "method",
+      "signature": ".getControlBusValue(busIndex)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getControlBusValues",
+      "type": "method",
+      "signature": ".getControlBusValues(busIndex, busChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 46,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.486429"
+}

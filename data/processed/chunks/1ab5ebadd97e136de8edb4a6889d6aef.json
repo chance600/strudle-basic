@@ -1,0 +1,120 @@
+{
+  "chunk_id": "1ab5ebadd97e136de8edb4a6889d6aef",
+  "content": "erverMeter // Retrieve the new position of the ServerMeter window: s.meter.position // -> Point(200.0, 200.0) // Retrieve the current bounds of the ServerMeter window: s.meter.window.bounds // -> Rect(200.0, 200.0, 134.0, 230.0) â§â Arguments: numIns the number of input channels. The default is nil and the number of input channels defined by Server.local.options.numInputBusChannels is used when using a local server.numOuts the number of output channels. The default is nil and the number of output channels defined by Server.local.options.numOutputBusChannels is used when using a local server.position the position of the meter window, i.e. the singleton instance of ServerMeter. (See ServerMeter: -position.) The default is `nil`, and the scope window will appear near the bottom-left side of the display: left: 5; bottom: 277. .plotTree(interval, bounds) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 11
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "splay",
+      "type": "classe",
+      "signature": "splay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "plotTree",
+      "type": "method",
+      "signature": ".plotTree(interval, bounds)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Point",
+      "type": "method",
+      "signature": "Point(200.0, 200.0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Rect",
+      "type": "method",
+      "signature": "Rect(200.0, 200.0, 134.0, 230.0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 33,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.194538"
+}

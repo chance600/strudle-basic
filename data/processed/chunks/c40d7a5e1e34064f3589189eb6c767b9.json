@@ -1,0 +1,85 @@
+{
+  "chunk_id": "c40d7a5e1e34064f3589189eb6c767b9",
+  "content": "ta control value Takes a list of pairs of bus indices and values and sets the buses to those values./c_setn Set ranges of bus value(s). N * intstarting bus indexintnumber of sequential buses to change (M)M * float or inta control value Set contiguous ranges of buses to sets of values. For each range, the starting bus index is given followed by the number of channels to change, followed by the values./c_fill Fill ranges of bus value(s). N * intstarting bus indexintnumber of buses to fill (M)float or intvalue Set contiguous ranges of buses to single values. For each range, the starting sample index is given followed by the number of buses to change, followed by the value to fill./c_get Get bus value(s). N * inta bus index Takes a list of buses and replies to sender with the corresponding /c_set command./c_getn Get ranges of bus value(s). N * intstarting bus indexintnumber of sequential buses to get (M) Get contiguous ranges of buses.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "change",
+      "type": "method",
+      "signature": "change (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "fill",
+      "type": "method",
+      "signature": "fill (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": "get (M)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 31,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.428612"
+}

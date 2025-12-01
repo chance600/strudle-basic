@@ -1,0 +1,71 @@
+{
+  "chunk_id": "fa942e4a649de0a723ade96172bdaa04",
+  "content": "bar_LWe7\" id=\"audio-input\">Audio Input<a class=\"hash-link\" href=\"#audio-input\" title=\"Direct link to heading\">​</a></h3><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"in\">in<a class=\"hash-link\" href=\"#in\" title=\"Direct link to heading\">​</a></h4><p>Live audio input:</p><ul><li><code>in</code>: audio input</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"inr\">inr<a class=\"hash-link\" href=\"#inr\" title=\"Direct link to heading\">​</a></h4><p>Pitch shifted live audio input:</p><ul><li><code>inr</code>: audio input</li><li><code>accelerate</code> (0): pitch-glide</li></ul><h3 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"other-synths-and-goodies\">Other synths and goodies<a class=\"hash-link\" href=\"#other-synths-and-goodies\" title=\"Direct link to heading\">​</a></h3><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"imp\">imp<a class=\"hash-link\" href=\"#imp\" title=\"Direct link to heading\">​</a></h4><p>Modulated band limited impulse:</p><ul><li><code>accelerate</code> (0):",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 59,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.550092"
+}

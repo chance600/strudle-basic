@@ -1,0 +1,106 @@
+{
+  "chunk_id": "005cb4564acb941ccdf4f5ea6cb2f66b",
+  "content": "; ServerTree.add(f); s.boot; s.queryAllNodes; // note the group within the default group ServerTree.remove(f); â§â ServerBoot and ServerQuit provide similar functionality at boot and quit times.GUI methods .makeGui(w) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.sc Create and show the server window. The window responds to a number of keyboard shortcuts: keyactionnPost a representation of this Server's current node tree to the post window. (See -queryAllNodes)NAs 'n' above but include controls.lShow input/output level meters. (See -meter)pShow graphical view of the node tree. (See -plotTree)(space)Boot server if not already booted. (See -boot)sShow scope window. (See -scope)fShow frequency analyzer window. (See -freqscope)dToggle dumping of OSC messages.mToggle mute.0Reset volume to 0 db. .makeWindow(w) From extension in /usr/local/share/SuperCollider/SCClassLibrary/Common/GUI/PlusGUI/Control/ServerPlusGUI.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "method",
+      "signature": ".add(f)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "remove",
+      "type": "method",
+      "signature": ".remove(f)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeGui",
+      "type": "method",
+      "signature": ".makeGui(w)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "makeWindow",
+      "type": "method",
+      "signature": ".makeWindow(w)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 30,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.333285"
+}

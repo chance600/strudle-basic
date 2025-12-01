@@ -1,0 +1,30 @@
+{
+  "chunk_id": "2e6e78de618f32f7618acb06596303fa",
+  "content": "{'url': 'https://doc.sccode.org/Classes/NetAddr.html', 'timestamp': 1762228652, 'hash': '9e9333a23610dfd5', 'content_type': 'supercollider', 'identifier': 'Classes_NetAddr', 'doc_type': 'supercollider_reference', 'path': 'Classes/NetAddr.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_NetAddr_1762228652.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Classes/NetAddr.html",
+      "timestamp": 1762228652,
+      "hash": "9e9333a23610dfd5",
+      "content_type": "supercollider",
+      "identifier": "Classes_NetAddr",
+      "doc_type": "supercollider_reference",
+      "path": "Classes/NetAddr.html",
+      "suite": "supercollider"
+    },
+    "file_size": 270,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "netaddr",
+    "classes"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.993968"
+}

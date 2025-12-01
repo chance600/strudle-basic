@@ -1,0 +1,155 @@
+{
+  "chunk_id": "e80373a47432b9dae683a3fe168ba50c",
+  "content": "oise1.kr(rate, depth * ffreq, ffreq); RLPF.ar(in, lfo, rq, 10).distort * 0.15; }, [0.1, 0.1, 0.1, 0.1], // lags for rate ffreq, depth and rq 2 // numChannels ); ) // now make a simple reverb ( ~makeEffect.value(\\reverb, { |in, env| // in and env come from the wrapper. var input; input = in; 16.do({ input = AllpassC.ar(input, 0.04, Rand(0.001, 0.04), 3) }); input }, nil, // no lags 2 // numChannels ); ) // something to process x = { { Decay2.ar(Dust2.ar(3), mul: PinkNoise.ar(0.2)) } ! 2 }.play; y = Synth.tail(s, \\wah); z = Synth.tail(s, \\reverb, [\\wet, 0.5]); // we used an arg named gate, so Node-release can crossfade out the effects y.release; // setting gate to zero has the same result z.set(\\gate, 0); x.free; ⧉✔ common argument names: out and gate // arguments named 'out' and 'gate' are commonly used to specify an output bus and // EnvGen gate respectively. Although not required, using them can help with consistency // and interchangeability.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 698,
+        "end": 711,
+        "content": "set(\\gate, 0)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "PinkNoise",
+      "type": "classe",
+      "signature": "PinkNoise",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "RLPF",
+      "type": "classe",
+      "signature": "RLPF",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Decay",
+      "type": "classe",
+      "signature": "Decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(rate, depth * ffreq, ffreq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(in, lfo, rq, 10)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": ".value(\\reverb, { |in, env| // in and env come from the wrapper. var input; input = in; 16.do({ input = AllpassC.ar(input, 0.04, Rand(0.001, 0.04)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tail",
+      "type": "method",
+      "signature": ".tail(s, \\wah)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\gate, 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "reverb",
+      "type": "method",
+      "signature": "reverb ( ~makeEffect.value(\\reverb, { |in, env| // in and env come from the wrapper. var input; input = in; 16.do({ input = AllpassC.ar(input, 0.04, Rand(0.001, 0.04)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 26,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:48.372548"
+}

@@ -1,0 +1,40 @@
+{
+  "chunk_id": "f3a5f16ba1287919d34d5ca3ee00b536",
+  "content": "cript version of tidalcycles, which is a popular live coding language for music, written in Haskell. You can find the source code at github. Please consider to support this project to ensure ongoing development 💖",
+  "content_type": "text",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_139.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1974,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "note",
+    "cat",
+    "strudel",
+    "scale",
+    "stack",
+    "javascript",
+    "slow",
+    "gain",
+    "please",
+    "cycle",
+    "fast",
+    "felix",
+    "also",
+    "repl",
+    "haskell",
+    "replplayupdate",
+    "roossamples",
+    "sample",
+    "delay"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 3,
+  "processing_timestamp": "2025-11-09T17:54:36.217027"
+}

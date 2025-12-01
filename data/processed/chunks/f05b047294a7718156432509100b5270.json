@@ -1,0 +1,30 @@
+{
+  "chunk_id": "f05b047294a7718156432509100b5270",
+  "content": "{'url': 'https://doc.sccode.org/Classes/Server.html', 'timestamp': 1762228653, 'hash': 'e2b6e305a3848d6e', 'content_type': 'supercollider', 'identifier': 'Classes_Server', 'doc_type': 'supercollider_reference', 'path': 'Classes/Server.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Classes/Server.html",
+      "timestamp": 1762228653,
+      "hash": "e2b6e305a3848d6e",
+      "content_type": "supercollider",
+      "identifier": "Classes_Server",
+      "doc_type": "supercollider_reference",
+      "path": "Classes/Server.html",
+      "suite": "supercollider"
+    },
+    "file_size": 267,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "classes",
+    "server"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.992227"
+}

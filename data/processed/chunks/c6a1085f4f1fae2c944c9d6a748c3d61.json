@@ -1,0 +1,71 @@
+{
+  "chunk_id": "c6a1085f4f1fae2c944c9d6a748c3d61",
+  "content": "rt, this leads to the shared memory interface of one of the servers being overwritten by the other..serverBooting true if the server is booting, false otherwise..hasBooted true if the server has booted. The server is not guaranteed to have a correct clientID, nor is it guaranteed that actions in ServerTree will have run yet..serverRunning true only if the server is fully ready. A server is fully ready once it has booted, received a reply to a /notify command, been given a client ID, and after the ServerTree has run..unresponsive true if the server is unresponsive (specifically, if it has failed to respond after ServerOptions: -pingsBeforeConsideredDead ping attempts); false otherwise..isLocal true if the server is running on the same machine as sclang, false otherwise..remoteControlled .remoteControlled = value true if the server is not being controlled by the machine on which it is running, false otherwise. This value is the same as isLocal unless explicitly set..",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "unresponsive",
+      "type": "method",
+      "signature": "unresponsive (specifically, if it has failed to respond after ServerOptions: -pingsBeforeConsideredDead ping attempts)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 24,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.700125"
+}

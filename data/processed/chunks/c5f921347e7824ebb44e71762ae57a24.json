@@ -1,0 +1,31 @@
+{
+  "chunk_id": "c5f921347e7824ebb44e71762ae57a24",
+  "content": "{'url': 'https://doc.sccode.org/Classes/SynthDef.html', 'timestamp': 1762228651, 'hash': 'a9d9364205d1f5c2', 'content_type': 'supercollider', 'identifier': 'Classes_SynthDef', 'doc_type': 'supercollider_reference', 'path': 'Classes/SynthDef.html', 'suite': 'supercollider'}",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.json",
+  "metadata": {
+    "original_data": {
+      "url": "https://doc.sccode.org/Classes/SynthDef.html",
+      "timestamp": 1762228651,
+      "hash": "a9d9364205d1f5c2",
+      "content_type": "supercollider",
+      "identifier": "Classes_SynthDef",
+      "doc_type": "supercollider_reference",
+      "path": "Classes/SynthDef.html",
+      "suite": "supercollider"
+    },
+    "file_size": 273,
+    "code_blocks": [],
+    "has_examples": false
+  },
+  "functions": [],
+  "keywords": [
+    "synth",
+    "classes",
+    "synthdef"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 1,
+  "processing_timestamp": "2025-11-09T17:54:34.989162"
+}

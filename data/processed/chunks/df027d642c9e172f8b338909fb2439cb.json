@@ -1,0 +1,71 @@
+{
+  "chunk_id": "df027d642c9e172f8b338909fb2439cb",
+  "content": "have played), meaning only every fourth synth node is visible. */ 5.wait; // wait for 5 seconds. x.stop; // stop the playback of the pattern 2.wait; // wait for 2 seconds. s.nodeTreeView.close; // close the plotTree window } ) â§â bounds The bounds of the s.plotTree window. A Rect specifying position and size of the window. The size does not include the border and title bar. Position is measured from the bottom-left corner of the screen in the same manner as bounds argument for Window: *new. The minimum size is 395 for width and 386 for height. Any values smaller than these will be automatically adjusted to the minimum values.// Create plotTree window at the default position with default size: s.plotTree; // Move plotTree window to the defined position with defined size: s.plotTree(2, Rect(200, 200, 100, 200)); // <- The size (width: 100; height: 200) is smaller than the minimum size, so the size will be adjusted. s.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "plotTree",
+      "type": "method",
+      "signature": ".plotTree(2, Rect(200, 200, 100, 200)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "size",
+      "type": "method",
+      "signature": "size (width: 100; height: 200)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 36,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:48.605329"
+}

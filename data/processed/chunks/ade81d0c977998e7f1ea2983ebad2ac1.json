@@ -1,0 +1,78 @@
+{
+  "chunk_id": "ade81d0c977998e7f1ea2983ebad2ac1",
+  "content": "thod can cause a click if the node is not silent at the time it is freed./n_run Turn node on or off. N * intnode IDintrun flag If the run flag set to zero then the node will not be executed.If the run flag is set back to one, then it will be executed. Using this method to start and stop nodes can cause a click if the node is not silent at the time run flag is toggled./n_set Set a node's control value(s). intnode IDN * int or stringa control index or namefloat or inta control value Takes a list of pairs of control indices and values and sets the controls to those values. If the node is a group, then it sets the controls of every node in the group. This message now supports array type tags ($[ and $]) in the control/value component of the OSC message. Arrayed control values are applied in the manner of n_setn (i.e., sequentially starting at the indexed or named control)./n_setn Set ranges of a node's control value(s).",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 34763,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "type": "method",
+      "signature": "value(s)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tags",
+      "type": "method",
+      "signature": "tags ($[ and $])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "n_setn",
+      "type": "method",
+      "signature": "n_setn (i.e., sequentially starting at the indexed or named control)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 9,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.276311"
+}

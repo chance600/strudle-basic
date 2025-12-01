@@ -1,0 +1,401 @@
+{
+  "chunk_id": "9d77ceb9b54dede8ad4c19fac7fc93ba",
+  "content": "/* An orbit encapsulates a continuous state that affects all sounds played in it. It has default parameters for all sounds, which can be set, e.g. pan, and which can be overridden from tidal. Its globalEffects are e.g. delay, reverb, and also the monitor which handles the audio output routing. You can add and remove effects at runtime. Settable parameters are also: - fadeTime (fade in and out of each sample grain) - amp (gain) - minSustain (samples shorter than that are dropped). - outBus (channel offset for the audio output) Via the defaultParentEvent, you can also set parameters (use the set message): - lag (offset all events) - lock (if set to 1, syncs delay times with cps) */ DirtOrbit { var <dirt, <outBus, <orbitIndex; var <server; var <synthBus, <globalEffectBus, <dryBus; var <group, <globalEffects; var <>minSustain; var <>defaultParentEvent; *new { |dirt, outBus, orbitIndex = 0| ^super.newCopyArgs(dirt, outBus, orbitIndex).init } init { server = dirt.server; if(server.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 441,
+        "end": 483,
+        "content": "in (samples shorter than that are dropped)"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "DirtOrbit",
+      "signature": "DirtOrbit { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "signature": "new { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "init",
+      "signature": "init { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "initDefaultGlobalEffects",
+      "signature": "initDefaultGlobalEffects { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "globalEffects_",
+      "signature": "globalEffects_ { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "collect",
+      "signature": "collect { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "doOnServerTree",
+      "signature": "doOnServerTree { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "cmdPeriod",
+      "signature": "cmdPeriod { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "initNodeTree",
+      "signature": "initNodeTree { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "reverseDo",
+      "signature": "reverseDo { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "value",
+      "signature": "value { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "valuePairs",
+      "signature": "valuePairs { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "outBus_",
+      "signature": "outBus_ { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "signature": "set { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "pairsDo",
+      "signature": "pairsDo { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "signature": "get { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "setGlobalEffects",
+      "signature": "setGlobalEffects { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "do",
+      "signature": "do { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "getGlobalEffect",
+      "signature": "getGlobalEffect { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "detect",
+      "signature": "detect { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "amp_",
+      "signature": "amp_ { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "amp",
+      "signature": "amp { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "fadeTime_",
+      "signature": "fadeTime_ { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "fadeTime",
+      "signature": "fadeTime { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "freeSynths",
+      "signature": "freeSynths { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "bind",
+      "signature": "bind { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "startSendRMS",
+      "signature": "startSendRMS { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "stopSendRMS",
+      "signature": "stopSendRMS { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "free",
+      "signature": "free { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "makeDefaultParentEvent",
+      "signature": "makeDefaultParentEvent { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "make",
+      "signature": "make { ",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    },
+    {
+      "name": "notFound",
+      "signature": "~notFound = {",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "supercollider",
+      "source_type": "supercollider",
+      "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647.txt",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:37.595710"
+}

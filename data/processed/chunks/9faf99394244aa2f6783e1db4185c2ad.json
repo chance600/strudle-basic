@@ -1,0 +1,50 @@
+{
+  "chunk_id": "9faf99394244aa2f6783e1db4185c2ad",
+  "content": "<a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>. Number of teeth and width of the comb are all controlled using one floating point number:</p><ul><li><code>comb</code>: number of teeths and width of the comb filter</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"spectral-high-pass-filter\">Spectral high pass filter<a class=\"hash-link\" href=\"#spectral-high-pass-filter\" title=\"Direct link to heading\">​</a></h4><p>Made by <a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>. * <code>hbrick</code>: floats from <code>0.0</code> to <code>1.0</code></p><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"spectral-low-pass-filter\">Spectral low pass filter<a class=\"hash-link\" href=\"#spectral-low-pass-filter\" title=\"Direct link to heading\">​</a></h4><p>Made by <a href=\"https://madskjeldgaard.dk/\" target=\"_blank\" rel=\"noopener noreferrer\">Mads Kjeldgaard</a>.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 26,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:48.687750"
+}

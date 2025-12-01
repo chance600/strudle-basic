@@ -1,0 +1,190 @@
+{
+  "chunk_id": "bce70e204545eaf77c60f9d8a3dadf9e",
+  "content": "Strudel REPL 🌀 strudel REPL play update shuffle share learn 99 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 › // licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ // by Felix Roos n ( \"a4 [a3 c3] a3 c3\" . sub ( \"<7 12 5 12>\" . slow ( 2 ) ) . off ( 1 / 4 , x => x . add ( 7 ) ) . off ( 1 / 8 , x => x . add ( 12 ) ) ) . slow ( 2 ) . legato ( sine . range ( 0.3 , 2 ) . slow ( 28 ) ) . s ( \"sawtooth square\" . fast ( 2 ) ) . cutoff ( cosine . range ( 500 , 4000 ) . slow ( 16 ) ) . gain ( .5 ) . room ( .5 ) welcome samples console reference settings 🌀 welcome You have found strudel , a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and experts alike. To get started: 1. hit play - 2. change something - 3. hit update If you don't like what you hear, try shuffle ! To learn more about what this all means, check out the interactive tutorial .",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_26.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1300,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 202,
+        "end": 259,
+        "content": "n ( \"a4 [a3 c3] a3 c3\" . sub ( \"<7 12 5 12>\" . slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 406,
+        "end": 440,
+        "content": "s ( \"sawtooth square\" . fast ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 502,
+        "end": 513,
+        "content": "gain ( .5 )"
+      },
+      {
+        "language": "javascript",
+        "start": 249,
+        "end": 259,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 341,
+        "end": 351,
+        "content": "slow ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 390,
+        "end": 401,
+        "content": "slow ( 28 )"
+      },
+      {
+        "language": "javascript",
+        "start": 430,
+        "end": 440,
+        "content": "fast ( 2 )"
+      },
+      {
+        "language": "javascript",
+        "start": 486,
+        "end": 497,
+        "content": "slow ( 16 )"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 15
+  },
+  "functions": [
+    {
+      "name": "slow",
+      "type": "function",
+      "signature": "slow ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "legato",
+      "type": "function",
+      "signature": "legato ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "range",
+      "type": "function",
+      "signature": "range ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "square",
+      "type": "function",
+      "signature": "square",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "function",
+      "signature": "fast ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "cutoff",
+      "type": "function",
+      "signature": "cutoff ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "type": "function",
+      "signature": "gain ",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "type": "operator",
+      "signature": "gain",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "type": "operator",
+      "signature": "slow",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "fast",
+      "type": "operator",
+      "signature": "fast",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "sine",
+      "type": "operator",
+      "signature": "sine",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "saw",
+      "type": "operator",
+      "signature": "saw",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "square",
+      "type": "operator",
+      "signature": "square",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "REPL",
+      "type": "operator",
+      "signature": "REPL",
+      "category": "strudel",
+      "line_number": 1
+    },
+    {
+      "name": "samples",
+      "type": "operator",
+      "signature": "samples",
+      "category": "strudel",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "roos",
+    "javascript",
+    "fast",
+    "sample",
+    "felix",
+    "slow",
+    "also",
+    "repl",
+    "gain",
+    "haskell",
+    "please",
+    "strudel",
+    "cycle"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.440318"
+}

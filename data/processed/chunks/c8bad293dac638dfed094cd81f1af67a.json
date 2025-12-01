@@ -1,0 +1,169 @@
+{
+  "chunk_id": "c8bad293dac638dfed094cd81f1af67a",
+  "content": "dex = 0| ^super.newCopyArgs(dirt, outBus, orbitIndex).init } init { server = dirt.server; if(server.serverRunning.not) { Error(\"SuperCollider server '%' not running. Couldn't start DirtOrbit\".format(server.name)).warn; ^this }; group = server.nextPermNodeID; synthBus = Bus.audio(server, dirt.numChannels); dryBus = Bus.audio(server, dirt.numChannels); globalEffectBus = Bus.audio(server, dirt.numChannels); minSustain = 8 / server.sampleRate; this.initDefaultGlobalEffects; this.initNodeTree; this.makeDefaultParentEvent; ServerTree.add(this, server); // synth node tree init CmdPeriod.add(this); } initDefaultGlobalEffects { this.globalEffects = [ // all global effects sleep when the input is quiet for long enough and no parameters are set. GlobalDirtEffect(\\dirt_delay, [\\delaytime, \\delayfeedback, \\delaySend, \\delayAmp, \\lock, \\cps]), GlobalDirtEffect(\\dirt_reverb, [\\size, \\room, \\dry]), GlobalDirtEffect(\\dirt_leslie, [\\leslie, \\lrate, \\lsize]), GlobalDirtEffect(\\dirt_rms, [\\rmsReplyRate,",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtOrbit_1762228647_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4547,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "init",
+      "type": "function",
+      "signature": "init { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "initDefaultGlobalEffects",
+      "type": "function",
+      "signature": "initDefaultGlobalEffects { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "tDef",
+      "type": "classe",
+      "signature": "tDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newCopyArgs",
+      "type": "method",
+      "signature": ".newCopyArgs(dirt, outBus, orbitIndex)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(server.name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "audio",
+      "type": "method",
+      "signature": ".audio(server, dirt.numChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "method",
+      "signature": ".add(this, server)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(server.serverRunning.not)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Error",
+      "type": "method",
+      "signature": "Error(\"SuperCollider server '%' not running. Couldn't start DirtOrbit\".format(server.name)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "GlobalDirtEffect",
+      "type": "method",
+      "signature": "GlobalDirtEffect(\\dirt_delay, [\\delaytime, \\delayfeedback, \\delaySend, \\delayAmp, \\lock, \\cps])",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "globaldirteffect",
+    "settable",
+    "group",
+    "synth",
+    "supercollider",
+    "error",
+    "tdef",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "dirtevent",
+    "audio",
+    "dirtorbit",
+    "sample",
+    "servertree",
+    "cmdperiod",
+    "couldn",
+    "midi"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.639440"
+}

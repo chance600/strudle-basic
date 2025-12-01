@@ -1,0 +1,164 @@
+{
+  "chunk_id": "42b2d17818f10515bb17141c913c75d9",
+  "content": "s = args ?? { this.getMsgFunc(instrument).valueEnvir }; args.asControlInput.flop.do { |each| server.sendMsg(\\s_new, instrument, -1, // no id 1, // add action: addToTail group, // send to group *each.asOSCArgArray // append all other args ) } } sendGateSynth { server.sendMsg(\\s_new, \"dirt_gate\" ++ ~numChannels, -1, // no id 1, // add action: addToTail ~synthGroup, // send to group *[ in: orbit.synthBus.index, // read from synth bus, which is reused out: orbit.dryBus.index, // write to orbital dry bus amp: ~amp, gain: ~gain, overgain: ~overgain, sample: ~hash, // required for the cutgroup mechanism cut: ~cut.abs, sustain: ~sustain, // after sustain, free all synths and group fadeInTime: ~fadeInTime, // fade in fadeTime: ~fadeTime // fade out ] ) } prepareSynthGroup { |outerGroup| ~synthGroup = server.nextNodeID; server.sendMsg(\\g_new, ~synthGroup, 1, outerGroup ? orbit.group); if(~cut != 0) { this.addFlotsam }; } addFlotsam { orbit.dirt.flotsam.put(~synthGroup, Flotsam(~synthGroup, ~cut.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 5302,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 18
+  },
+  "functions": [
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendGateSynth",
+      "type": "function",
+      "signature": "sendGateSynth { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prepareSynthGroup",
+      "type": "function",
+      "signature": "prepareSynthGroup { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "addFlotsam",
+      "type": "function",
+      "signature": "addFlotsam { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getMsgFunc",
+      "type": "method",
+      "signature": ".getMsgFunc(instrument)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\\s_new, instrument, -1, // no id 1, // add action: addToTail group, // send to group *each.asOSCArgArray // append all other args )",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(~cut != 0)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "flotsam",
+    "sample",
+    "dirtevent",
+    "group",
+    "error",
+    "synthdesclib",
+    "synth",
+    "osc",
+    "dsp"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.333251"
+}

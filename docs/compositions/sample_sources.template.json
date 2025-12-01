@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "url": "https://example.org/cc0/strings/violin_legato.wav",
+      "bank": "strings",
+      "filename": "violin_legato.wav",
+      "license": { "type": "CC0", "notes": "public domain dedication" },
+      "source": "Example CC0 strings pack"
+    },
+    {
+      "url": "https://example.org/cc0/choir/choir_ah.wav",
+      "bank": "choir",
+      "filename": "choir_ah.wav",
+      "license": { "type": "CC0", "notes": "public domain dedication" },
+      "source": "Example CC0 choir pack"
+    },
+    {
+      "url": "https://example.org/cc0/808/808bd.wav",
+      "bank": "808",
+      "filename": "808bd.wav",
+      "license": { "type": "CC0", "notes": "public domain dedication" },
+      "source": "Example CC0 808 pack"
+    },
+    {
+      "url": "https://example.org/cc0/nature/birds_morning.wav",
+      "bank": "nature",
+      "filename": "birds_morning.wav",
+      "license": { "type": "CC0", "notes": "public domain dedication" },
+      "source": "Example CC0 nature pack"
+    }
+  ]
+}

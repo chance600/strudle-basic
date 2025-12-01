@@ -1,0 +1,14 @@
+{
+  "input_source": "data/raw/hydra_docs/docs/sources_1762214832.html",
+  "mode": "render",
+  "input_chars": 25394,
+  "snippet_chars": 68,
+  "snippet_present": true,
+  "snippet_source": "originalCode",
+  "playwright_found": true,
+  "success": true,
+  "screenshot": "/Users/alec/VS/music-projects/strudle-basic/data/processed/indexes/hydra_harness/sources_output.png",
+  "stderr": "",
+  "stdout": "",
+  "duration_ms": 3316
+}

@@ -1,0 +1,106 @@
+{
+  "chunk_id": "33523f3f92d6fb90d14544504af1928c",
+  "content": "reason, the recording will also fail.)numChannels a String the number of output channels to record.Discussion: If you do not specify a path than a file will be created in your recordings folder (see the note above on this) called SC_thisDateAndTime. Changes to the header or sample format, or to the number of channels must be made before calling this..record(path, bus, numChannels, node, duration) Starts or resumes recording the output.Arguments: path this is optional, and is passed to prepareForRecord (above).bus the bus to record - defaults to 0numChannels the number of channels to record - defaults to 2node the node to record - defaults to server rootnodeduration duration to record - defaults to infDiscussion: If you have not called prepareForRecord first (see above) then it will be invoked for you (but that adds a slight delay before recording starts for real)..pauseRecording Pauses recording. Can be resumed by executing record again..",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "record",
+      "type": "method",
+      "signature": ".record(path, bus, numChannels, node, duration)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "folder",
+      "type": "method",
+      "signature": "folder (see the note above on this)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prepareForRecord",
+      "type": "method",
+      "signature": "prepareForRecord (above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "first",
+      "type": "method",
+      "signature": "first (see above)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "you",
+      "type": "method",
+      "signature": "you (but that adds a slight delay before recording starts for real)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 40,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:49.475153"
+}

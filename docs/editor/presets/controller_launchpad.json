@@ -1,0 +1,14 @@
+{
+  "cc": {
+    "1": "gain",
+    "2": "speed",
+    "3": "shape",
+    "4": "lpf",
+    "5": "hpf"
+  },
+  "notes": {
+    "60": "hush",
+    "61": "xfade",
+    "62": "halftime"
+  }
+}

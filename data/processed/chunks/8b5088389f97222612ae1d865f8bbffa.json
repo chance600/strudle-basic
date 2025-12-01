@@ -1,0 +1,99 @@
+{
+  "chunk_id": "8b5088389f97222612ae1d865f8bbffa",
+  "content": "ng envelopes at Synth instantiation. This requires an arrayed control to be defined in the SynthDef. There are two ways to define arrayed controls: NamedControl -- recommended for flexibility and clarity.Literal arrays (as noted above). NamedControl can accept default values determined in code. For example, passing an envelope requires four values per breakpoint. It is easy to create a template for the arrayed control by writing NamedControl.kr(\\env, Env.newClear(numSegments: 8).asArray). Literal arrays may be more convenient for very small arrays where all of the default values are known in advance. In general, it is likely to be simpler in most cases to use NamedControl for arrayed controls. See the example under Array Arguments.Static versus Dynamic Elements It is important to understand that although a single def can provide a great deal of flexibility through its arguments, etc., it is nevertheless a static entity.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 8
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(\\env, Env.newClear(numSegments: 8)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "arrays",
+      "type": "method",
+      "signature": "arrays (as noted above)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:49.219770"
+}

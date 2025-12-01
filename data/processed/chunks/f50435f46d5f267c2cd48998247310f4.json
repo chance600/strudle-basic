@@ -1,0 +1,92 @@
+{
+  "chunk_id": "f50435f46d5f267c2cd48998247310f4",
+  "content": "raries, publishing to the gallery video synth basics # overview of hydra’s modular approach and main function types: sources, color, geometry, blending, and modulation external sources # using webcams, images, videos, html canvas elements, and live streams inside a hydra sketch sequencing # change values over time in your patches using arrays and arrow functions interactivity # get external data to interact with your visuals such as your mouse position, audio or midi messages into hydra extending hydra # using hydra-synth extensions. incorporating other javascript libraries such as p5.js, THREE.js, Tone.js. writing your own GLSL functions. developing & contributing to the project. guides # deeper dives into hydra topics written by members of the community. June 10, 2025 Edit this page",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/learning_1762214830.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 1690,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "blend",
+      "type": "operator",
+      "signature": "blend",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "time",
+      "type": "operator",
+      "signature": "time",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mouse",
+      "type": "operator",
+      "signature": "mouse",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "audio",
+      "type": "operator",
+      "signature": "audio",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "english",
+    "canvas",
+    "record",
+    "clicks",
+    "book",
+    "embed",
+    "three",
+    "updating",
+    "june",
+    "output",
+    "tone",
+    "javascript",
+    "iteration",
+    "visual",
+    "hydra",
+    "glsl",
+    "webcam",
+    "blend",
+    "audio",
+    "video"
+  ],
+  "chunk_index": 1,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:48.473890"
+}

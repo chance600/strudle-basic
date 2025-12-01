@@ -1,0 +1,92 @@
+{
+  "chunk_id": "7a1ec7ae1efe583f1c79332d6fe0dd94",
+  "content": "3-plugins: https://github.com/supercollider/sc3-plugins/ * For proper usage you need https://github.com/tidalcycles/Tidal ## Installation from SuperCollider ``` include(\"SuperDirt\"); ``` Note: this also automatically installs the DirtSamples quark, which contains a large collection of sound files. It downloads them as a zip file. Sometimes, git fails to unpack these samples and they don't get listed. In this case, you have to unpack them \"manually\". ## Simple Setup `SuperDirt.start` You can pass `port`, `outBusses`, `senderAddr` as arguments. ## Setup with options For an example startup file, see the file `superdirt_startup.scd`. you can `load(<path>)` this from the SuperCollider startup file. ## Automatic startup If you want SuperDirt to start automatically, you can load it from the startup file. To do this, open the sc startup file (```File>Open startup file```) and add: ```load(\"... path to your tidal startup file ...\")```.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/readme_1762228647.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 4496,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "include",
+      "type": "method",
+      "signature": "include(\"SuperDirt\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "load",
+      "type": "method",
+      "signature": "load(<path>)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "file",
+      "type": "method",
+      "signature": "file (```File>Open startup file```)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "simple",
+    "purpose",
+    "automatic",
+    "note",
+    "sound",
+    "classes",
+    "free",
+    "extensions",
+    "synthdef",
+    "synth",
+    "requirements",
+    "dirtsamples",
+    "this",
+    "superdirt",
+    "supercollider",
+    "fitness",
+    "alex",
+    "foundation",
+    "public",
+    "warranty"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:49.389816"
+}

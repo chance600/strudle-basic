@@ -1,0 +1,204 @@
+{
+  "chunk_id": "629fa4a1e937146fb81da8dd20055767",
+  "content": "respectively. Although not required, using them can help with consistency // and interchangeability. 'gate' is particularly useful, as it allows for Node's release // method. ( SynthDef(\\synthDefTest, { |out, gate = 1, freq = 440| // doneAction: Done.freeSelf frees the synth when EnvGen is done Out.ar(out, SinOsc.ar(freq) * EnvGen.kr(Env.asr(0.1, 0.3, 1.3), gate, doneAction: Done.freeSelf)); }).store; // use store for compatibility with pattern example below ) x = Synth(\\synthDefTest, [\\out, 0]); // play out through hardware output bus 0 (see Out.help) x.release; // releases and frees the synth (if doneAction is > 2; see EnvGen) // equivalent: x = Synth(\\synthDefTest); // out defaults to zero, if no default arg is given. x.set(\\gate, 0); // if value is negative, it overrides the release time, to -1 - gate x = Synth(\\synthDefTest); x.set(\\gate, -5); // 4 second release // equivalent: x = Synth(\\synthDefTest); x.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 25549,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 177,
+        "end": 323,
+        "content": "SynthDef(\\synthDefTest, { |out, gate = 1, freq = 440| // doneAction: Done.freeSelf frees the synth when EnvGen is done Out.ar(out, SinOsc.ar(freq)"
+      },
+      {
+        "language": "supercollider",
+        "start": 469,
+        "end": 500,
+        "content": "Synth(\\synthDefTest, [\\out, 0])"
+      },
+      {
+        "language": "supercollider",
+        "start": 596,
+        "end": 636,
+        "content": "synth (if doneAction is > 2; see EnvGen)"
+      },
+      {
+        "language": "supercollider",
+        "start": 656,
+        "end": 676,
+        "content": "Synth(\\synthDefTest)"
+      },
+      {
+        "language": "supercollider",
+        "start": 821,
+        "end": 841,
+        "content": "Synth(\\synthDefTest)"
+      },
+      {
+        "language": "supercollider",
+        "start": 900,
+        "end": 920,
+        "content": "Synth(\\synthDefTest)"
+      },
+      {
+        "language": "supercollider",
+        "start": 733,
+        "end": 746,
+        "content": "set(\\gate, 0)"
+      },
+      {
+        "language": "supercollider",
+        "start": 845,
+        "end": 859,
+        "content": "set(\\gate, -5)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 16
+  },
+  "functions": [
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthDef",
+      "type": "classe",
+      "signature": "synthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, SinOsc.ar(freq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "kr",
+      "type": "method",
+      "signature": ".kr(Env.asr(0.1, 0.3, 1.3)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\gate, 0)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "method",
+      "signature": "SynthDef(\\synthDefTest, { |out, gate = 1, freq = 440| // doneAction: Done.freeSelf frees the synth when EnvGen is done Out.ar(out, SinOsc.ar(freq)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\\synthDefTest, [\\out, 0])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "method",
+      "signature": "synth (if doneAction is > 2; see EnvGen)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 27,
+  "total_chunks": 30,
+  "processing_timestamp": "2025-11-09T17:54:48.430442"
+}

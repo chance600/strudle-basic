@@ -1,0 +1,50 @@
+{
+  "validation_timestamp": "2025-11-09T17:54:49.599813",
+  "statistics": {
+    "total_chunks": 1694,
+    "valid_chunks": 1694,
+    "invalid_chunks": 0,
+    "chunks_with_warnings": 224,
+    "enhanced_chunks": 1034,
+    "total_errors": 0,
+    "total_warnings": 224,
+    "by_source_type": {
+      "supercollider": 565,
+      "strudel": 972,
+      "hydra": 141,
+      "youtube": 16
+    },
+    "by_content_type": {
+      "text": 1135,
+      "mixed": 552,
+      "code": 7
+    },
+    "function_stats": {
+      "strudel": 1782,
+      "hydra": 794,
+      "supercollider": 271
+    },
+    "content_quality": {
+      "metadata_only": 222,
+      "short_content": 6,
+      "has_code": 559,
+      "has_functions": 424
+    }
+  },
+  "sample_errors": [],
+  "sample_warnings": [
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only",
+    "Content appears to be metadata only"
+  ],
+  "recommendations": [
+    "High number of metadata-only chunks detected. Consider filtering these out or improving content extraction."
+  ]
+}

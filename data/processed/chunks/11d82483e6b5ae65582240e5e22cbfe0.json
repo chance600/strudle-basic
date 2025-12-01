@@ -1,0 +1,159 @@
+{
+  "chunk_id": "11d82483e6b5ae65582240e5e22cbfe0",
+  "content": "t, SinOsc.ar(freq, 0, 0.1)); }).add; ) x = Synth(\"help-Synth-get\"); x.set(\\freq, 220 + 440.rand); x.get(\\freq, { |value| (\"freq is now:\" + value + \"Hz\").postln }); x.free; ⧉✔ .getn(index, count, action) .getnMsg(index, count) Query the server for the current values of a sequential range of Controls (arguments).Arguments: index a control name or indexcount the number of sequential controls to query, starting at index.(action) a Function which will be evaluated with an Array containing the values passed as an argument when the reply is received..set( ... args) From superclass: Node Set the values of one or more Controls.Discussion: Example:x.set(\\freq, 440, \\amp, 0.5) ⧉✔ .seti( ... args) Set part of an arrayed control.Arguments: ... args A sequence of name, index, value triplets. nameThe name of the arrayed controlindexThe index into the arrayvalueThe new value to set, can be an array to set a range of elements. Discussion: NOTE: The synthdef has to be .",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Synth_1762228651_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 14884,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 43,
+        "end": 66,
+        "content": "Synth(\"help-Synth-get\")"
+      },
+      {
+        "language": "supercollider",
+        "start": 70,
+        "end": 96,
+        "content": "set(\\freq, 220 + 440.rand)"
+      },
+      {
+        "language": "supercollider",
+        "start": 550,
+        "end": 564,
+        "content": "set( ... args)"
+      },
+      {
+        "language": "supercollider",
+        "start": 648,
+        "end": 674,
+        "content": "set(\\freq, 440, \\amp, 0.5)"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synthdef",
+      "type": "classe",
+      "signature": "synthdef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(freq, 0, 0.1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\freq, 220 + 440.rand)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": ".get(\\freq, { |value| (\"freq is now:\" + value + \"Hz\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getn",
+      "type": "method",
+      "signature": ".getn(index, count, action)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "getnMsg",
+      "type": "method",
+      "signature": ".getnMsg(index, count)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "seti",
+      "type": "method",
+      "signature": ".seti( ... args)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Synth",
+      "type": "method",
+      "signature": "Synth(\"help-Synth-get\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Controls",
+      "type": "method",
+      "signature": "Controls (arguments)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "classes",
+    "synthdef",
+    "this",
+    "execution",
+    "order",
+    "ugen",
+    "object",
+    "then",
+    "osc",
+    "undocumented",
+    "nodes",
+    "once",
+    "nodeidallocator",
+    "sinosc",
+    "example",
+    "source",
+    "examples",
+    "scclasslibrary"
+  ],
+  "chunk_index": 12,
+  "total_chunks": 18,
+  "processing_timestamp": "2025-11-09T17:54:48.793823"
+}

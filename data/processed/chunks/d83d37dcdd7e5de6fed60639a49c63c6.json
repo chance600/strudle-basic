@@ -1,0 +1,92 @@
+{
+  "chunk_id": "d83d37dcdd7e5de6fed60639a49c63c6",
+  "content": "mory connectToServerAddr controlBusAllocator defaultGroupID disconnectSharedMemory dumpMode emacsbuf freeAllBuffers freeDefaultGroups freeMyDefaultGroup getControlBusValue getControlBusValues ifNotRunning ifRunning inProcess isRecording makeDefaultGroups name newAllocators newBufferAllocators newBusAllocators newNodeAllocators newScopeBufferAllocators nextBufferNumber nodeAllocator notified onBootAdd onBootRemove onQuitAdd onQuitRemove openBundle quitInProcess recordNode recorder remove schedSync scopeBufferAllocator scopeWindow sendDefaultGroups sendDefaultGroupsForClientIDs sendQuit sendStatusMsg serverMeter setControlBusValue setControlBusValues startAliveThread statusWatcher stopAliveThread syncTasks syncThread tree window Classes | Server > Abstractions Server : Object Object representing a server application Source: Server.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 42882,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Bus",
+      "type": "classe",
+      "signature": "Bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Group",
+      "type": "classe",
+      "signature": "Group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 51,
+  "processing_timestamp": "2025-11-09T17:54:49.060559"
+}

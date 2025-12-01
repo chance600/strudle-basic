@@ -1,0 +1,87 @@
+{
+  "chunk_id": "87d13144815f7217a2efc6d1f87f6403",
+  "content": "Speed; var useUnit; ~freq = ~freq.value; unitDuration = ~unitDuration.value; useUnit = unitDuration.notNil; if (~unit == \\c) { speed = speed * ~cps * if(useUnit) { unitDuration } { 1.0 } }; if(accelerate.isNil) { endSpeed = speed; avgSpeed = speed.abs; } { endSpeed = speed * (1.0 + accelerate); avgSpeed = speed.abs + endSpeed.abs * 0.5; }; if(useUnit) { if(~unit == \\rate) { ~unit = \\r }; // API adaption to tidal output switch(~unit, \\r, { unitDuration = unitDuration * ~length / avgSpeed; }, \\c, { unitDuration = unitDuration * ~length / avgSpeed; }, \\s, { unitDuration = ~length; }, { Error(\"this unit ('%') is not defined\".format(~unit)).throw }; ) }; sustain = ~sustain.value; sustain = sustain ?? { delta = ~delta.value; if(~legato.notNil) { delta * ~legato.value } { unitDuration = unitDuration ? delta; loop !? { unitDuration = unitDuration * loop.abs }; } }; // end samples if sustain exceeds buffer duration // for every buffer, unitDuration is (and should be) defined.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtEvent_1762228648_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 5302,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(~unit)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if (~unit == \\c)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "switch",
+      "type": "method",
+      "signature": "switch(~unit, \\r, { unitDuration = unitDuration * ~length / avgSpeed; }, \\c, { unitDuration = unitDuration * ~length / avgSpeed; }, \\s, { unitDuration = ~length; }, { Error(\"this unit ('%')",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "is",
+      "type": "method",
+      "signature": "is (and should be)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "bus",
+    "server",
+    "event",
+    "tidal",
+    "node",
+    "flotsam",
+    "sample",
+    "dirtevent",
+    "group",
+    "error",
+    "synthdesclib",
+    "synth",
+    "osc",
+    "dsp"
+  ],
+  "chunk_index": 2,
+  "total_chunks": 6,
+  "processing_timestamp": "2025-11-09T17:54:48.293107"
+}

@@ -1,0 +1,78 @@
+{
+  "chunk_id": "669010d213562c6140c3fe294b039f61",
+  "content": "ontrol the ratio of harmonics</li><li><code>voice</code> (0): causes variations in the levels of the 3 oscillators</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"superhoover\">superhoover<a class=\"hash-link\" href=\"#superhoover\" title=\"Direct link to heading\">​</a></h4><p>Hoover, adapted from <a href=\"http://superdupercollider.blogspot.com/2009/06/more-dominator-deconstruction.html\" target=\"_blank\" rel=\"noopener noreferrer\">Wouter Snoei</a>’s implementation:</p><ul><li><code>slide</code> (0): for the amount of initial pitch glide, positive slides up in pitch, negative slides down</li><li><code>decay</code> (0): for a different envelope shape</li><li><code>accelerate</code> (0): for constant pitch glide</li></ul><h4 class=\"anchor anchorWithStickyNavbar_LWe7\" id=\"superzow\">superzow<a class=\"hash-link\" href=\"#superzow\" title=\"Direct link to heading\">​</a></h4><p>Phased saws:</p><ul><li><code>decay</code> (0): for envelope shaping</li><li><code>accelerate</code> (0): for pitch",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 59579,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 5
+  },
+  "functions": [
+    {
+      "name": "saw",
+      "type": "classe",
+      "signature": "saw",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "decay",
+      "type": "classe",
+      "signature": "decay",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "copyright",
+    "creative",
+    "scroll",
+    "synthdef",
+    "each",
+    "state",
+    "drum",
+    "mastodon",
+    "listitem",
+    "next",
+    "gabor",
+    "full",
+    "ugen",
+    "code",
+    "basic",
+    "tidal",
+    "waveguide",
+    "documentation"
+  ],
+  "chunk_index": 25,
+  "total_chunks": 69,
+  "processing_timestamp": "2025-11-09T17:54:49.120541"
+}

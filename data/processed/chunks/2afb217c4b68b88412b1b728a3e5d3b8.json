@@ -1,0 +1,113 @@
+{
+  "chunk_id": "2afb217c4b68b88412b1b728a3e5d3b8",
+  "content": "oExisting = false| path = path ?? { \"../../Dirt-Samples/\".resolveRelative }; names.do { |name| this.loadSoundFileFolder(path +/+ name, name, appendToExisting) }; if(doNotReadYet.not) { \"\\n... file reading complete\\n\\n\".post }; } loadSoundFilesToBank { |paths, appendToExisting = false, bankName, namingFunction| var form = \"%_%\"; if(bankName.isNil) { Error(\"to load into a bank, you have to give a bank name\").throw }; namingFunction = namingFunction ?? { { |path| format(form, bankName, path.basename) } }; this.loadSoundFiles(paths, appendToExisting, namingFunction) } loadSoundFiles { |paths, appendToExisting = false, namingFunction = (_.basename)| // paths are folderPaths var folderPaths, memory; paths = paths ?? { \"../../Dirt-Samples/*\".resolveRelative }; folderPaths = if(paths.isString) { paths.pathMatch } { paths.asArray }; folderPaths = folderPaths.select(_.endsWith(Platform.pathSeparator.asString)); if(folderPaths.isEmpty) { \"no folders found in paths: '%'\".format(paths).",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFilesToBank",
+      "type": "function",
+      "signature": "loadSoundFilesToBank { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFiles",
+      "type": "function",
+      "signature": "loadSoundFiles { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFileFolder",
+      "type": "method",
+      "signature": ".loadSoundFileFolder(path +/+ name, name, appendToExisting)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFiles",
+      "type": "method",
+      "signature": ".loadSoundFiles(paths, appendToExisting, namingFunction)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "select",
+      "type": "method",
+      "signature": ".select(_.endsWith(Platform.pathSeparator.asString)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(paths)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(doNotReadYet.not)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Error",
+      "type": "method",
+      "signature": "Error(\"to load into a bank, you have to give a bank name\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:49.364078"
+}

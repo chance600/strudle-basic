@@ -1,0 +1,99 @@
+{
+  "chunk_id": "644f77638cf29bb3c2575257a8a89c61",
+  "content": "ses | Server > Abstractions Server : Object Object representing a server application Source: Server.scSubclasses: ScoreStreamPlayer See also: Server Guide, Multi-client Setups, ServerOptions, Server Architecture, Server Command Reference, ServerStatusWatcher, Audio device selection Description A Server object is a representation of a server application. It is used to control scsynth (or supernova) from the SuperCollider language. (See Server Guide, as well as Client vs Server for more details on the distinction.) It forwards OSC messages and has a number of allocators that keep track of IDs for nodes, buses, and buffers. The server application represented by a Server object might be running on the same machine as the sclang, or it may be running on a remote machine. Most of a Server's options are controlled through its instance of ServerOptions. See the ServerOptions helpfile for more detail.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 380,
+        "end": 400,
+        "content": "synth (or supernova)"
+      }
+    ],
+    "has_examples": false,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "scsynth",
+      "type": "method",
+      "signature": "scsynth (or supernova)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 3,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.521796"
+}

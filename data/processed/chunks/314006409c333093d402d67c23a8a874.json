@@ -1,0 +1,50 @@
+{
+  "chunk_id": "314006409c333093d402d67c23a8a874",
+  "content": "of client-side methods, you can also suppress errors temporarily, for the scope of a single bundle. -1turn off locally in the bundle -- error posting reverts to the \"permanent\" setting for the next message or bundle.-2turn on locally in the bundle. These \"temporary\" states accumulate within a single bundle -- so if you have nested calls to methods that use bundle-local error suppression, error posting remains off until all the layers have been unwrapped. If you use ['/error', -1] within a self-bundling method, you should always close it with ['/error', -2] so that subsequent bundled messages will take the correct error posting status. However, even if this is not done, the next bundle or message received will begin with the standard error posting status, as set by modes 0 or 1. Temporary error suppression may not affect asynchronous commands in every case./version Query the SuperCollider version. Replies to sender with the following message: /version.reply stringProgram name.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 1
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:48.670219"
+}

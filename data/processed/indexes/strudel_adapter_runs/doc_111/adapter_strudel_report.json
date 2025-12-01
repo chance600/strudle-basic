@@ -1,0 +1,11 @@
+{
+  "input_path": "data/raw/strudel_docs/doc_111.txt",
+  "input_chars": 1311,
+  "snippet_chars": 172,
+  "snippet_present": true,
+  "harness_path": "data/processed/indexes/strudel_adapter_runs/doc_111/strudel_adapter_harness.html",
+  "screenshot_path": "data/processed/indexes/strudel_adapter_runs/doc_111/strudel_adapter_output.png",
+  "playwright_found": true,
+  "success": true,
+  "duration_ms": 602
+}

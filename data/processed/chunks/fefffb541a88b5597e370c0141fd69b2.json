@@ -1,0 +1,141 @@
+{
+  "chunk_id": "fefffb541a88b5597e370c0141fd69b2",
+  "content": "ons.includesEqual(fileExt).not) { if(verbose) { \"\\nignored file: %\\n\".postf(path) }; ^nil } ^Buffer.readWithInfo(server, path, onlyHeader: doNotReadYet) } readMetaData { |path| ^this.readSmplMetaData(path) } // read the `smpl` chunk of a wave file, containing metadata such as pitch // https://www.recordingblogs.com/wiki/sample-chunk-of-a-wave-file // currently, there seems to be no direct way to read arbitrary wave chunks, so instead this function parses the data from the log written by libsndfile readSmplMetaData { |path| var midinote; try { var noteStr, fractStr, note, fract; SoundFile.use(path, { |sf| var headers, noteRe, fractRe; headers = sf.readHeaderAsString; noteRe = \" Midi Note\\\\s*:\\\\s*(.+?)\\\\s*\\n\"; fractRe = \" Pitch Fract.\\\\s*:\\\\s*(.+?)\\\\s*\\n\"; noteStr = headers.findRegexp(noteRe) !? _[1] !? _[1]; fractStr = headers.findRegexp(fractRe) !? _[1] !? _[1]; }); note = noteStr !? _.asInteger; fract = fractStr !? _.asFloat; if(note.notNil && fract.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 14
+  },
+  "functions": [
+    {
+      "name": "readMetaData",
+      "type": "function",
+      "signature": "readMetaData { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSmplMetaData",
+      "type": "function",
+      "signature": "readSmplMetaData { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "try",
+      "type": "function",
+      "signature": "try { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Buffer",
+      "type": "classe",
+      "signature": "Buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "includesEqual",
+      "type": "method",
+      "signature": ".includesEqual(fileExt)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postf",
+      "type": "method",
+      "signature": ".postf(path)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readWithInfo",
+      "type": "method",
+      "signature": ".readWithInfo(server, path, onlyHeader: doNotReadYet)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "readSmplMetaData",
+      "type": "method",
+      "signature": ".readSmplMetaData(path)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "use",
+      "type": "method",
+      "signature": ".use(path, { |sf| var headers, noteRe, fractRe; headers = sf.readHeaderAsString; noteRe = \" Midi Note\\\\s*:\\\\s*(.+?)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "findRegexp",
+      "type": "method",
+      "signature": ".findRegexp(noteRe)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(verbose)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 7,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:49.131194"
+}

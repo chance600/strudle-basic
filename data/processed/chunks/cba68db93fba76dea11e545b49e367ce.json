@@ -1,0 +1,176 @@
+{
+  "chunk_id": "cba68db93fba76dea11e545b49e367ce",
+  "content": "100) p1.rect(p1.random()*p1.width, p1.abs(p1.sin(time*2))*p1.height, 50, 50) } update = (dt)=> { p1.redraw(); } You could also use shape drawing functions such as rect directly inside update, but you’ll need to take into account the coordinate system won’t be reset automatically if modified, like when using draw. So you’ll have to reset it manually by putting actions between push() and pop(). This would also stop the frameCount increment.Note on using different frame rates #There are many situations where you can save resources by using a very low frame rate on p5 and a high one on Hydra or vice-versa. For example, if you want to place random shapes on the p5 canvas every second, you can set p5’s frameRate to 1 and leave Hydra’s fps undefined.TO DO: add example of using hydra as texture in p5Loading external scripts #The await loadScript() function lets you load other packaged javascript libraries within the hydra editor. Any javascript code can run in the hydra editor.THREE.",
+  "content_type": "text",
+  "source_type": "hydra",
+  "source_file": "data/raw/hydra_docs/docs/hydra_docs_v2_docs_learning_extending_hydra_extending_hydra_1762215596.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 13638,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 19
+  },
+  "functions": [
+    {
+      "name": "update",
+      "type": "function",
+      "signature": "update = (dt)=>",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "function",
+      "signature": "rect(p1.random()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "abs",
+      "type": "function",
+      "signature": "abs(p1.sin(time*2)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "redraw",
+      "type": "function",
+      "signature": "redraw()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "push",
+      "type": "function",
+      "signature": "push()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "pop",
+      "type": "function",
+      "signature": "pop()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "loadScript",
+      "type": "function",
+      "signature": "loadScript()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "shape",
+      "type": "operator",
+      "signature": "shape",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "diff",
+      "type": "operator",
+      "signature": "diff",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "add",
+      "type": "operator",
+      "signature": "add",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "time",
+      "type": "operator",
+      "signature": "time",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "fps",
+      "type": "operator",
+      "signature": "fps",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "rect",
+      "type": "method",
+      "signature": ".rect(p1.random()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "abs",
+      "type": "method",
+      "signature": ".abs(p1.sin(time*2)",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "redraw",
+      "type": "method",
+      "signature": ".redraw()",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "int",
+      "type": "shader",
+      "signature": "int",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "abs",
+      "type": "shader",
+      "signature": "abs",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "sin",
+      "type": "shader",
+      "signature": "sin",
+      "category": "hydra",
+      "line_number": 1
+    },
+    {
+      "name": "mod",
+      "type": "shader",
+      "signature": "mod",
+      "category": "hydra",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "custom",
+    "modulate",
+    "textureshow",
+    "note",
+    "there",
+    "gardeniteration",
+    "github",
+    "book",
+    "synth",
+    "diff",
+    "meshbasicmaterial",
+    "this",
+    "perspectivecamera",
+    "scale",
+    "settingssequencing",
+    "webpagecustom",
+    "glslusing",
+    "livecodingusing",
+    "output"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.290473"
+}

@@ -1,0 +1,106 @@
+{
+  "chunk_id": "2d7c4cb62f42275d926fe945cf849dc1",
+  "content": ".pathSeparator.asString)); if(folderPaths.isEmpty) { \"no folders found in paths: '%'\".format(paths).warn; ^this }; memory = this.memoryFootprint; \"\\n\\n% existing sample bank%:\\n\".postf(folderPaths.size, if(folderPaths.size > 1) { \"s\" } { \"\" }); folderPaths.do { |folderPath| this.loadSoundFileFolder(folderPath, namingFunction.(folderPath), appendToExisting) }; if(doNotReadYet) { \"\\n ... sample banks registered, will read files as necessary\".postln; } { \"\\n... file reading complete. Required % MB of memory.\\n\\n\".format( this.memoryFootprint - memory div: 1e6 ).post }; } loadSoundFileFolder { |folderPath, name, appendToExisting = false, sortFiles = true| var files; if(File.exists(folderPath).not) { \"\\ncouldn't read '%' files, path doesn't exist: %.\".format(name, folderPath).postln; ^this }; files = pathMatch(folderPath.standardizePath +/+ \"*\"); // dependent on operating system if(sortFiles) { files.sort }; if(files.notEmpty) { name = name.asSymbol; this.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/superdirt/classes_DirtSoundLibrary_1762228649_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 11587,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 9
+  },
+  "functions": [
+    {
+      "name": "do",
+      "type": "function",
+      "signature": "do { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFileFolder",
+      "type": "function",
+      "signature": "loadSoundFileFolder { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "format",
+      "type": "method",
+      "signature": ".format(paths)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "postf",
+      "type": "method",
+      "signature": ".postf(folderPaths.size, if(folderPaths.size > 1)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "loadSoundFileFolder",
+      "type": "method",
+      "signature": ".loadSoundFileFolder(folderPath, namingFunction.(folderPath)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "exists",
+      "type": "method",
+      "signature": ".exists(folderPath)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "if",
+      "type": "method",
+      "signature": "if(folderPaths.isEmpty)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pathMatch",
+      "type": "method",
+      "signature": "pathMatch(folderPath.standardizePath +/+ \"*\")",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "buffer",
+    "note",
+    "synthdef",
+    "synth",
+    "todo",
+    "this",
+    "required",
+    "symbol",
+    "samples",
+    "identitydictionary",
+    "error",
+    "server",
+    "event",
+    "tidal",
+    "dirt",
+    "synthdesclib",
+    "dirteventtypes",
+    "fract",
+    "dirtsoundlibrary",
+    "file"
+  ],
+  "chunk_index": 5,
+  "total_chunks": 14,
+  "processing_timestamp": "2025-11-09T17:54:48.352198"
+}

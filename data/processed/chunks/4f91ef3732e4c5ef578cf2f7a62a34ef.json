@@ -1,0 +1,464 @@
+{
+  "chunk_id": "4f91ef3732e4c5ef578cf2f7a62a34ef",
+  "content": "Strudel REPL 🌀strudel REPLplayupdate shufflesharelearn991234567891011121314151617181920›⌄// licensed with CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/// by Felix Roossamples({bass:'https://cdn.freesound.org/previews/614/614637_2434927-hq.mp3',dino:{b4:'https://cdn.freesound.org/previews/316/316403_5123851-hq.mp3'}})setVoicingRange('lefthand', ['c3','a4'])stack(s('bass').loopAt(8).clip(1),s(\"bd*2, ~ sd,hh*4\"),note(\"Abm7\".voicings('lefthand').struct(\"x(3,8,1)\".slow(2))),\"0 1 2 3\".scale('ab4 minor pentatonic').superimpose(x=>x.add(.1)).sometimes(x=>x.add(12)).note().s('sawtooth').cutoff(sine.range(400,2000).slow(16)).gain(.8).decay(perlin.range(.05,.2)).sustain(0).delay(sine.range(0,.5).slow(32)).degradeBy(.4).room(1),note(\"<b4 eb4>\").s('dino').delay(.8).slow(8).room(.5))welcomesamplesconsolereferencesettings🌀 welcomeYou have found strudel, a new live coding platform to write dynamic music pieces in the browser! It is free and open-source and made for beginners and",
+  "content_type": "mixed",
+  "source_type": "strudel",
+  "source_file": "data/raw/strudel_docs/doc_149.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 1544,
+    "code_blocks": [
+      {
+        "language": "javascript",
+        "start": 194,
+        "end": 339,
+        "content": "s({bass:'https://cdn.freesound.org/previews/614/614637_2434927-hq.mp3',dino:{b4:'https://cdn.freesound.org/previews/316/316403_5123851-hq.mp3'}})"
+      },
+      {
+        "language": "javascript",
+        "start": 385,
+        "end": 394,
+        "content": "s('bass')"
+      },
+      {
+        "language": "javascript",
+        "start": 413,
+        "end": 433,
+        "content": "s(\"bd*2, ~ sd,hh*4\")"
+      },
+      {
+        "language": "javascript",
+        "start": 434,
+        "end": 466,
+        "content": "note(\"Abm7\".voicings('lefthand')"
+      },
+      {
+        "language": "javascript",
+        "start": 569,
+        "end": 583,
+        "content": "s(x=>x.add(12)"
+      },
+      {
+        "language": "javascript",
+        "start": 585,
+        "end": 591,
+        "content": "note()"
+      },
+      {
+        "language": "javascript",
+        "start": 592,
+        "end": 605,
+        "content": "s('sawtooth')"
+      },
+      {
+        "language": "javascript",
+        "start": 644,
+        "end": 652,
+        "content": "gain(.8)"
+      },
+      {
+        "language": "javascript",
+        "start": 692,
+        "end": 714,
+        "content": "delay(sine.range(0,.5)"
+      },
+      {
+        "language": "javascript",
+        "start": 747,
+        "end": 763,
+        "content": "note(\"<b4 eb4>\")"
+      },
+      {
+        "language": "javascript",
+        "start": 764,
+        "end": 773,
+        "content": "s('dino')"
+      },
+      {
+        "language": "javascript",
+        "start": 774,
+        "end": 783,
+        "content": "delay(.8)"
+      },
+      {
+        "language": "javascript",
+        "start": 379,
+        "end": 394,
+        "content": "stack(s('bass')"
+      },
+      {
+        "language": "javascript",
+        "start": 485,
+        "end": 492,
+        "content": "slow(2)"
+      },
+      {
+        "language": "javascript",
+        "start": 561,
+        "end": 583,
+        "content": "sometimes(x=>x.add(12)"
+      },
+      {
+        "language": "javascript",
+        "start": 634,
+        "end": 642,
+        "content": "slow(16)"
+      },
+      {
+        "language": "javascript",
+        "start": 715,
+        "end": 723,
+        "content": "slow(32)"
+      },
+      {
+        "language": "javascript",
+        "start": 784,
+        "end": 791,
+        "content": "slow(8)"
+      },
+      {
+        "language": "javascript",
+        "start": 505,
+        "end": 534,
+        "content": "scale('ab4 minor pentatonic')"
+      }
+    ],
+    "has_examples": false
+  },
+  "functions": [
+    {
+      "name": "slow",
+      "signature": ".slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": ".scale('ab4 minor pentatonic')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "sometimes",
+      "signature": ".sometimes(x=>x.add(12)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": ".note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": ".s('sawtooth')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(16)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": ".gain(.8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(32)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": ".s('dino')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "signature": ".delay(.8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": ".slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "room",
+      "signature": ".room(.5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "stack",
+      "signature": "stack(s('bass')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s(\"bd*2, ~ sd,hh*4\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note(\"Abm7\".voicings('lefthand')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(2)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "scale",
+      "signature": "scale('ab4 minor pentatonic')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "sometimes",
+      "signature": "sometimes(x=>x.add(12)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note()",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s('sawtooth')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(16)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "gain",
+      "signature": "gain(.8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(32)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "note",
+      "signature": "note(\"<b4 eb4>\")",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "s",
+      "signature": "s('dino')",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "delay",
+      "signature": "delay(.8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "slow",
+      "signature": "slow(8)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    },
+    {
+      "name": "room",
+      "signature": "room(.5)",
+      "description": "No description available",
+      "parameters": [],
+      "examples": [],
+      "category": "strudel",
+      "source_type": "strudel",
+      "source_file": "data/raw/strudel_docs/doc_149.html",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "note",
+    "sound",
+    "strudel",
+    "scale",
+    "stack",
+    "javascript",
+    "slow",
+    "gain",
+    "please",
+    "cycle",
+    "felix",
+    "also",
+    "repl",
+    "haskell",
+    "replplayupdate",
+    "roossamples",
+    "sample",
+    "delay",
+    "sometimes"
+  ],
+  "chunk_index": 0,
+  "total_chunks": 2,
+  "processing_timestamp": "2025-11-09T17:54:35.973349"
+}

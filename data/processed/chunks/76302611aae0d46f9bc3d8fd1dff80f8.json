@@ -1,0 +1,92 @@
+{
+  "chunk_id": "76302611aae0d46f9bc3d8fd1dff80f8",
+  "content": "). N * intstarting bus indexintnumber of sequential buses to get (M) Get contiguous ranges of buses. Replies to sender with the corresponding /c_setn command.Non Real Time Mode Commands /nrt_end End real time mode, close file. Not yet implemented. This message should be sent in a bundle in non real time mode. The bundle timestamp will establish the ending time of the file. This command will end non real time mode and close the sound file. Replies to sender with /done when complete.Replies to Commands These messages are sent by the server in response to some commands./done An asynchronous message has completed. stringthe name of the commandother(optional) some commands provide other information, for example a buffer index. Sent in response to all asynchronous commands. Sent only to the sender of the original message./fail An error occurred. stringthe name of the commandstringthe error message.other(optional) some commands provide other information, for example a buffer index.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Reference_Server-Command-Reference_1762228656_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 34511,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 7
+  },
+  "functions": [
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "other",
+      "type": "method",
+      "signature": ".other(optional)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "get",
+      "type": "method",
+      "signature": "get (M)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "commandother",
+      "type": "method",
+      "signature": "commandother(optional)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "load",
+    "architecture",
+    "liljedahlhelpfile",
+    "thus",
+    "resident",
+    "sound",
+    "equivalent",
+    "buffers",
+    "free",
+    "reads",
+    "scsynth",
+    "synthdef",
+    "plug",
+    "display",
+    "each",
+    "level",
+    "since",
+    "james",
+    "this",
+    "many"
+  ],
+  "chunk_index": 32,
+  "total_chunks": 41,
+  "processing_timestamp": "2025-11-09T17:54:49.165998"
+}

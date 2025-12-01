@@ -1,0 +1,71 @@
+{
+  "chunk_id": "7e3cf8534efc1e8eff8f7bcb5cbe814f",
+  "content": "revious</div><div class=\"pagination-nav__label\">Synthesizers</div></a><a class=\"pagination-nav__link pagination-nav__link--next\" href=\"/docs/reference/controls\"><div class=\"pagination-nav__sublabel\">Next</div><div class=\"pagination-nav__label\">Controls</div></a></nav></div></div><div class=\"col col--3\"><div class=\"tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop\"><ul class=\"table-of-contents table-of-contents__left-border\"><li><a href=\"#basic-effects\" class=\"table-of-contents__link toc-highlight\">Basic effects</a><ul><li><a href=\"#pitch\" class=\"table-of-contents__link toc-highlight\">Pitch</a></li><li><a href=\"#time-and-space\" class=\"table-of-contents__link toc-highlight\">Time and Space</a></li><li><a href=\"#envelope\" class=\"table-of-contents__link toc-highlight\">Envelope</a></li><li><a href=\"#filters\" class=\"table-of-contents__link toc-highlight\">Filters</a></li><li><a href=\"#distortion\" class=\"table-of-contents__link toc-highlight\">Distortion</a></li><li><a href=\"#phasing\"",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_audio_effects_1762228657.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 37949,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "copyright",
+    "creative",
+    "parameters",
+    "scroll",
+    "james",
+    "divides",
+    "ring",
+    "octer",
+    "state",
+    "tremolo",
+    "affects",
+    "doppler",
+    "wishart",
+    "squiz",
+    "mastodon",
+    "usually",
+    "listitem",
+    "next",
+    "shape",
+    "ugen"
+  ],
+  "chunk_index": 38,
+  "total_chunks": 45,
+  "processing_timestamp": "2025-11-09T17:54:49.160973"
+}

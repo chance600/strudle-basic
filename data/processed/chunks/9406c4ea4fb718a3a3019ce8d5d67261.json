@@ -1,0 +1,71 @@
+{
+  "chunk_id": "9406c4ea4fb718a3a3019ce8d5d67261",
+  "content": "latorsNextAudio effectsBasic instrumentsAdditive synthesisSubstractive synthesisPhysical modellingFM synthesisDrum synthesisAudio InputOther synths and goodiesDocsTidalCyclesCommunityCommunityDiscourseDiscordTwitterYouTubeMastodonMoreBlogSource CodeCreative Commons Attribution ShareAlikeCopyright © 2025 TidalCycles. Creative Commons Attribution-ShareAlike",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/tidalcycles/reference_synthesizers_1762228658_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 13193,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 4
+  },
+  "functions": [
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ouT",
+      "type": "classe",
+      "signature": "ouT",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "pibernat",
+    "uses",
+    "creative",
+    "sharealikecopyright",
+    "synthdef",
+    "codecreative",
+    "drum",
+    "gabor",
+    "full",
+    "ugen",
+    "inputother",
+    "basic",
+    "tidal",
+    "waveguide",
+    "jazz",
+    "notice",
+    "osc",
+    "sample",
+    "hammonds",
+    "codesearchbasicscyclespatternspattern"
+  ],
+  "chunk_index": 15,
+  "total_chunks": 16,
+  "processing_timestamp": "2025-11-09T17:54:49.188308"
+}

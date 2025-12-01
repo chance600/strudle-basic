@@ -1,0 +1,141 @@
+{
+  "chunk_id": "783c514d7dd43fc76a9510df734e4078",
+  "content": "be made as a TrigControl. Setting the argument will create a control-rate impulse at the set value. This is useful for triggers.literal arraysArguments which have literal arrays as default values (see Literals) result in multichannel controls, which can be set as a group with Node: -setn or /n_setn. See the examples below for more detail on how this works. Certain argument names (such as 'out' to specify an out bus) are in such common use that adopting them might be said to constitute 'good style'. One of these, 'gate' when used to control the gate input of an EnvGen, deserves special mention, as it allows one to use Node's release method. See Node for an example and more detail.Arrayed controls In some cases, it is useful to send a group of values to a single control name, for instance, aSynth.set(\\freqs, [300, 400, 500]), or for passing envelopes at Synth instantiation. This requires an arrayed control to be defined in the SynthDef.",
+  "content_type": "mixed",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_SynthDef_1762228651.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 26052,
+    "code_blocks": [
+      {
+        "language": "supercollider",
+        "start": 806,
+        "end": 834,
+        "content": "set(\\freqs, [300, 400, 500])"
+      }
+    ],
+    "has_examples": true,
+    "enhanced_functions": 13
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SynthDef",
+      "type": "classe",
+      "signature": "SynthDef",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "pulse",
+      "type": "classe",
+      "signature": "pulse",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "env",
+      "type": "classe",
+      "signature": "env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "group",
+      "type": "classe",
+      "signature": "group",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "set",
+      "type": "method",
+      "signature": ".set(\\freqs, [300, 400, 500])",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "values",
+      "type": "method",
+      "signature": "values (see Literals)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "names",
+      "type": "method",
+      "signature": "names (such as 'out' to specify an out bus)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "thus",
+    "writes",
+    "classes",
+    "equivalent",
+    "synthdesclibdircompletionmsgmdplugin",
+    "static",
+    "synthdef",
+    "literal",
+    "this",
+    "literals",
+    "synthdesc",
+    "setting",
+    "sometimes",
+    "ugen",
+    "wraps",
+    "graph",
+    "stream",
+    "rates",
+    "quark"
+  ],
+  "chunk_index": 4,
+  "total_chunks": 31,
+  "processing_timestamp": "2025-11-09T17:54:49.139377"
+}

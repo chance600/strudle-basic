@@ -1,0 +1,127 @@
+{
+  "chunk_id": "dc516f163b8e32b99ca1cf9876a77791",
+  "content": "(i % 4 == 0) { 93 } { 81 }; x = { SinOsc.ar(i.midicps) * Env.perc.ar(Done.freeSelf) * [0.1, -0.1] }.play }; defer { win.close } } }, clock: t) ) t.tempo = 30/60 ⧉✔ .boot(startAliveThread: true, recover: false, onFailure) boot the remote server, create new allocators.Arguments: startAliveThread If true, start a Routine to send a /status message to the server every so often. The interval between the messages is set by theServer.aliveThreadPeriod = (seconds). The default period is 0.7. If false, /status will not be sent and the server's window will not update.recover If true, create a new node ID allocator for the server, but use the old buffer and bus allocators. This is useful if the server process did not actually stop. In normal use, the default value \"false\" should be used.onFailure In this method, the onFailure argument is for internal use only. If you wish to take specific actions when the server boots or fails to boot, it is recommended to use -waitForBoot or -doWhenBooted.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 12
+  },
+  "functions": [
+    {
+      "name": "defer",
+      "type": "function",
+      "signature": "defer { ",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "SinOsc",
+      "type": "classe",
+      "signature": "SinOsc",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Env",
+      "type": "classe",
+      "signature": "Env",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Server",
+      "type": "classe",
+      "signature": "Server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "bus",
+      "type": "classe",
+      "signature": "bus",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(i.midicps)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "boot",
+      "type": "method",
+      "signature": ".boot(startAliveThread: true, recover: false, onFailure)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 16,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.957789"
+}

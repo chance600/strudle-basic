@@ -1,0 +1,113 @@
+{
+  "chunk_id": "ca1aab233c4886e44073f17383026346",
+  "content": "0.04), 0.2, 0.2, 4); // echoing sine wave Out.ar(out, sound); }).add; ) x = Synth.new(\"bubbles\"); s.prepareForRecord; // if you want to start recording at a precise moment in time, you have to call this first. s.record; s.pauseRecording; // pausable s.record // start again s.stopRecording; // this closes the file and deallocates the buffer recording node, etc. x.free; // stop the synths // look in your recordings folder and you'll find a file named for this date and time ⧉✔ The recording is done via an of Recorder - a server holds one instance implicitly..prepareForRecord(path, numChannels) Allocates the necessary buffer, etc. for recording the server's output. (See record below.)Arguments: path a String representing the path and name of the output file. If the directory does not exist, it will be created for you. (Note, however, that if this fails for any reason, the recording will also fail.)numChannels a String the number of output channels to record.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_Server_1762228653_clean.txt",
+  "metadata": {
+    "original_data": {
+      "format": ".txt"
+    },
+    "file_size": 42102,
+    "code_blocks": [],
+    "has_examples": false,
+    "enhanced_functions": 10
+  },
+  "functions": [
+    {
+      "name": "Synth",
+      "type": "classe",
+      "signature": "Synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "synth",
+      "type": "classe",
+      "signature": "synth",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "Out",
+      "type": "classe",
+      "signature": "Out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "out",
+      "type": "classe",
+      "signature": "out",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "buffer",
+      "type": "classe",
+      "signature": "buffer",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "server",
+      "type": "classe",
+      "signature": "server",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "ar",
+      "type": "method",
+      "signature": ".ar(out, sound)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "new",
+      "type": "method",
+      "signature": ".new(\"bubbles\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "prepareForRecord",
+      "type": "method",
+      "signature": ".prepareForRecord(path, numChannels)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "common",
+    "architecture",
+    "thus",
+    "classes",
+    "buffers",
+    "polling",
+    "show",
+    "scsynth",
+    "synthdef",
+    "since",
+    "fsinosc",
+    "level",
+    "check",
+    "synchronous",
+    "persistent",
+    "this",
+    "pauses",
+    "configurations",
+    "valid",
+    "fails"
+  ],
+  "chunk_index": 39,
+  "total_chunks": 49,
+  "processing_timestamp": "2025-11-09T17:54:48.359545"
+}

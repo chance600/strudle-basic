@@ -1,0 +1,85 @@
+{
+  "chunk_id": "cc3b5d76fa704ca6d7412aacbb381f10",
+  "content": "m the global collection and deactivates it.Inherited instance methods Examples n = NetAddr(\"127.0.0.1\", 57120); // local machine OSCdef(\\test, { |msg, time, addr, recvPort| \\unmatching.postln }, '/chat', n); // def style OSCdef.newMatching(\\test2, { |msg, time, addr, recvPort| \\matching.postln }, '/chat', n); // path matching OSCdef(\\test3, { |msg, time, addr, recvPort| \\oneShot.postln }, '/chat', n).oneShot; // once only m = NetAddr(\"127.0.0.1\", 57120); // loopback m.sendMsg(\"/chat\", \"Hello App 1\"); m.sendMsg(\"/chat\", \"Hello App 1\"); // oneshot gone m.sendMsg(\"/ch?t\", \"Hello App 1\"); m.sendMsg(\"/*\", \"Hello App 1\"); m.sendMsg(\"/chit\", \"Hello App 1\"); // nothing // Introspection AbstractResponderFunc.allFuncProxies AbstractResponderFunc.allEnabled OSCdef(\\test).disable; AbstractResponderFunc.allDisabled // change funcs OSCdef(\\test).enable; OSCdef(\\test, { |msg, time, addr, recvPort| 'Changed Unmatching'.postln }, '/chat', n); // replace at key \\test m.",
+  "content_type": "text",
+  "source_type": "supercollider",
+  "source_file": "data/raw/supercollider_docs/supercollider/Classes_OSCdef_1762228652.html",
+  "metadata": {
+    "original_data": {
+      "format": ".html"
+    },
+    "file_size": 7849,
+    "code_blocks": [],
+    "has_examples": true,
+    "enhanced_functions": 6
+  },
+  "functions": [
+    {
+      "name": "In",
+      "type": "classe",
+      "signature": "In",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "in",
+      "type": "classe",
+      "signature": "in",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "newMatching",
+      "type": "method",
+      "signature": ".newMatching(\\test2, { |msg, time, addr, recvPort| \\matching.postln }, '/chat', n)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "sendMsg",
+      "type": "method",
+      "signature": ".sendMsg(\"/chat\", \"Hello App 1\")",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "NetAddr",
+      "type": "method",
+      "signature": "NetAddr(\"127.0.0.1\", 57120)",
+      "category": "supercollider",
+      "line_number": 1
+    },
+    {
+      "name": "OSCdef",
+      "type": "method",
+      "signature": "OSCdef(\\test, { |msg, time, addr, recvPort| \\unmatching.postln }, '/chat', n)",
+      "category": "supercollider",
+      "line_number": 1
+    }
+  ],
+  "keywords": [
+    "abstractresponderfunc",
+    "generally",
+    "thus",
+    "arguments",
+    "note",
+    "classes",
+    "template",
+    "methods",
+    "array",
+    "boolean",
+    "main",
+    "function",
+    "changed",
+    "synth",
+    "while",
+    "this",
+    "abstractdispatcher",
+    "source",
+    "class",
+    "supercollider"
+  ],
+  "chunk_index": 6,
+  "total_chunks": 10,
+  "processing_timestamp": "2025-11-09T17:54:48.435930"
+}
